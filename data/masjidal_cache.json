@@ -6475,43 +6475,6 @@
 }
 },
 {
-"id": "yLjOjbAQ",
-"uuid": "ec91ce6c-23a4-4c9e-be43-2e8669d29482",
-"name": "Bilal Oromo Dawa Center",
-"address": "7200 University Ave NE",
-"city": "Fridley",
-"state": "Minnesota",
-"country": "US",
-"longitude": "-93.2647",
-"latitude": "45.0993",
-"zipcode": "55432",
-"phone": "7633001273",
-"meta": "-",
-"email": "omarsabri24mall@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "JAmzROdR",
 "uuid": "624b6d4e-67e1-4129-a2a2-e625afa593f0",
 "name": "Billerica Islamic  Center",
@@ -15022,6 +14985,43 @@
 }
 },
 {
+"id": "MA5NPMdr",
+"uuid": "ece9019a-78ff-4c54-9c76-9dc1f816d421",
+"name": "ISGH River Oaks Islamic Center",
+"address": "3110 Eastside St",
+"city": "Houston",
+"state": "Texas",
+"country": "US",
+"longitude": "-95.4250",
+"latitude": "29.7369",
+"zipcode": "77098",
+"phone": "-",
+"meta": "-",
+"email": "ad.riveroaks@isgh.org",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "XEdozpA7",
 "uuid": "55bd7737-50ca-4e86-97e0-feaf883e8d95",
 "name": "ISGL",
@@ -19749,11 +19749,11 @@
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -28379,43 +28379,6 @@
 }
 },
 {
-"id": "xdy0XnAX",
-"uuid": "06f2df67-824f-4b9b-a7a0-e728f65f4c5d",
-"name": "Masid Al-Taqwa - Ypsilanti MI",
-"address": "272 N Hewitt Rd",
-"city": "Ypsilanti",
-"state": "Michigan",
-"country": "US",
-"longitude": "-83.6474",
-"latitude": "42.2411",
-"zipcode": "48197",
-"phone": "-",
-"meta": "-",
-"email": "altaqwa@badawi.net",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "VKpelOLP",
 "uuid": "65a41822-1c08-4daf-8aab-843b05e6e1bb",
 "name": "Masjed AbuBakr Al-Seddiq",
@@ -30118,20 +30081,20 @@
 }
 },
 {
-"id": "eLQ2EjAM",
-"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
-"name": "Masjid Al Mustafa",
-"address": "300 E 55th St",
-"city": "Westmont",
-"state": "Illinois",
+"id": "OA8agbdp",
+"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
+"name": "Masjid Al Mustafa ",
+"address": "24039 S Val Vista Dr",
+"city": "Chandler",
+"state": "Arizona",
 "country": "US",
-"longitude": "-87.9675",
-"latitude": "41.7886",
-"zipcode": "60559",
+"longitude": "-111.7559",
+"latitude": "33.2288",
+"zipcode": "85249",
 "phone": "-",
 "meta": "-",
-"email": "bhattikj@gmail.com",
-"website_url": "-",
+"email": "Samsgroupllc@gmail.com",
+"website_url": "https://masjidalmustafa.org",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -30155,20 +30118,20 @@
 }
 },
 {
-"id": "OA8agbdp",
-"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
-"name": "Masjid Al Mustafa ",
-"address": "24039 S Val Vista Dr",
-"city": "Chandler",
-"state": "Arizona",
+"id": "eLQ2EjAM",
+"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
+"name": "Masjid Al Mustafa",
+"address": "300 E 55th St",
+"city": "Westmont",
+"state": "Illinois",
 "country": "US",
-"longitude": "-111.7559",
-"latitude": "33.2288",
-"zipcode": "85249",
+"longitude": "-87.9675",
+"latitude": "41.7886",
+"zipcode": "60559",
 "phone": "-",
 "meta": "-",
-"email": "Samsgroupllc@gmail.com",
-"website_url": "https://masjidalmustafa.org",
+"email": "bhattikj@gmail.com",
+"website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -31413,43 +31376,6 @@
 }
 },
 {
-"id": "0AWpy2dj",
-"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
-"name": "Masjid Al-Huda ",
-"address": "73 Portland St",
-"city": "Portland",
-"state": "Maine",
-"country": "United States",
-"longitude": "-70.2648",
-"latitude": "43.6581",
-"zipcode": "04101",
-"phone": "-",
-"meta": "-",
-"email": "masjidalhuda207@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "10",
-"zuhr_offset": "10",
-"asr_offset": "10",
-"maghrib_offset": "10",
-"isha_offset": "10"
-}
-}
-},
-{
 "id": "wLVp0ydJ",
 "uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
 "name": "MASJID AL-HUDA",
@@ -31483,6 +31409,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "0AWpy2dj",
+"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
+"name": "Masjid Al-Huda ",
+"address": "73 Portland St",
+"city": "Portland",
+"state": "Maine",
+"country": "United States",
+"longitude": "-70.2648",
+"latitude": "43.6581",
+"zipcode": "04101",
+"phone": "-",
+"meta": "-",
+"email": "masjidalhuda207@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
+"fajr_offset": "10",
+"zuhr_offset": "10",
+"asr_offset": "10",
+"maghrib_offset": "10",
+"isha_offset": "10"
 }
 }
 },
@@ -32153,43 +32116,6 @@
 }
 },
 {
-"id": "8K9O0nAp",
-"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
-"name": "Masjid Al-Khair",
-"address": "310 14th St SE, Rochester, MN 55904",
-"city": "Rochester",
-"state": "MN",
-"country": "US",
-"longitude": "-92.4802",
-"latitude": "44.0121",
-"zipcode": "55902",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "3AOajEKe",
 "uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
 "name": "Masjid Al-Khair",
@@ -32223,6 +32149,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "8K9O0nAp",
+"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
+"name": "Masjid Al-Khair",
+"address": "310 14th St SE, Rochester, MN 55904",
+"city": "Rochester",
+"state": "MN",
+"country": "US",
+"longitude": "-92.4802",
+"latitude": "44.0121",
+"zipcode": "55902",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -33205,6 +33168,43 @@
 "website_url": "https://taqwact.org/",
 "event_url": "-",
 "donation_url": "https://taqwact.org/donation/",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "xdy0XnAX",
+"uuid": "06f2df67-824f-4b9b-a7a0-e728f65f4c5d",
+"name": "Masjid Al-Taqwa - Ypsilanti MI",
+"address": "272 N Hewitt Rd",
+"city": "Ypsilanti",
+"state": "Michigan",
+"country": "US",
+"longitude": "-83.6474",
+"latitude": "42.2411",
+"zipcode": "48197",
+"phone": "-",
+"meta": "-",
+"email": "altaqwa@badawi.net",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
 "app_premium_features": false,
@@ -41255,43 +41255,6 @@
 }
 },
 {
-"id": "8K9q5nKp",
-"uuid": "509d41b5-eaad-43eb-b153-7221c868293a",
-"name": "Masjid Yaseen",
-"address": "272 County St",
-"city": "Attleboro",
-"state": "Massachusetts",
-"country": "US",
-"longitude": "-71.2987",
-"latitude": "41.9345",
-"zipcode": "02703",
-"phone": "-",
-"meta": "-",
-"email": "admin@ticga.org",
-"website_url": "https://www.ticga.org/",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "XAlyVWdb",
 "uuid": "b52b2c40-9de7-468b-8fc5-7650387a7b80",
 "name": "Masjid Yaseen",
@@ -41314,6 +41277,43 @@
 "premium_features": {
 "app": false,
 "slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "8K9q5nKp",
+"uuid": "509d41b5-eaad-43eb-b153-7221c868293a",
+"name": "Masjid Yaseen",
+"address": "272 County St",
+"city": "Attleboro",
+"state": "Massachusetts",
+"country": "US",
+"longitude": "-71.2987",
+"latitude": "41.9345",
+"zipcode": "02703",
+"phone": "-",
+"meta": "-",
+"email": "admin@ticga.org",
+"website_url": "https://www.ticga.org/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
@@ -42023,11 +42023,11 @@
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -43418,7 +43418,7 @@
 "event_url": "-",
 "donation_url": "https://donorbox.org/embed/mosque-foundation",
 "audio_url": "-",
-"prayer_timing_url": "https://mosquefoundation.org/wp-content/uploads/2026/10/MF-Prayer-time-Nov-2026.pdf",
+"prayer_timing_url": "https://mosquefoundation.org/wp-content/uploads/2026/11/MF-Prayer-time-Dec-2026.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -44696,43 +44696,6 @@
 }
 },
 {
-"id": "lJAmz4dR",
-"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
-"name": "Muslim Education Center",
-"address": "8601 Menard Ave",
-"city": "Morton Grove",
-"state": "IL",
-"country": "US",
-"longitude": "-87.7710",
-"latitude": "42.0377",
-"zipcode": "60053",
-"phone": " (773) 725-9047",
-"meta": "MEC",
-"email": "-",
-"website_url": "https://mccchicago.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
-"donation_url": "https://donate.mccchicago.org/",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "kAkj8zLq",
 "uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
 "name": "Muslim Education Center",
@@ -44766,6 +44729,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "lJAmz4dR",
+"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
+"name": "Muslim Education Center",
+"address": "8601 Menard Ave",
+"city": "Morton Grove",
+"state": "IL",
+"country": "US",
+"longitude": "-87.7710",
+"latitude": "42.0377",
+"zipcode": "60053",
+"phone": " (773) 725-9047",
+"meta": "MEC",
+"email": "-",
+"website_url": "https://mccchicago.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
+"donation_url": "https://donate.mccchicago.org/",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },

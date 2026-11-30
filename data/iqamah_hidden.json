@@ -3,14 +3,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:32 AM",
+   "fajr": "5:33 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
    "maghrib": "4:59 PM",
    "isha": "6:25 PM"
   },
   "shown": {
-   "fajr": "5:32 AM",
+   "fajr": "5:33 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:59 PM",
    "isha": "6:25 PM"
@@ -47,7 +47,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:15 PM",
    "asr": "6:00 PM",
-   "maghrib": "5:48 PM",
+   "maghrib": "5:47 PM",
    "isha": "9:00 PM"
   },
   "shown": null
@@ -76,13 +76,13 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:15 PM",
    "asr": "5:15 PM",
-   "maghrib": "4:54 PM",
+   "maghrib": "4:53 PM",
    "isha": "8:15 PM"
   },
   "shown": {
    "fajr": "6:00 AM",
    "dhuhr": "1:15 PM",
-   "maghrib": "4:54 PM",
+   "maghrib": "4:53 PM",
    "isha": "8:15 PM"
   }
  },
@@ -208,9 +208,9 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "7:11 AM",
-   "dhuhr": "1:09 PM",
-   "asr": "3:39 PM",
+   "fajr": "7:12 AM",
+   "dhuhr": "1:10 PM",
+   "asr": "3:38 PM",
    "maghrib": "5:47 PM",
    "isha": "7:07 PM"
   },
@@ -450,7 +450,7 @@
   "stale": true,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:50 AM",
+   "fajr": "5:51 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:45 PM",
    "maghrib": "4:37 PM",
@@ -462,17 +462,17 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:17 AM",
+   "fajr": "5:18 AM",
    "dhuhr": "11:39 AM",
-   "asr": "2:41 PM",
-   "maghrib": "4:22 PM",
+   "asr": "2:40 PM",
+   "maghrib": "4:21 PM",
    "isha": "9:15 PM"
   },
   "shown": {
-   "fajr": "5:17 AM",
+   "fajr": "5:18 AM",
    "dhuhr": "11:39 AM",
-   "asr": "2:41 PM",
-   "maghrib": "4:22 PM"
+   "asr": "2:40 PM",
+   "maghrib": "4:21 PM"
   }
  },
  "Chicago Mosque (IL)": {
@@ -494,7 +494,7 @@
    "fajr": "3:42 AM",
    "dhuhr": "1:30 PM",
    "asr": "7:00 PM",
-   "maghrib": "4:45 AM",
+   "maghrib": "4:44 AM",
    "isha": "10:12 PM"
   },
   "shown": {}
@@ -506,7 +506,7 @@
    "fajr": "5:15 AM",
    "dhuhr": "1:30 PM",
    "asr": "6:30 PM",
-   "maghrib": "4:26 PM",
+   "maghrib": "4:25 PM",
    "isha": "10:15 PM"
   },
   "shown": {}
@@ -544,16 +544,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:04 AM",
+   "fajr": "6:05 AM",
    "dhuhr": "1:00 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:26 PM",
+   "maghrib": "4:25 PM",
    "isha": "5:53 PM"
   },
   "shown": {
-   "fajr": "6:04 AM",
+   "fajr": "6:05 AM",
    "dhuhr": "1:00 PM",
-   "maghrib": "4:26 PM",
+   "maghrib": "4:25 PM",
    "isha": "5:53 PM"
   }
  },
@@ -686,14 +686,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:49 AM",
+   "fajr": "5:50 AM",
    "dhuhr": "11:53 AM",
    "asr": "2:14 PM",
    "maghrib": "4:23 PM",
    "isha": "10:00 PM"
   },
   "shown": {
-   "fajr": "5:49 AM",
+   "fajr": "5:50 AM",
    "dhuhr": "11:53 AM",
    "asr": "2:14 PM",
    "maghrib": "4:23 PM"
@@ -723,7 +723,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:41 PM",
+   "maghrib": "4:40 PM",
    "isha": "9:00 PM"
   },
   "shown": {}
@@ -785,16 +785,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:50 AM",
+   "fajr": "6:51 AM",
    "dhuhr": "2:30 PM",
    "asr": "5:45 PM",
-   "maghrib": "5:07 PM",
+   "maghrib": "5:06 PM",
    "isha": "6:41 PM"
   },
   "shown": {
-   "fajr": "6:50 AM",
+   "fajr": "6:51 AM",
    "dhuhr": "2:30 PM",
-   "maghrib": "5:07 PM",
+   "maghrib": "5:06 PM",
    "isha": "6:41 PM"
   }
  },
@@ -802,16 +802,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:25 AM",
+   "fajr": "6:26 AM",
    "dhuhr": "12:26 PM",
    "asr": "12:33 PM",
-   "maghrib": "5:17 PM",
+   "maghrib": "5:16 PM",
    "isha": "6:25 PM"
   },
   "shown": {
-   "fajr": "6:25 AM",
+   "fajr": "6:26 AM",
    "dhuhr": "12:26 PM",
-   "maghrib": "5:17 PM",
+   "maghrib": "5:16 PM",
    "isha": "6:25 PM"
   }
  },
@@ -822,13 +822,13 @@
    "fajr": "7:07 AM",
    "dhuhr": "2:00 PM",
    "asr": "5:05 PM",
-   "maghrib": "5:07 PM",
+   "maghrib": "5:06 PM",
    "isha": "8:40 PM"
   },
   "shown": {
    "fajr": "7:07 AM",
    "dhuhr": "2:00 PM",
-   "maghrib": "5:07 PM",
+   "maghrib": "5:06 PM",
    "isha": "8:40 PM"
   }
  },
@@ -851,13 +851,13 @@
    "fajr": "6:10 AM",
    "dhuhr": "2:00 PM",
    "asr": "7:30 PM",
-   "maghrib": "5:06 PM",
+   "maghrib": "5:05 PM",
    "isha": "6:29 PM"
   },
   "shown": {
    "fajr": "6:10 AM",
    "dhuhr": "2:00 PM",
-   "maghrib": "5:06 PM",
+   "maghrib": "5:05 PM",
    "isha": "6:29 PM"
   }
  },
@@ -892,13 +892,13 @@
    "fajr": "6:15 AM",
    "dhuhr": "1:35 PM",
    "asr": "5:30 PM",
-   "maghrib": "5:13 PM",
+   "maghrib": "5:12 PM",
    "isha": "9:15 PM"
   },
   "shown": {
    "fajr": "6:15 AM",
    "dhuhr": "1:35 PM",
-   "maghrib": "5:13 PM",
+   "maghrib": "5:12 PM",
    "isha": "9:15 PM"
   }
  },
@@ -1000,14 +1000,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:58 AM",
+   "fajr": "5:59 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
    "maghrib": "4:35 PM",
    "isha": "6:01 PM"
   },
   "shown": {
-   "fajr": "5:58 AM",
+   "fajr": "5:59 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:35 PM",
    "isha": "6:01 PM"
@@ -1033,29 +1033,29 @@
    "dhuhr": "1:15 PM",
    "asr": "4:45 PM",
    "maghrib": "4:34 PM",
-   "isha": "5:55 PM"
+   "isha": "5:54 PM"
   },
   "shown": {
    "fajr": "5:45 AM",
    "dhuhr": "1:15 PM",
    "maghrib": "4:34 PM",
-   "isha": "5:55 PM"
+   "isha": "5:54 PM"
   }
  },
  "Masjid Al'Nuha (NJ)": {
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:53 AM",
+   "fajr": "5:54 AM",
    "dhuhr": "1:30 PM",
-   "asr": "2:41 PM",
+   "asr": "2:40 PM",
    "maghrib": "4:59 PM",
    "isha": "9:00 PM"
   },
   "shown": {
-   "fajr": "5:53 AM",
+   "fajr": "5:54 AM",
    "dhuhr": "1:30 PM",
-   "asr": "2:41 PM",
+   "asr": "2:40 PM",
    "maghrib": "4:59 PM"
   }
  },
@@ -1066,7 +1066,7 @@
    "fajr": "4:45 AM",
    "dhuhr": "1:30 PM",
    "asr": "6:30 PM",
-   "maghrib": "4:32 PM",
+   "maghrib": "4:31 PM",
    "isha": "10:10 PM"
   },
   "shown": {}
@@ -1078,13 +1078,13 @@
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:30 PM",
-   "maghrib": "4:31 PM",
+   "maghrib": "4:30 PM",
    "isha": "8:30 PM"
   },
   "shown": {
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
-   "maghrib": "4:31 PM",
+   "maghrib": "4:30 PM",
    "isha": "8:30 PM"
   }
  },
@@ -1108,13 +1108,13 @@
    "dhuhr": "1:20 PM",
    "asr": "2:26 PM",
    "maghrib": "4:40 PM",
-   "isha": "6:01 PM"
+   "isha": "6:00 PM"
   },
   "shown": {
    "dhuhr": "1:20 PM",
    "asr": "2:26 PM",
    "maghrib": "4:40 PM",
-   "isha": "6:01 PM"
+   "isha": "6:00 PM"
   }
  },
  "Darul Uloom Niagara Falls (NY)": {
@@ -1189,7 +1189,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:30 PM",
    "asr": "6:00 PM",
-   "maghrib": "4:48 PM",
+   "maghrib": "4:47 PM",
    "isha": "9:30 PM"
   },
   "shown": {}
@@ -1218,13 +1218,13 @@
    "fajr": "6:30 AM",
    "dhuhr": "1:35 PM",
    "asr": "6:15 PM",
-   "maghrib": "4:44 PM",
+   "maghrib": "4:43 PM",
    "isha": "8:45 PM"
   },
   "shown": {
    "fajr": "6:30 AM",
    "dhuhr": "1:35 PM",
-   "maghrib": "4:44 PM",
+   "maghrib": "4:43 PM",
    "isha": "8:45 PM"
   }
  },
@@ -1271,7 +1271,7 @@
    "fajr": "6:15 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:29 PM",
+   "maghrib": "4:28 PM",
    "isha": "9:00 PM"
   },
   "shown": {}
@@ -1295,7 +1295,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:45 PM",
    "asr": "6:15 PM",
-   "maghrib": "4:48 PM",
+   "maghrib": "4:47 PM",
    "isha": "9:45 PM"
   },
   "shown": {}
@@ -1307,13 +1307,13 @@
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:30 PM",
-   "maghrib": "4:30 PM",
+   "maghrib": "4:29 PM",
    "isha": "8:30 PM"
   },
   "shown": {
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
-   "maghrib": "4:30 PM",
+   "maghrib": "4:29 PM",
    "isha": "8:30 PM"
   }
  },
@@ -1420,14 +1420,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:20 AM",
+   "fajr": "6:21 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:15 PM",
    "maghrib": "4:39 PM",
    "isha": "5:57 PM"
   },
   "shown": {
-   "fajr": "6:20 AM",
+   "fajr": "6:21 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:39 PM",
    "isha": "5:57 PM"
@@ -1437,14 +1437,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:20 AM",
+   "fajr": "6:21 AM",
    "dhuhr": "1:30 PM",
    "asr": "4:45 PM",
    "maghrib": "4:40 PM",
    "isha": "6:08 PM"
   },
   "shown": {
-   "fajr": "6:20 AM",
+   "fajr": "6:21 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:40 PM",
    "isha": "6:08 PM"
@@ -1454,10 +1454,10 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "2:56 AM",
+   "fajr": "2:57 AM",
    "dhuhr": "8:55 AM",
-   "asr": "11:06 AM",
-   "maghrib": "1:25 PM",
+   "asr": "11:05 AM",
+   "maghrib": "1:24 PM",
    "isha": "2:53 PM"
   },
   "shown": null
@@ -1466,11 +1466,11 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "5:53 AM",
+   "fajr": "6:21 AM",
    "dhuhr": "12:30 PM",
-   "asr": "2:45 PM",
-   "maghrib": "5:00 PM",
-   "isha": "6:24 PM"
+   "asr": "2:30 PM",
+   "maghrib": "4:29 PM",
+   "isha": "5:57 PM"
   },
   "shown": null
  },
@@ -1478,17 +1478,17 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:04 AM",
+   "fajr": "6:05 AM",
    "dhuhr": "1:30 PM",
    "asr": "4:45 PM",
    "maghrib": "4:41 PM",
-   "isha": "6:17 PM"
+   "isha": "6:16 PM"
   },
   "shown": {
-   "fajr": "6:04 AM",
+   "fajr": "6:05 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:41 PM",
-   "isha": "6:17 PM"
+   "isha": "6:16 PM"
   }
  },
  "Alrashidden Islamic center (PA)": {
@@ -1522,7 +1522,7 @@
    "fajr": "5:30 AM",
    "dhuhr": "2:00 PM",
    "asr": "5:30 PM",
-   "maghrib": "5:03 PM",
+   "maghrib": "5:02 PM",
    "isha": "9:45 PM"
   },
   "shown": {}
@@ -1570,13 +1570,13 @@
    "fajr": "5:30 AM",
    "dhuhr": "1:00 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:21 PM",
+   "maghrib": "4:20 PM",
    "isha": "8:30 PM"
   },
   "shown": {
    "fajr": "5:30 AM",
    "dhuhr": "1:00 PM",
-   "maghrib": "4:21 PM",
+   "maghrib": "4:20 PM",
    "isha": "8:30 PM"
   }
  },
@@ -1652,7 +1652,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "2:00 PM",
    "asr": "6:00 PM",
-   "maghrib": "5:28 PM",
+   "maghrib": "5:27 PM",
    "isha": "9:40 PM"
   },
   "shown": {}
@@ -1836,15 +1836,15 @@
   "source": "Masjidal (set by masjid)",
   "listed": {
    "fajr": "6:00 AM",
-   "dhuhr": "12:13 PM",
-   "asr": "2:45 PM",
+   "dhuhr": "12:14 PM",
+   "asr": "2:44 PM",
    "maghrib": "4:53 PM",
    "isha": "10:00 PM"
   },
   "shown": {
    "fajr": "6:00 AM",
-   "dhuhr": "12:13 PM",
-   "asr": "2:45 PM",
+   "dhuhr": "12:14 PM",
+   "asr": "2:44 PM",
    "maghrib": "4:53 PM"
   }
  },
@@ -1872,7 +1872,7 @@
    "fajr": "5:30 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:53 PM",
+   "maghrib": "4:52 PM",
    "isha": "9:30 PM"
   },
   "shown": {}
@@ -1896,7 +1896,7 @@
    "fajr": "4:45 AM",
    "dhuhr": "1:30 AM",
    "asr": "6:30 AM",
-   "maghrib": "4:48 PM",
+   "maghrib": "4:47 PM",
    "isha": "10:00 AM"
   },
   "shown": {}
@@ -1973,7 +1973,7 @@
    "fajr": "6:15 AM",
    "dhuhr": "1:40 PM",
    "asr": "6:15 PM",
-   "maghrib": "4:23 PM",
+   "maghrib": "4:22 PM",
    "isha": "9:15 PM"
   },
   "shown": {}
