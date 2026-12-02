@@ -8495,7 +8495,7 @@
 "premium_features": {
 "app": true,
 "slideshow": true,
-"donation_app": true
+"donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
@@ -21602,7 +21602,7 @@
 "fajr_offset": "15",
 "zuhr_offset": "15",
 "asr_offset": "15",
-"maghrib_offset": "5",
+"maghrib_offset": "0",
 "isha_offset": "15"
 }
 }
@@ -22178,7 +22178,7 @@
 "email": "-",
 "website_url": "https://www.icbcs.org",
 "event_url": "-",
-"donation_url": "-",
+"donation_url": "https://icbcs.org/donate/",
 "audio_url": "-",
 "prayer_timing_url": "-",
 "app_premium_features": true,
@@ -27028,10 +27028,10 @@
 "donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": false,
+"app_premium_features": true,
 "premium_features": {
-"app": false,
-"slideshow": false,
+"app": true,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
@@ -35446,43 +35446,6 @@
 }
 },
 {
-"id": "6adJeVAk",
-"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
-"name": "Masjid Bilal",
-"address": "1701 Dumesnil St",
-"city": "Louisville",
-"state": "KY",
-"country": "US",
-"longitude": "-85.7832",
-"latitude": "38.2363",
-"zipcode": "40210",
-"phone": "(502) 235-3420",
-"meta": "-",
-"email": "bilalmasjidlou@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "0AWbOBLj",
 "uuid": "afa5ec71-39b9-47a1-8d9b-ca318ae84268",
 "name": "Masjid Bilal",
@@ -35553,6 +35516,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "6adJeVAk",
+"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
+"name": "Masjid Bilal",
+"address": "1701 Dumesnil St",
+"city": "Louisville",
+"state": "KY",
+"country": "US",
+"longitude": "-85.7832",
+"latitude": "38.2363",
+"zipcode": "40210",
+"phone": "(502) 235-3420",
+"meta": "-",
+"email": "bilalmasjidlou@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -36422,7 +36422,7 @@
 "meta": "Darus Salam,DSF,DarusSalam Lombard,Masjid DarusSalam,DarusSalam Seminary",
 "email": "office@darussalamfoundation.org",
 "website_url": "http://masjidds.org",
-"event_url": "https://calendar.google.com/calendar/embed?src=darussalamfoundation.org_t362h9mg5n9c7vb50b4751r45g%40group.calendar.google.com&ctz=America%2FChicago",
+"event_url": "-",
 "donation_url": "https://masjidds.org/donate/",
 "audio_url": "-",
 "prayer_timing_url": "https://masjidds.org/wp-content/uploads/2026/11/November-2026.pdf",
@@ -44491,7 +44491,7 @@
 "event_url": "https://calendar.google.com/calendar/u/0/embed?src=calendar@mcfolsom.com&ctz=America/Los_Angeles",
 "donation_url": "https://www.mcfolsom.com/donate.php",
 "audio_url": "-",
-"prayer_timing_url": "https://mcfolsom.com/wp-content/uploads/MCF-Nov-2026.pdf",
+"prayer_timing_url": "https://mcfolsom.com/wp-content/uploads/MCF-Dec-2026.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -44696,43 +44696,6 @@
 }
 },
 {
-"id": "kAkj8zLq",
-"uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
-"name": "Muslim Education Center",
-"address": "4301 Shamrock Dr",
-"city": "Charlotte",
-"state": "North Carolina",
-"country": "US",
-"longitude": "-80.7504",
-"latitude": "35.2299",
-"zipcode": "28215",
-"phone": "-",
-"meta": "-",
-"email": "alialhakim94@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "lJAmz4dR",
 "uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
 "name": "Muslim Education Center",
@@ -44766,6 +44729,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "kAkj8zLq",
+"uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
+"name": "Muslim Education Center",
+"address": "4301 Shamrock Dr",
+"city": "Charlotte",
+"state": "North Carolina",
+"country": "US",
+"longitude": "-80.7504",
+"latitude": "35.2299",
+"zipcode": "28215",
+"phone": "-",
+"meta": "-",
+"email": "alialhakim94@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
