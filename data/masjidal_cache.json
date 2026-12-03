@@ -20027,7 +20027,7 @@
 "longitude": "-73.5683",
 "latitude": "44.6470",
 "zipcode": "12962",
-"phone": "5185621010",
+"phone": "5182190265",
 "meta": "-",
 "email": "contact@icplattsburgh.org",
 "website_url": "https://icplattsburgh.org/",
@@ -38205,7 +38205,7 @@
 "app_premium_features": false,
 "premium_features": {
 "app": false,
-"slideshow": true,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
