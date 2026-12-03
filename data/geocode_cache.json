@@ -8175,5 +8175,1350 @@
 "-80.4406327",
 "-80.2061193"
 ]
+},
+"f:640 Thayer St, Akron, OH 44310": [
+{
+"place_id": 392325102,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 21420780,
+"lat": "41.1028066",
+"lon": "-81.5086092",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "640, Thayer Street, Temple Square, North Hill, Akron, Summit County, Ohio, 44310, United States",
+"boundingbox": [
+"41.1027566",
+"41.1028566",
+"-81.5086592",
+"-81.5085592"
+]
 }
+],
+"f:115 Woltz Ave, Buffalo, NY 14212": [
+{
+"place_id": 350802562,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 8457922053,
+"lat": "42.8970947",
+"lon": "-78.8352495",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 7.229343099102796e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "115, Woltz Avenue, East Side, Buffalo, Erie County, New York, 14212, United States",
+"boundingbox": [
+"42.8970447",
+"42.8971447",
+"-78.8352995",
+"-78.8351995"
+]
+}
+],
+"f:270 Loepere St, Buffalo, NY 14211": [
+{
+"place_id": 350496468,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 8457854946,
+"lat": "42.9014092",
+"lon": "-78.8346526",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 7.229343099102796e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "270, Loepere Street, East Side, Buffalo, Erie County, New York, 14211, United States",
+"boundingbox": [
+"42.9013592",
+"42.9014592",
+"-78.8347026",
+"-78.8346026"
+]
+}
+],
+"f:552 Fago Ave, Buffalo, NY 14213": [],
+"f:1400 Buford Hwy NE, Buford, GA 30518": [
+{
+"place_id": 383299791,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1418282083,
+"lat": "34.0945240",
+"lon": "-84.0148460",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "1400, Buford Highway Northeast, Buford, Gwinnett County, Georgia, 30518, United States",
+"boundingbox": [
+"34.0944740",
+"34.0945740",
+"-84.0148960",
+"-84.0147960"
+]
+}
+],
+"f:12740 Lorain Ave, Cleveland, OH 44111": [
+{
+"place_id": 404661025,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 951530659,
+"lat": "41.4593743",
+"lon": "-81.7769603",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "12740, Lorain Avenue, Cleveland, Cuyahoga County, Ohio, 44111, United States",
+"boundingbox": [
+"41.4593243",
+"41.4594243",
+"-81.7770103",
+"-81.7769103"
+]
+}
+],
+"f:9400 Detroit Ave, Cleveland, OH 44102": [
+{
+"place_id": 407867453,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1364323816,
+"lat": "41.4802650",
+"lon": "-81.7479492",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "9400, Detroit Avenue, Edgewater Parke, Edgewater, Cleveland, Cuyahoga County, Ohio, 44102, United States",
+"boundingbox": [
+"41.4802150",
+"41.4803150",
+"-81.7479992",
+"-81.7478992"
+]
+}
+],
+"f:492 Clifton Ave, Clifton, NJ 07011": [
+{
+"place_id": 401394199,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1001764335,
+"lat": "40.8740993",
+"lon": "-74.1468576",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "492, Clifton Avenue, Athenia, Clifton, Passaic County, New Jersey, 07011, United States",
+"boundingbox": [
+"40.8740493",
+"40.8741493",
+"-74.1469076",
+"-74.1468076"
+]
+}
+],
+"f:8835 Warren Ave, Dearborn, MI 48126": [
+{
+"place_id": 397559644,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 506623721,
+"lat": "42.3446166",
+"lon": "-83.1552944",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "8835, West Warren Avenue, Dearborn, Wayne County, Michigan, 48126, United States",
+"boundingbox": [
+"42.3445666",
+"42.3446666",
+"-83.1553444",
+"-83.1552444"
+]
+}
+],
+"f:7021 Village Pkwy, Dublin, CA 94568": [
+{
+"place_id": 383943477,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 391697212,
+"lat": "37.7083829",
+"lon": "-121.9258284",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "7021, Village Parkway, Dublin, Alameda County, California, 94568, United States",
+"boundingbox": [
+"37.7083329",
+"37.7084329",
+"-121.9258784",
+"-121.9257784"
+]
+}
+],
+"f:5001 Wilcox Rd, Dublin, OH 43016": [
+{
+"place_id": 396597461,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 630620594,
+"lat": "40.0664924",
+"lon": "-83.1487321",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "5001, Wilcox Road, Columbus, Washington Township, Franklin County, Ohio, 43016, United States",
+"boundingbox": [
+"40.0664424",
+"40.0665424",
+"-83.1487821",
+"-83.1486821"
+]
+}
+],
+"f:215 North Oraton Pkwy, East Orange, NJ 07017": [
+{
+"place_id": 392796110,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 11620136,
+"lat": "40.7652333",
+"lon": "-74.2054041",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "215, North Oraton Parkway, Ampere, East Orange, Essex County, New Jersey, 07017, United States",
+"boundingbox": [
+"40.7651833",
+"40.7652833",
+"-74.2054541",
+"-74.2053541"
+]
+}
+],
+"f:833 Broadway, El Cajon, CA 92021": [
+{
+"place_id": 330030925,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 994404270,
+"lat": "32.8073682",
+"lon": "-116.9521252",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 5.632639047832483e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "833, Broadway, Bostonia, El Cajon, San Diego County, California, 92021, United States",
+"boundingbox": [
+"32.8072300",
+"32.8075063",
+"-116.9522116",
+"-116.9520387"
+]
+}
+],
+"f:10911 Pellicano Dr, El Paso, TX 79935": [
+{
+"place_id": 398482152,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 705293170,
+"lat": "31.7514853",
+"lon": "-106.3313689",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "10911, Pellicano Drive, El Paso, El Paso County, Texas, 79935, United States",
+"boundingbox": [
+"31.7514353",
+"31.7515353",
+"-106.3314189",
+"-106.3313189"
+]
+}
+],
+"f:9011 Elk Grove Florin Rd, Elk Grove, CA 95624": [
+{
+"place_id": 394796840,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1052646542,
+"lat": "38.4320587",
+"lon": "-121.3715292",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "9011, Elk Grove Florin Road, Camden, Elk Grove, Sacramento County, California, 95624, United States",
+"boundingbox": [
+"38.4320087",
+"38.4321087",
+"-121.3715792",
+"-121.3714792"
+]
+}
+],
+"f:201 Sharp Ln, Exton, PA 19341": [],
+"f:2810 Old Lee Hwy Suite 100, Fairfax, VA 22031": [],
+"f:2019 Chartwell Dr, Fort Wayne, IN 46816": [
+{
+"place_id": 370818807,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 5587167581,
+"lat": "41.0306019",
+"lon": "-85.1089570",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 6.519645990687446e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "2019, Chartwell Drive, Fort Wayne, Allen County, Indiana, 46816, United States",
+"boundingbox": [
+"41.0305519",
+"41.0306519",
+"-85.1090070",
+"-85.1089070"
+]
+}
+],
+"f:1320 E Rudisill Blvd, Fort Wayne, IN 46806": [
+{
+"place_id": 370179204,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 5587046819,
+"lat": "41.0499305",
+"lon": "-85.1190711",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 6.519645990687446e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "1320, East Rudisill Boulevard, Fort Wayne, Allen County, Indiana, 46806, United States",
+"boundingbox": [
+"41.0498805",
+"41.0499805",
+"-85.1191211",
+"-85.1190211"
+]
+}
+],
+"f:5900 Turtle Creek Dr, Fort Wayne, IN 46816": [
+{
+"place_id": 370812769,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 5587170847,
+"lat": "41.0309582",
+"lon": "-85.1024586",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 6.519645990687446e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "5900, Turtle Creek Drive, Anthony Wayne Village, Fort Wayne, Allen County, Indiana, 46816, United States",
+"boundingbox": [
+"41.0309082",
+"41.0310082",
+"-85.1025086",
+"-85.1024086"
+]
+}
+],
+"f:8631 Decatur Rd, Fort Wayne, IN 46816": [
+{
+"place_id": 391886560,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 100872404,
+"lat": "41.0068109",
+"lon": "-85.1034614",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "8631, Decatur Road, Fort Wayne, Allen County, Indiana, 46816, United States",
+"boundingbox": [
+"41.0067609",
+"41.0068609",
+"-85.1035114",
+"-85.1034114"
+]
+}
+],
+"f:6027 Wayne Trce, Fort Wayne, IN 46816": [
+{
+"place_id": 369213528,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 5587166184,
+"lat": "41.0300882",
+"lon": "-85.0786110",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 6.519645990687446e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "6027, Wayne Trace, Fort Wayne, Allen County, Indiana, 46816, United States",
+"boundingbox": [
+"41.0300382",
+"41.0301382",
+"-85.0786610",
+"-85.0785610"
+]
+}
+],
+"f:44920 Osgood Rd, Fremont, CA 94539": [
+{
+"place_id": 319959957,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 383939475,
+"lat": "37.5060133",
+"lon": "-121.9375993",
+"category": "building",
+"type": "commercial",
+"place_rank": 30,
+"importance": 6.470359349961116e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "44800;44802;44804;44814;44830;44846;44862;44870;44880;44888;44896;44904;44912;44920;44928;44936;44944;44946;44948, Osgood Road, Fremont, Alameda County, California, 94539, United States",
+"boundingbox": [
+"37.5054825",
+"37.5067012",
+"-121.9380076",
+"-121.9373518"
+]
+}
+],
+"f:6221 W Glendale Ave, Glendale, AZ 85301": [
+{
+"place_id": 319243602,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 234956623,
+"lat": "33.5381862",
+"lon": "-112.1939955",
+"category": "building",
+"type": "commercial",
+"place_rank": 30,
+"importance": 6.373311970698126e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "6221, West Glendale Avenue, Glendale, Maricopa County, Arizona, 85301, United States",
+"boundingbox": [
+"33.5381013",
+"33.5382712",
+"-112.1940835",
+"-112.1939076"
+]
+}
+],
+"f:2001 Woodmar Dr, Houghton, MI 49931": [
+{
+"place_id": 431891132,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1573269144,
+"lat": "47.1132629",
+"lon": "-88.5384913",
+"category": "building",
+"type": "semidetached_house",
+"place_rank": 30,
+"importance": 5.420538643468402e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "2001, Woodmar Drive, Daniell Heights, Houghton, Houghton County, Michigan, 49931, United States",
+"boundingbox": [
+"47.1131484",
+"47.1133790",
+"-88.5386477",
+"-88.5383367"
+]
+}
+],
+"f:17250 Coventry Park Dr, Houston, TX 77084": [],
+"f:9203 Jackrabbit Rd, Houston, TX 77095": [],
+"f:14366A Memorial Dr, Houston, TX 77079": [],
+"f:1800 Baker Rd, Houston, TX 77094": [
+{
+"place_id": 413153035,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 53528836,
+"lat": "29.7612708",
+"lon": "-95.7019977",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "1800, Baker Road, Heatherwood, Houston, Harris County, Texas, 77094, United States",
+"boundingbox": [
+"29.7612208",
+"29.7613208",
+"-95.7020477",
+"-95.7019477"
+]
+}
+],
+"f:13195 Veterans Memorial Dr, Houston, TX 77014": [
+{
+"place_id": 303574101,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 423430587,
+"lat": "29.8977527",
+"lon": "-95.4289577",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.0533620332646677,
+"addresstype": "secondary",
+"name": "Veterans Memorial Drive",
+"display_name": "Veterans Memorial Drive, Hidden Valley, Houston, Harris County, Texas, 77088, United States",
+"boundingbox": [
+"29.8975321",
+"29.8979734",
+"-95.4291242",
+"-95.4287912"
+]
+}
+],
+"f:4342 NE Antioch Rd, Kansas City, MO 64117": [
+{
+"place_id": 336104726,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 499210046,
+"lat": "39.1865312",
+"lon": "-94.5487677",
+"category": "highway",
+"type": "primary",
+"place_rank": 26,
+"importance": 0.05340638971541921,
+"addresstype": "primary",
+"name": "Northeast Antioch Road",
+"display_name": "Northeast Antioch Road, Kansas City, Clay County, Missouri, 64119, United States",
+"boundingbox": [
+"39.1862228",
+"39.1868395",
+"-94.5487718",
+"-94.5487632"
+]
+}
+],
+"f:134 N Hardesty Ave, Kansas City, MO 64123": [
+{
+"place_id": 336202759,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 508527275,
+"lat": "39.1140175",
+"lon": "-94.5192108",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 7.305638208586279e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "134, North Hardesty Avenue, North Indian Mound, Kansas City, Jackson County, Missouri, 64123, United States",
+"boundingbox": [
+"39.1138877",
+"39.1141523",
+"-94.5195049",
+"-94.5190932"
+]
+}
+],
+"f:1340 Old Chain Bridge Rd (Lower Level), McLean, VA 22101": [],
+"f:5245 NW 7th Ave, Miami, FL 33127": [
+{
+"place_id": 305266409,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 6100757707,
+"lat": "25.8237707",
+"lon": "-80.2078817",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 7.754558632787088e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "5245, Northwest 7th Avenue, Liberty Square, Miami, Miami-Dade County, Florida, 33127, United States",
+"boundingbox": [
+"25.8237207",
+"25.8238207",
+"-80.2079317",
+"-80.2078317"
+]
+}
+],
+"f:715 Kensington Ave Suite 17, Missoula, MT 59801": [],
+"f:9110 Sauk Trail Rd, Oostburg, WI 53070": [
+{
+"place_id": 371594486,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 707352972,
+"lat": "43.6342436",
+"lon": "-87.7752098",
+"category": "highway",
+"type": "residential",
+"place_rank": 26,
+"importance": 0.0533723590447852,
+"addresstype": "residential",
+"name": "Sauk Trail Road",
+"display_name": "Sauk Trail Road, Town of Wilson, Sheboygan County, Wisconsin, 53070, United States",
+"boundingbox": [
+"43.6297500",
+"43.6387810",
+"-87.7772060",
+"-87.7734100"
+]
+}
+],
+"f:1924 Triplett St, Owensboro, KY 42303": [
+{
+"place_id": 405455710,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1188567278,
+"lat": "37.7575852",
+"lon": "-87.1027926",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "1924, Triplett Street, Owensboro, Daviess County, Kentucky, 42303, United States",
+"boundingbox": [
+"37.7575352",
+"37.7576352",
+"-87.1028426",
+"-87.1027426"
+]
+}
+],
+"f:271 Riverpark Blvd, Oxnard, CA 93036": [
+{
+"place_id": 386313762,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 48007565,
+"lat": "34.2376157",
+"lon": "-119.1760501",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "271, Riverpark Boulevard, Oxnard, Ventura County, California, 93036, United States",
+"boundingbox": [
+"34.2375657",
+"34.2376657",
+"-119.1761001",
+"-119.1760001"
+]
+}
+],
+"f:111 Hazel Ave, Redwood City, CA 94061": [
+{
+"place_id": 323211149,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 240593454,
+"lat": "37.4742604",
+"lon": "-122.2212643",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 6.208209353775871e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "111, Hazel Avenue, Redwood Junction, Redwood City, San Mateo County, California, 94061, United States",
+"boundingbox": [
+"37.4741567",
+"37.4743640",
+"-122.2214163",
+"-122.2211123"
+]
+}
+],
+"f:513 S Main St, Reidsville, NC 27320": [
+{
+"place_id": 418863867,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 16754984,
+"lat": "36.3627298",
+"lon": "-79.6659394",
+"category": "highway",
+"type": "tertiary",
+"place_rank": 26,
+"importance": 0.05339149080643927,
+"addresstype": "tertiary",
+"name": "North Main Street",
+"display_name": "North Main Street, Reidsville, Rockingham County, North Carolina, 27320, United States",
+"boundingbox": [
+"36.3615693",
+"36.3638900",
+"-79.6659570",
+"-79.6659217"
+]
+}
+],
+"f:9261 Folsom Blvd Suite 300, Sacramento, CA 95825": [],
+"f:35 W Market St, Salinas, CA 93901": [
+{
+"place_id": 415312387,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 502177139,
+"lat": "36.6776547",
+"lon": "-121.6564408",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "35, West Market Street, Oldtown Salinas, Laurelwood, Salinas, Monterey County, California, 93901, United States",
+"boundingbox": [
+"36.6776047",
+"36.6777047",
+"-121.6564908",
+"-121.6563908"
+]
+}
+],
+"f:418 W San Mateo Rd, Santa Fe, NM 87505": [
+{
+"place_id": 388401612,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 907997192,
+"lat": "35.6632920",
+"lon": "-105.9518580",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "418, West San Mateo Road, Santa Fe, Santa Fe County, New Mexico, 87505, United States",
+"boundingbox": [
+"35.6632420",
+"35.6633420",
+"-105.9519080",
+"-105.9518080"
+]
+}
+],
+"f:1855 Oddie Blvd, Sparks, NV 89431": [
+{
+"place_id": 321092899,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1248759840,
+"lat": "39.5451212",
+"lon": "-119.7695790",
+"category": "building",
+"type": "church",
+"place_rank": 30,
+"importance": 5.4727244983551044e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "1855, Oddie Boulevard, Sparks, Washoe County, Nevada, 89431, United States",
+"boundingbox": [
+"39.5449910",
+"39.5452170",
+"-119.7696660",
+"-119.7694934"
+]
+}
+],
+"f:2001 N Hunt St, Terre Haute, IN 47807": [],
+"f:500 Bridge St, Willingboro, NJ 08046": [
+{
+"place_id": 401005346,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 27053823,
+"lat": "40.0048730",
+"lon": "-74.8695510",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "500, Bridge Street, Twin Hill Park, Willingboro Township, Burlington County, New Jersey, 08046, United States",
+"boundingbox": [
+"40.0048230",
+"40.0049230",
+"-74.8696010",
+"-74.8695010"
+]
+}
+],
+"f:2118 Bath Ave, Brooklyn, NY 11214": [
+{
+"place_id": 359692926,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 248889639,
+"lat": "40.5995285",
+"lon": "-73.9991366",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 9.175936522464359e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "2118, Bath Avenue, Bath Beach, Brooklyn, Kings County, New York, 11214, United States",
+"boundingbox": [
+"40.5994493",
+"40.5996109",
+"-73.9992283",
+"-73.9990450"
+]
+}
+],
+"f:303 E Chicago Ave, Chicago, IL 60611": [
+{
+"place_id": 388115777,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1090882703,
+"lat": "41.8967096",
+"lon": "-87.6200520",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "303, East Chicago Avenue, Magnificent Mile, Gold Coast, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60611, United States",
+"boundingbox": [
+"41.8966596",
+"41.8967596",
+"-87.6201020",
+"-87.6200020"
+]
+}
+],
+"f:6344 N Claremont Ave, Chicago, IL 60659": [
+{
+"place_id": 371076849,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 209572339,
+"lat": "41.9972461",
+"lon": "-87.6889406",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 8.51537346455637e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "6342-6344, North Claremont Avenue, Granville Gardens, West Ridge, Chicago, Lake View Township, Cook County, Illinois, 60645, United States",
+"boundingbox": [
+"41.9971988",
+"41.9972701",
+"-87.6890672",
+"-87.6888137"
+]
+}
+],
+"f:11063 16 1/2 Mile Rd, Sterling Heights, MI 48312": [
+{
+"place_id": 370087793,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1327896492,
+"lat": "42.5739837",
+"lon": "-83.0194748",
+"category": "amenity",
+"type": "community_centre",
+"place_rank": 30,
+"importance": 5.895399404893595e-05,
+"addresstype": "amenity",
+"name": "Bosnian American Islamic Center (BAIC)",
+"display_name": "Bosnian American Islamic Center (BAIC), 11063, 16 1/2 Mile Road, Sterling Heights, Macomb County, Michigan, 48312, United States",
+"boundingbox": [
+"42.5738501",
+"42.5740515",
+"-83.0195794",
+"-83.0193702"
+]
+}
+],
+"f:120 Mary St, Syracuse, NY 13208": [
+{
+"place_id": 350228678,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 8787455821,
+"lat": "43.0629132",
+"lon": "-76.1503352",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 6.767910276946697e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "120, Mary Street, City of Syracuse, Onondaga County, New York, 13208, United States",
+"boundingbox": [
+"43.0628632",
+"43.0629632",
+"-76.1503852",
+"-76.1502852"
+]
+}
+],
+"f:3518 Colley Ave, Norfolk, VA": [
+{
+"place_id": 393000620,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 687258945,
+"lat": "36.8780493",
+"lon": "-76.2946840",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "3518, Colley Avenue, Norfolk, Virginia, 23508, United States",
+"boundingbox": [
+"36.8779993",
+"36.8780993",
+"-76.2947340",
+"-76.2946340"
+]
+}
+],
+"f:11212 Lee Hwy, Fairfax, VA": [
+{
+"place_id": 404858868,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1188039823,
+"lat": "38.8519596",
+"lon": "-77.3315071",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "11212, Main Street, Fairfax, Virginia, 22030, United States",
+"boundingbox": [
+"38.8519096",
+"38.8520096",
+"-77.3315571",
+"-77.3314571"
+]
+}
+],
+"f:2205 Albert Ave, Columbus, OH": [
+{
+"place_id": 396034249,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 21390035,
+"lat": "40.0301990",
+"lon": "-82.9553830",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "2205, Albert Avenue, Columbus, Clinton Township, Franklin County, Ohio, 43224, United States",
+"boundingbox": [
+"40.0301490",
+"40.0302490",
+"-82.9554330",
+"-82.9553330"
+]
+}
+],
+"f:10510 Rose Ave, Los Angeles, CA": [
+{
+"place_id": 384571876,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 13293829,
+"lat": "34.0284611",
+"lon": "-118.4119292",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "10510, Rose Avenue, Palms, Los Angeles, Los Angeles County, California, 90034, United States",
+"boundingbox": [
+"34.0284111",
+"34.0285111",
+"-118.4119792",
+"-118.4118792"
+]
+}
+],
+"f:9415 Old Burke Lake Rd, Burke, VA 22015": [
+{
+"place_id": 413214030,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 109971932,
+"lat": "38.7942666",
+"lon": "-77.2706434",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "9415, Old Burke Lake Road, Burke View, Burke, Fairfax County, Virginia, 22015, United States",
+"boundingbox": [
+"38.7942166",
+"38.7943166",
+"-77.2706934",
+"-77.2705934"
+]
+}
+],
+"f:591 Industrial Mile Rd, Columbus, OH 43228": [
+{
+"place_id": 404832025,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1317024877,
+"lat": "39.9402380",
+"lon": "-83.1186327",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "591, Industrial Mile Road, Hilltop, Columbus, Franklin Township, Franklin County, Ohio, 43228, United States",
+"boundingbox": [
+"39.9401880",
+"39.9402880",
+"-83.1186827",
+"-83.1185827"
+]
+}
+],
+"f:1507 Dodona Ter SE, Leesburg, VA": [
+{
+"place_id": 412833603,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 138068546,
+"lat": "39.0910491",
+"lon": "-77.5243596",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "1507, Dodona Terrace Southeast, Village at Leesburg, Leesburg, Loudoun County, Virginia, 20175, United States",
+"boundingbox": [
+"39.0909991",
+"39.0910991",
+"-77.5244096",
+"-77.5243096"
+]
+}
+],
+"f:11830 Corona Ln, Houston, TX": [
+{
+"place_id": 411425749,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 15419304,
+"lat": "29.6949266",
+"lon": "-95.5866267",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "11830, Corona Lane, Alief, Houston, Harris County, Texas, 77072, United States",
+"boundingbox": [
+"29.6948766",
+"29.6949766",
+"-95.5866767",
+"-95.5865767"
+]
+}
+],
+"f:101 Liberty St, Glassboro, NJ": [
+{
+"place_id": 410528924,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 1463801857,
+"lat": "39.7035770",
+"lon": "-75.1036980",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "101, Liberty Street, Glassboro, Gloucester County, New Jersey, 08028, United States",
+"boundingbox": [
+"39.7035270",
+"39.7036270",
+"-75.1037480",
+"-75.1036480"
+]
+}
+],
+"f:1700 S Center St, Arlington, TX": [
+{
+"place_id": 413814105,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 120104272,
+"lat": "32.7167110",
+"lon": "-97.1041420",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "1700, South Center Street, Arlington, Tarrant County, Texas, 76010, United States",
+"boundingbox": [
+"32.7166610",
+"32.7167610",
+"-97.1041920",
+"-97.1040920"
+]
+}
+],
+"f:3296 Westerville Rd, Columbus, OH 43224": [
+{
+"place_id": 369547978,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 6542987023,
+"lat": "40.0355456",
+"lon": "-82.9530469",
+"category": "amenity",
+"type": "restaurant",
+"place_rank": 30,
+"importance": 7.29449912260169e-05,
+"addresstype": "amenity",
+"name": "Aaran Somalian Middle East Restuarant",
+"display_name": "Aaran Somalian Middle East Restuarant, 3296, Westerville Road, Mifflinville, Columbus, Mifflin Township, Franklin County, Ohio, 43224, United States",
+"boundingbox": [
+"40.0354956",
+"40.0355956",
+"-82.9530969",
+"-82.9529969"
+]
+}
+],
+"f:15200 New Hampshire Ave, Silver Spring, MD": [
+{
+"place_id": 348407117,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 143519832,
+"lat": "39.1054581",
+"lon": "-77.0036776",
+"category": "amenity",
+"type": "place_of_worship",
+"place_rank": 30,
+"importance": 6.485313191419879e-05,
+"addresstype": "amenity",
+"name": "",
+"display_name": "15200, New Hampshire Avenue, Old Salem Village, Colesville Park, Silver Spring, Montgomery County, Maryland, 20905, United States",
+"boundingbox": [
+"39.1053150",
+"39.1056626",
+"-77.0038872",
+"-77.0033374"
+]
+}
+],
+"f:5413 Backlick Rd Unit C, Springfield, VA": [],
+"f:2630 Tilghman Rd N, Wilson, NC": [
+{
+"place_id": 400497180,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 755942988,
+"lat": "35.7559269",
+"lon": "-77.9178413",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "2630, Tilghman Road North, Sherwood Forest, Wilson, Wilson County, North Carolina, 27893, United States",
+"boundingbox": [
+"35.7558769",
+"35.7559769",
+"-77.9178913",
+"-77.9177913"
+]
+}
+],
+"f:6200 Wilora Lake Rd, Charlotte, NC": [
+{
+"place_id": 341943763,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 324598222,
+"lat": "35.2073044",
+"lon": "-80.7463637",
+"category": "building",
+"type": "yes",
+"place_rank": 30,
+"importance": 7.101625085827447e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "6200, Wilora Lake Road, Eastland, Charlotte, Mecklenburg County, North Carolina, 28212, United States",
+"boundingbox": [
+"35.2071841",
+"35.2074274",
+"-80.7465132",
+"-80.7462144"
+]
+}
+],
+"f:11915 US-29, Charlotte, NC": [
+{
+"place_id": 340822212,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 577602406,
+"lat": "35.3374574",
+"lon": "-80.7086706",
+"category": "building",
+"type": "retail",
+"place_rank": 30,
+"importance": 7.101625085827447e-05,
+"addresstype": "building",
+"name": "",
+"display_name": "11915, North Tryon Street, Withrow Downs, Charlotte, Mecklenburg County, North Carolina, 28262, United States",
+"boundingbox": [
+"35.3372191",
+"35.3376956",
+"-80.7088461",
+"-80.7084951"
+]
+}
+],
+"f:13 Stewart St, Athens, OH": [
+{
+"place_id": 411829691,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 286836182,
+"lat": "39.3259196",
+"lon": "-82.0952895",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 9.99999999995449e-06,
+"addresstype": "place",
+"name": "",
+"display_name": "13, Stewart Street, Uptown, Athens, Athens Township, Athens County, Ohio, 45701, United States",
+"boundingbox": [
+"39.3258696",
+"39.3259696",
+"-82.0953395",
+"-82.0952395"
+]
+}
+],
+"f:459 Deer Park Ave, Dix Hills, NY": [
+{
+"place_id": 357846347,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 8792014825,
+"lat": "40.8048587",
+"lon": "-73.3427766",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 5.227817196913127e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "459, Deer Park Avenue, Dix Hills, Town of Huntington, Suffolk County, New York, 11746, United States",
+"boundingbox": [
+"40.8048087",
+"40.8049087",
+"-73.3428266",
+"-73.3427266"
+]
+}
+]
 }

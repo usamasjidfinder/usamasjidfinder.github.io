@@ -1177,8 +1177,1214 @@
       ],
       "jumuah_note": "from the masjid's timetable on as-sahabah.org",
       "ref": "Reported missing by a user, 2026-11-22 (Google Maps). Address and phone from as-sahabah.org; Jumu'ah khutbah 1:30 and 1:55 from its Jan 2026 timetable image (prayer-times page), which still shows the old 3435 Washington Dr address."
+    },
+    {
+      "mymasjid_id": "efdc30fc-9835-411a-ab98-35cef25b58ff",
+      "name": "First Hijrah Foundation",
+      "state": "MD",
+      "website": "https://firsthijrah.org/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "81afccad-55fc-4e67-8a4b-fa06a5f18957",
+      "masjidal_id": "QL038nKZ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "6a46b363-8d59-4e76-8198-4871518a9bd0",
+      "masjidal_id": "0xdywnLX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7706e304-33e5-492c-b7ab-31a4540e60ca",
+      "masjidal_id": "jKZpJ7AX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "05fe720a-02ec-44cb-962a-28c0b7caa2d5",
+      "masjidal_id": "wdqD54Ab",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "37dd0bd5-800f-42ec-89fc-4174be2c10b0",
+      "masjidal_id": "DAgv8BL0",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "74bab332-4052-4e25-b1f4-50a8f52b0ac7",
+      "masjidal_id": "3OA8gQLp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "203d63c6-c1b6-448d-a854-090f7a4b1a8e",
+      "masjidal_id": "pPAPyydJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "82c21a34-6ff2-4fe5-b557-5275fb3fff50",
+      "masjidal_id": "XAllE4Ab",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "235d4c15-d169-40ae-9be9-f3562b6936c5",
+      "masjidal_id": "wAaqn0A1",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "d8fcf66f-4b4f-49f9-bb90-a2d28a612b99",
+      "masjidal_id": "jKZNOkKX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "8eede3b8-225b-46f3-bd00-330ad723c83c",
+      "masjidal_id": "8KXpO5KM",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "e14db5b3-9040-4507-a174-b24d99e568e0",
+      "name": "Islamic Center of Des Moines",
+      "state": "IA",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "aa7d1424-ab04-4d69-8f14-048875b643dd",
+      "masjidal_id": "XAlz6WKb",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "8a09effe-a1d0-4884-b4ae-b998ab3d7211",
+      "masjidal_id": "OA8nrVKp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "cbcb29e1-85bd-4743-9413-41326960c932",
+      "masjidal_id": "0Lb7eVAo",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "cf0d230c-518a-465c-a605-b112f0a40ca0",
+      "masjidal_id": "0Lb78DAo",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "52037ffb-51a0-495e-a83c-7b883389d1ed",
+      "masjidal_id": "9L2eO3KZ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "d9d22cf2-08a3-47b2-b33d-2a341714c184",
+      "masjidal_id": "xdyqZ3dX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "327785ce-16d8-4c52-adaa-fac3268e54ae",
+      "name": "Masjid Al-Huda Center",
+      "state": "MO",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "d42f2180-621f-4e27-a23c-a0c3be634179",
+      "masjidal_id": "rGAE6Ndn",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "0da5c2ef-53ec-46ee-b920-7911979a26d0",
+      "masjidal_id": "VL4vkDdx",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "3ce1ad41-e30c-4fe1-9c7c-e97beca61891",
+      "masjidal_id": "VKpbebAP",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "43cb32dc-c025-4a38-81c7-24f55508e4d1",
+      "name": "Madinatul Uloom Institute",
+      "state": "FL",
+      "website": "http://mymadina.org",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "fc242034-cf4e-40e6-a96d-8b97c9bc7405",
+      "masjidal_id": "y0LbkNAo",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "5ef5e1e6-88c3-42dd-9d99-a10ab58f6706",
+      "masjidal_id": "wLVOGqAJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "ba77c811-5bcb-4288-93a0-a77ba69dde2d",
+      "masjidal_id": "4KBvn2K5",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "4f0fa21c-7425-496f-bdc9-350f8681b788",
+      "masjidal_id": "nL1JbjAa",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "c1867882-6e1e-4a75-8a47-8f34b1a4efe0",
+      "name": "IICC - Masjid Al Ikhlas",
+      "state": "GA",
+      "website": "http://www.ikmia.org",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "376980fe-9df6-4cdd-b65d-5d14a4fb000d",
+      "masjidal_id": "ZyLjjJLQ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7edf2bc7-a0c9-4fc8-91ed-69c14407ac65",
+      "masjidal_id": "PAPyordJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "433fa864-f120-4f01-8fa1-fa779c960ad8",
+      "masjidal_id": "kK3G51Ke",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "4fb1ef01-31f1-4939-9e08-13e0c48b59cf",
+      "masjidal_id": "keLQn7AM",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "deb37b3c-5b07-4f23-bbe3-6d36b6ab3eb3",
+      "masjidal_id": "Vdw3P8de",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7cfd1da3-6f6d-4784-85fa-83d1830cc6bb",
+      "masjidal_id": "E5Av2wAX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "096a92a4-8f27-4b5e-9687-1887f9afcd5e",
+      "masjidal_id": "VGA66MAe",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "688951c0-4a2b-4447-9f60-dc06d529f2d4",
+      "name": "Attakwa Mosque",
+      "state": "SD",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "a4c3a473-68a5-4459-9eb1-269a6cfaacfe",
+      "masjidal_id": "Vdwq2BLe",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "bd532fcc-f308-46fa-901f-51f65fc70188",
+      "masjidal_id": "OA8mV3dp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7bd5fdab-7d7a-434e-ac6b-a69a2fe5a57e",
+      "masjidal_id": "MjKZWoLX",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "3108d589-c5eb-4e11-9f1b-d26aa6fd2f55",
+      "masjidal_id": "wdqDBPAb",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "f506f0fe-c225-4107-b9b7-e4cb733b308e",
+      "masjidal_id": "OA8axrdp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "72145530-4294-4cc3-83f4-5635089e7f76",
+      "masjidal_id": "eLQODbdM",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "e2dc5afa-0e42-4a50-b500-4e64ee4adee9",
+      "masjidal_id": "wdqzVlKb",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "fd75e991-175a-4a29-b7a6-031ba8513939",
+      "name": "Islamic Center of New Mexico",
+      "state": "NM",
+      "website": "http://www.icnm-abq.org/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7c83addb-1209-4aa9-a11a-56570f744c25",
+      "masjidal_id": "VKpDOJKP",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "114e0a08-c6e2-4758-a7e8-cd4052f37f57",
+      "masjidal_id": "nwAapRL1",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "a8842f52-7735-4c51-abc3-cb63ddc2aff0",
+      "masjidal_id": "ZyLj5bKQ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "d3341698-8f2b-4698-bdbd-9d354c0c4ec6",
+      "masjidal_id": "6kK3wyKe",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "60c6b73a-5eb9-4aab-8aae-bbee39c0bad4",
+      "masjidal_id": "wLVzjqLJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "6d46060c-7bbb-438f-a5ff-ec39c89a0db6",
+      "masjidal_id": "3OA8MOdp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "77de0a55-b260-4353-87fa-9c55216008e6",
+      "masjidal_id": "wAaqPxA1",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "45ea3109-4082-42b2-8b6e-0faaafdb973a",
+      "masjidal_id": "OA8mbDdp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "3b180285-15d1-4fa3-bfbb-7a2c5dc1fe3f",
+      "name": "Islamic Society of Akron and Kent",
+      "state": "OH",
+      "website": "https://isak.us/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "bd9e993b-b65b-4850-8a01-b5dfad3b45c0",
+      "masjidal_id": "kAk2jQLq",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "1ab65241-53ea-4211-bc1c-e14d607f99f9",
+      "masjidal_id": "EdoewBL7",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "cdbc0c1d-bae9-419b-b1f5-d307383c1fa9",
+      "masjidal_id": "wAaqYeA1",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "2b9cc47e-7bf1-4d25-8913-7950a1cb1f58",
+      "name": "Masjid Mu'ath Bin Jabal",
+      "state": "MI",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "51a9b970-76dd-45e7-9b85-41dcfb04e77c",
+      "masjidal_id": "oxdNvPdV",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "c93c0b67-a044-4183-b782-f78084d4c146",
+      "masjidal_id": "pPAPpXAJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "918f9081-364b-4b66-962d-4faab209ddcf",
+      "masjidal_id": "xwLVpqdJ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "2f370278-c841-418a-849b-5b54e0ca502d",
+      "name": "Gallup Islamic Center",
+      "state": "NM",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "e87d4492-4733-48c4-8abb-644977d297aa",
+      "masjidal_id": "4KB9xWd5",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "05892a22-7fae-4d77-af26-d8f9ae78c370",
+      "masjidal_id": "pArjV5Ab",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "852a8f26-68a0-43b2-abbc-d928bb7c7197",
+      "name": "South Suburban Islamic Center Of Harvey",
+      "state": "IL",
+      "website": "https://www.facebook.com/HarveyMasjid/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7f50365a-f851-4431-81d3-dd21985e5170",
+      "masjidal_id": "b3AOO4Ae",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "9e3db9dd-2a48-4362-ad56-325934593cf0",
+      "name": "Al-Taqwa Islamic Center",
+      "state": "MO",
+      "website": "https://www.altaqwacenter.org/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "a432df65-827c-4d9c-9995-66decd0c1faf",
+      "name": "Masjed of Kent",
+      "state": "OH",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "5d4c8e09-8f4f-42ed-b4b4-390ba79f2588",
+      "masjidal_id": "MA58bDLr",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "2c6d223d-73a8-413c-b4a6-b15aba8f73d8",
+      "masjidal_id": "DAgvoeL0",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "9a82e6f1-39ba-4094-bb71-7ba716004e7e",
+      "masjidal_id": "OA82prKp",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "b0299e2c-bc9e-4ecc-90b0-c1dd055920a7",
+      "masjidal_id": "yLjOePAQ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "e3931cec-4a74-44db-8e50-4c494f786f35",
+      "name": "Lighthouse Mosque",
+      "state": "CA",
+      "website": "https://www.lighthousemosque.org/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "2e00c26f-f523-44c8-92f6-043f994f7717",
+      "masjidal_id": "QKMnW1LB",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "4915aa81-66e0-478a-88d6-b414c5627f35",
+      "name": "Islamic Society of Princess Anne",
+      "state": "MD",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "a558757f-7aea-454b-81ed-e616b9343bbf",
+      "name": "Islamic Center of Sioux Falls",
+      "state": "SD",
+      "website": "https://islamiccenterofsiouxfalls.com/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "e8d8266b-a000-45c5-9b19-097254678cbd",
+      "masjidal_id": "adJqxqAk",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "2247ffba-49de-4ec3-9c6d-dc53ec6e2380",
+      "masjidal_id": "9L21jNKZ",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "1143f349-7c15-4ac4-b407-c8ce168a451e",
+      "masjidal_id": "wdqDRZAb",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "aefcddd6-5ebf-4de6-8f2b-02a5ef787915",
+      "name": "Islamic Center of Topeka",
+      "state": "KS",
+      "website": "http://topekamosque.org/",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "34307215-cf98-440f-96bf-06864411279a",
+      "name": "Yunus Emre Muslim Community Center",
+      "state": "OH",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "82999ad0-8d45-4359-b4b9-94bbdc5f0fd4",
+      "masjidal_id": "wAa3N8K1",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "faa0b53e-4ceb-447d-8ae0-6ae4385034af",
+      "masjidal_id": "xdNX3eLV",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "61390753-77c0-4feb-953c-c8f63520786d",
+      "masjidal_id": "JAm9g9AR",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "8fc0ad8b-73d8-4e22-b968-ea7a85470adc",
+      "name": "Islamic Center of Greater Saint Joseph",
+      "state": "MO",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "7198c4bf-69c8-44c6-8bb7-f111446a8ca8",
+      "masjidal_id": "GA6gRrde",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "4e591a9a-cc4d-4442-9469-9a1f7384d768",
+      "masjidal_id": "4nL1PgKa",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "42d4a5c3-25a8-43a5-925d-7fe0c7505a45",
+      "masjidal_id": "0kAk6aLq",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "mymasjid_id": "fd4ccc05-491d-4c67-a12c-086662f69fe1",
+      "name": "Burmese Muslim Education & Community Center",
+      "state": "IN",
+      "ref": "My-Masjid timetable (time.my-masjid.com), matched by address, 2026-12-02"
+    },
+    {
+      "name": "Masjid Dawatul Islam",
+      "address": "640 Thayer St, Akron, OH 44310",
+      "city": "Akron",
+      "state": "OH",
+      "zip": "44310",
+      "mymasjid_id": "24251650-e1a9-4a19-8f93-56252bf40410",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Markaz Masjid",
+      "address": "115 Woltz Ave, Buffalo, NY 14212",
+      "city": "Buffalo",
+      "state": "NY",
+      "zip": "14212",
+      "mymasjid_id": "2381f608-bd5e-4338-875e-e0b87cdc0c1c",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Jamia Ashrafia",
+      "address": "270 Loepere St, Buffalo, NY 14211",
+      "city": "Buffalo",
+      "state": "NY",
+      "zip": "14211",
+      "mymasjid_id": "fdd82110-d228-4fd7-82b4-754fda63d9bb",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Miftahul Islam",
+      "address": "552 Fargo Ave, Buffalo, NY 14213",
+      "city": "Buffalo",
+      "state": "NY",
+      "zip": "14213",
+      "mymasjid_id": "139be101-4157-4388-aa8f-6fa483e62664",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 42.910643,
+      "lon": -78.897554
+    },
+    {
+      "name": "Masjid al-Quba",
+      "address": "1400 Buford Hwy NE, Buford, GA 30518",
+      "city": "Buford",
+      "state": "GA",
+      "zip": "30518",
+      "mymasjid_id": "18f484c5-5b93-483b-b9bf-eaa989d5cea2",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of Northeast Ohio",
+      "address": "12740 Lorain Ave, Cleveland, OH 44111",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44111",
+      "mymasjid_id": "4685cbb7-d517-41ed-9e5a-eed604527e82",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Rasool Allah",
+      "address": "9400 Detroit Ave, Cleveland, OH 44102",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44102",
+      "mymasjid_id": "3b01ba9a-d1a6-48cf-95ef-422375d39d70",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "masjidbox_slug": "mra"
+    },
+    {
+      "name": "Clifton Blue Mosque",
+      "address": "492 Clifton Ave, Clifton, NJ 07011",
+      "city": "Clifton",
+      "state": "NJ",
+      "zip": "07011",
+      "mymasjid_id": "ef1c7826-abb1-4a2c-a8c7-0311d45f1754",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Alhuda Islamic Association",
+      "address": "8835 Warren Ave, Dearborn, MI 48126",
+      "city": "Dearborn",
+      "state": "MI",
+      "zip": "48126",
+      "mymasjid_id": "003544d7-a55a-48a2-8b65-e90b6d7aad60",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Tawheed Islamic Center",
+      "address": "7021 Village Pkwy, Dublin, CA 94568",
+      "city": "Dublin",
+      "state": "CA",
+      "zip": "94568",
+      "mymasjid_id": "78b40491-6eb8-47fc-8bec-321456dd0850",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Noor Islamic Cultural Center",
+      "address": "5001 Wilcox Rd, Dublin, OH 43016",
+      "city": "Dublin",
+      "state": "OH",
+      "zip": "43016",
+      "mymasjid_id": "ec4b82c0-a81a-4589-b921-47a2f7f7294c",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of America-NJ",
+      "address": "215 North Oraton Pkwy, East Orange, NJ 07017",
+      "city": "East Orange",
+      "state": "NJ",
+      "zip": "07017",
+      "mymasjid_id": "25f5eca6-e3eb-48e9-8292-f530d9a5d7ac",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "masjidbox_slug": "islamic-center-of-america"
+    },
+    {
+      "name": "Islamic Center of San Diego East County",
+      "address": "833 Broadway, El Cajon, CA 92021",
+      "city": "El Cajon",
+      "state": "CA",
+      "zip": "92021",
+      "mymasjid_id": "4d02ea62-a68a-42cf-9b96-69c1f534cfdc",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid El Rahms",
+      "address": "10911 Pellicano Dr, El Paso, TX 79935",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79935",
+      "mymasjid_id": "a505f16b-9a34-40f7-8ecb-c028505c4751",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al Tawheed",
+      "address": "9011 Elk Grove Florin Rd, Elk Grove, CA 95624",
+      "city": "Elk Grove",
+      "state": "CA",
+      "zip": "95624",
+      "mymasjid_id": "3bca5bbf-e9a6-421b-8ea4-87e87f29bcd8",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Foundation for Islamic Education",
+      "address": "201 Sharp Ln, Exton, PA 19341",
+      "city": "Exton",
+      "state": "PA",
+      "zip": "19341",
+      "mymasjid_id": "423629b0-f6cc-4d99-a331-3948c3ed1197",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 40.057196,
+      "lon": -75.640911
+    },
+    {
+      "name": "Hilal Islamic Center",
+      "address": "2810 Old Lee Hwy Suite 100, Fairfax, VA 22031",
+      "city": "Fairfax",
+      "state": "VA",
+      "zip": "22031",
+      "mymasjid_id": "7fc15d70-f237-4c08-b292-2bc99ce483b2",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 38.874593,
+      "lon": -77.24165
+    },
+    {
+      "name": "Masjid Taqwa",
+      "address": "2019 Chartwell Dr, Fort Wayne, IN 46816",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "zip": "46816",
+      "mymasjid_id": "37d7e48e-c082-442b-8f51-8ae9cb198fbd",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al-Kauthar",
+      "address": "1320 E Rudisill Blvd, Fort Wayne, IN 46806",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "zip": "46806",
+      "mymasjid_id": "93b7bad9-f3ef-4e21-b951-410a108300c8",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Muhajireen",
+      "address": "5900 Turtle Creek Dr, Fort Wayne, IN 46816",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "zip": "46816",
+      "mymasjid_id": "a5526695-2073-42a6-8b01-5956537ea74d",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Quba",
+      "address": "8631 Decatur Rd, Fort Wayne, IN 46816",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "zip": "46816",
+      "mymasjid_id": "97571602-4bd8-43f7-b8e0-ac3512ff4cac",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Society of Fort Wayne",
+      "address": "6027 Wayne Trce, Fort Wayne, IN 46816",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "zip": "46816",
+      "mymasjid_id": "0ef10f40-e813-40ff-8811-1ef68345e58d",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Dar-e-Butool",
+      "address": "44920 Osgood Rd, Fremont, CA 94539",
+      "city": "Fremont",
+      "state": "CA",
+      "zip": "94539",
+      "mymasjid_id": "47186b6a-9370-48ab-ab73-ce08431ba0b7",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al Kausar",
+      "address": "6221 W Glendale Ave, Glendale, AZ 85301",
+      "city": "Glendale",
+      "state": "AZ",
+      "zip": "85301",
+      "mymasjid_id": "51e5776e-92a5-47bc-8ffc-40e685eca8ee",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Muslim Students Mosque (Michigan Tech)",
+      "address": "2001 Woodmar Dr, Houghton, MI 49931",
+      "city": "Houghton",
+      "state": "MI",
+      "zip": "49931",
+      "mymasjid_id": "0b7437f8-2ee4-407a-83a3-f23990ca3f0a",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Bear Creek Islamic Center",
+      "address": "17250 Coventry Park Dr, Houston, TX 77084",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77084",
+      "mymasjid_id": "644e7180-f29d-4dce-bdff-1659d6f36264",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 29.861948,
+      "lon": -95.671832
+    },
+    {
+      "name": "Masjid Gul",
+      "address": "14366A Memorial Dr, Houston, TX 77079",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77079",
+      "mymasjid_id": "5f5c6748-a445-4d99-ab34-c85e03f8a02b",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 29.770253,
+      "lon": -95.600056
+    },
+    {
+      "name": "MAS Katy Center",
+      "address": "1800 Baker Rd, Houston, TX 77094",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77094",
+      "mymasjid_id": "cf7e553b-3b05-4892-afa7-93c8957937fc",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Isa-Ibne-Maryam",
+      "address": "13195 Veterans Memorial Dr, Houston, TX 77014",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77014",
+      "mymasjid_id": "281a165d-92c7-457c-acc7-c33b7fad667e",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al Salaam",
+      "address": "4342 NE Antioch Rd, Kansas City, MO 64117",
+      "city": "Kansas City",
+      "state": "MO",
+      "zip": "64117",
+      "mymasjid_id": "dfdfc08d-8784-4739-beaa-40ed6a63b852",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Noor Ul Yaqeen",
+      "address": "134 N Hardesty Ave, Kansas City, MO 64123",
+      "city": "Kansas City",
+      "state": "MO",
+      "zip": "64123",
+      "mymasjid_id": "c5252af0-7781-40c3-b654-63778ebe2175",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al-Ansar",
+      "address": "5245 NW 7th Ave, Miami, FL 33127",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33127",
+      "mymasjid_id": "09a400ba-fd7e-4ea2-a8d0-46da5808aebf",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Missoula Islamic Society",
+      "address": "715 Kensington Ave Suite 17, Missoula, MT 59801",
+      "city": "Missoula",
+      "state": "MT",
+      "zip": "59801",
+      "mymasjid_id": "16138820-b8a2-4b73-b773-d92445276207",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 46.853276,
+      "lon": -114.008137
+    },
+    {
+      "name": "Islamic Society of Sheboygan",
+      "address": "9110 Sauk Trail Rd, Oostburg, WI 53070",
+      "city": "Oostburg",
+      "state": "WI",
+      "zip": "53070",
+      "mymasjid_id": "2408693d-e07c-4f0d-b848-86d4143dc4a3",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Riyadul Jannah",
+      "address": "1924 Triplett St, Owensboro, KY 42303",
+      "city": "Owensboro",
+      "state": "KY",
+      "zip": "42303",
+      "mymasjid_id": "07a965b2-0f9c-460c-9312-ffbc0e10a78f",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of Ventura County",
+      "address": "271 Riverpark Blvd, Oxnard, CA 93036",
+      "city": "Oxnard",
+      "state": "CA",
+      "zip": "93036",
+      "mymasjid_id": "b71c9c4c-dc66-40ac-80fb-b923e6a867be",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Diyanet Silicon Valley",
+      "address": "111 Hazel Ave, Redwood City, CA 94061",
+      "city": "Redwood City",
+      "state": "CA",
+      "zip": "94061",
+      "mymasjid_id": "1cb821d0-9211-4693-8c38-846a45742ade",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of Reidsville",
+      "address": "513 S Main St, Reidsville, NC 27320",
+      "city": "Reidsville",
+      "state": "NC",
+      "zip": "27320",
+      "mymasjid_id": "f509311a-08d7-4666-bc0f-b16da59a2475",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "masjidbox_slug": "the-islamic-center-of-reidsville"
+    },
+    {
+      "name": "Masjid Imam-e-Azam",
+      "address": "9261 Folsom Blvd Suite 300, Sacramento, CA 95826",
+      "city": "Sacramento",
+      "state": "CA",
+      "zip": "95826",
+      "mymasjid_id": "89cf5ea9-333e-4782-bc86-23740c770905",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02",
+      "lat": 38.562936,
+      "lon": -121.355629
+    },
+    {
+      "name": "Islamic Community of Salinas",
+      "address": "35 W Market St, Salinas, CA 93901",
+      "city": "Salinas",
+      "state": "CA",
+      "zip": "93901",
+      "mymasjid_id": "0a08783d-a1c5-48fc-90d7-46cd98c772ae",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Al Rahma",
+      "address": "418 W San Mateo Rd, Santa Fe, NM 87505",
+      "city": "Santa Fe",
+      "state": "NM",
+      "zip": "87505",
+      "mymasjid_id": "189755c9-12e3-4e28-8903-7c8da2916f37",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Northern Nevada Muslim Community Center",
+      "address": "1855 Oddie Blvd, Sparks, NV 89431",
+      "city": "Sparks",
+      "state": "NV",
+      "zip": "89431",
+      "mymasjid_id": "8f8ac74a-11a8-4495-8cce-275610de4528",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Al Nasr",
+      "address": "500 Bridge St, Willingboro, NJ 08046",
+      "city": "Willingboro",
+      "state": "NJ",
+      "zip": "08046",
+      "mymasjid_id": "bac91941-9b15-4b14-ae23-22acaab166a7",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Jamia Masjid As Salam",
+      "address": "2118 Bath Ave, Brooklyn, NY 11214",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11214",
+      "mymasjid_id": "efc7fb86-ca78-434a-a10f-367b8b4fa777",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of Chicago",
+      "address": "303 E Chicago Ave, Chicago, IL 60611",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60611",
+      "mymasjid_id": "78582a60-85e8-4b14-a177-8d81e402c45d",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Bosnian American Islamic Center (BAIC)",
+      "address": "11063 16 1/2 Mile Rd, Sterling Heights, MI 48312",
+      "city": "Sterling Heights",
+      "state": "MI",
+      "zip": "48312",
+      "mymasjid_id": "f1d11422-065a-49c2-9060-2d60626e4d5c",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "name": "Burmese Muslim Community Center of Syracuse",
+      "address": "120 Mary St, Syracuse, NY 13208",
+      "city": "Syracuse",
+      "state": "NY",
+      "zip": "13208",
+      "mymasjid_id": "073d3fac-0d3e-47d5-8762-df3081551bf0",
+      "ref": "From the My-Masjid directory (time.my-masjid.com), added 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "dic",
+      "name": "Downtown Islamic Center",
+      "state": "IL",
+      "website": "https://www.dtislamiccenter.org/",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/dic), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "adams",
+      "masjidal_id": "x8K9R7Lp",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/adams), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-center-of-north-phoenix",
+      "masjidal_id": "0aAeYXAj",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-center-of-north-phoenix), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-umar-ibn-al-khatab",
+      "name": "Masjid Umar Ibn Al Khattab",
+      "state": "CT",
+      "website": "https://masjid-umar-ibn-al-khattab.business.site",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-umar-ibn-al-khatab), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-society-of-greater-kansas-city",
+      "masjidal_id": "0AWMNyKj",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-society-of-greater-kansas-city), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-center-of-manhattan",
+      "name": "Islamic Center of Manhattan",
+      "state": "KS",
+      "website": "https://icmks.org/",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-center-of-manhattan), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-mu'ath-bin-jaal",
+      "masjidal_id": "8L7k5WL5",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-mu'ath-bin-jaal), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "mcmc",
+      "masjidal_id": "3wdq6lKb",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/mcmc), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "icpc",
+      "masjidal_id": "Vdw3k0de",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/icpc), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "mustafa-center",
+      "masjidal_id": "wdqv4PKb",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/mustafa-center), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-an-nur-roanoke-va",
+      "masjidal_id": "vOLnOnAM",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-an-nur-roanoke-va), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-community-of-as-salaam-in-michigan",
+      "name": "Masjid As Salaam",
+      "state": "MI",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-community-of-as-salaam-in-michigan), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-assunnah-and-dawah-center",
+      "masjidal_id": "nL14P2Ka",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-assunnah-and-dawah-center), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-rahman-islamic-center-1683860092910",
+      "masjidal_id": "nL1JM6Aa",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-rahman-islamic-center-1683860092910), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "al-farooq-islamic-center",
+      "masjidal_id": "8L7m6Bd5",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/al-farooq-islamic-center), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "alnoor-islamic-center-nc",
+      "masjidal_id": "8K9OrJAp",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/alnoor-islamic-center-nc), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "mtwsnc",
+      "masjidal_id": "wLVzeeLJ",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/mtwsnc), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-center-ridge-ave",
+      "name": "Ridge Avenue Islamic Center",
+      "state": "PA",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-center-ridge-ave), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "omar-masjid",
+      "name": "Masjid Omar Ibn El-Khattab",
+      "state": "OH",
+      "website": "https://www.masjidomarohio.org/",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/omar-masjid), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "islamic-center-of-pflugerville",
+      "masjidal_id": "p8KX2YAM",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/islamic-center-of-pflugerville), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-as-sahaba",
+      "name": "Masjid As-Sahaba",
+      "state": "OH",
+      "address": "2535 Cleveland Ave, Columbus, OH 43211",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-as-sahaba), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjid-al-ikhlas-1683397334609",
+      "name": "Masjid Al-Ikhlas",
+      "state": "NY",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjid-al-ikhlas-1683397334609), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "masjidhamza",
+      "masjidal_id": "3OA8yXdp",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/masjidhamza), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "memphis-islamic-center",
+      "masjidal_id": "1QL0gbKZ",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/memphis-islamic-center), matched by address, 2026-12-02"
+    },
+    {
+      "masjidbox_slug": "darelsalam",
+      "name": "Dar El Salaam Islamic Center",
+      "state": "TX",
+      "address": "500 West Road to Six Flags Street, Arlington, TX",
+      "ref": "Masjidbox prayer-times page (masjidbox.com/prayer-times/darelsalam), matched by address, 2026-12-02"
+    },
+    {
+      "name": "Masjid Ash-Shura",
+      "address": "3518 Colley Ave, Norfolk, VA",
+      "city": "Norfolk",
+      "state": "VA",
+      "masjidbox_slug": "masjid-ashu-ashura",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/masjid-ashu-ashura), added 2026-12-02"
+    },
+    {
+      "name": "ADAMS Center Fairfax",
+      "address": "11212 Lee Hwy, Fairfax, VA",
+      "city": "Fairfax",
+      "state": "VA",
+      "masjidbox_slug": "adams-center-1727477847436",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/adams-center-1727477847436), added 2026-12-02"
+    },
+    {
+      "name": "Alrahma Mosque",
+      "address": "2205 Albert Ave, Columbus, OH",
+      "city": "Columbus",
+      "state": "OH",
+      "masjidbox_slug": "alraham-mosque",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/alraham-mosque), added 2026-12-02"
+    },
+    {
+      "name": "New Mosque Los Angeles",
+      "address": "10510 Rose Ave, Los Angeles, CA",
+      "city": "Los Angeles",
+      "state": "CA",
+      "masjidbox_slug": "new-mosque-los-angeles",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/new-mosque-los-angeles), added 2026-12-02"
+    },
+    {
+      "name": "As-Salikeen Islamic Center",
+      "address": "9415 Old Burke Lake Rd, Burke, VA 22015",
+      "city": "Burke",
+      "state": "VA",
+      "zip": "22015",
+      "masjidbox_slug": "as-salikeen-islamic-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/as-salikeen-islamic-center), added 2026-12-02"
+    },
+    {
+      "name": "AbuBakar Asaddiq Islamic Center",
+      "address": "591 Industrial Mile Rd, Columbus, OH 43228",
+      "city": "Columbus",
+      "state": "OH",
+      "zip": "43228",
+      "masjidbox_slug": "abubakar-asaddiq-islamic-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/abubakar-asaddiq-islamic-center), added 2026-12-02"
+    },
+    {
+      "name": "Loudoun Islamic Center",
+      "address": "1507 Dodona Ter SE, Leesburg, VA",
+      "city": "Leesburg",
+      "state": "VA",
+      "masjidbox_slug": "loudoun-islamic-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/loudoun-islamic-center), added 2026-12-02"
+    },
+    {
+      "name": "Muhammadi Masjid",
+      "address": "11830 Corona Ln, Houston, TX",
+      "city": "Houston",
+      "state": "TX",
+      "masjidbox_slug": "muhammadi-masjid-and-madrisah-darusalam-inc.",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/muhammadi-masjid-and-madrisah-darusalam-inc.), added 2026-12-02"
+    },
+    {
+      "name": "Glassboro Islamic Center",
+      "address": "101 Liberty St, Glassboro, NJ",
+      "city": "Glassboro",
+      "state": "NJ",
+      "masjidbox_slug": "glassboro-islamic-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/glassboro-islamic-center), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Society of Arlington, Texas (ISAT)",
+      "address": "1700 S Center St, Arlington, TX",
+      "city": "Arlington",
+      "state": "TX",
+      "masjidbox_slug": "isat",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/isat), added 2026-12-02"
+    },
+    {
+      "name": "Abu Hurairah Mosque",
+      "address": "3296 Westerville Rd, Columbus, OH 43224",
+      "city": "Columbus",
+      "state": "OH",
+      "zip": "43224",
+      "masjidbox_slug": "abu-hurairah-mosque",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/abu-hurairah-mosque), added 2026-12-02"
+    },
+    {
+      "name": "Muslim Community Center (MCC)",
+      "address": "15200 New Hampshire Ave, Silver Spring, MD",
+      "city": "Silver Spring",
+      "state": "MD",
+      "masjidbox_slug": "muslim-community-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/muslim-community-center), added 2026-12-02"
+    },
+    {
+      "name": "Masjid Ibadur-Rahman",
+      "address": "5413 Backlick Rd Unit C, Springfield, VA 22151",
+      "city": "Springfield",
+      "state": "VA",
+      "masjidbox_slug": "masjid-ibadur-rahman",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/masjid-ibadur-rahman), added 2026-12-02",
+      "lat": 38.803778,
+      "lon": -77.183803,
+      "zip": "22151"
+    },
+    {
+      "name": "Islamic Center of Wilson",
+      "address": "2630 Tilghman Rd N, Wilson, NC",
+      "city": "Wilson",
+      "state": "NC",
+      "masjidbox_slug": "islamic-center-of-wilson",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/islamic-center-of-wilson), added 2026-12-02"
+    },
+    {
+      "name": "ICBNC",
+      "address": "6200 Wilora Lake Rd, Charlotte, NC",
+      "city": "Charlotte",
+      "state": "NC",
+      "masjidbox_slug": "icbnc",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/icbnc), added 2026-12-02"
+    },
+    {
+      "name": "University Muslim Community Center",
+      "address": "11915 US-29, Charlotte, NC",
+      "city": "Charlotte",
+      "state": "NC",
+      "masjidbox_slug": "university-muslim-community-center",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/university-muslim-community-center), added 2026-12-02"
+    },
+    {
+      "name": "Islamic Center of Athens",
+      "address": "13 Stewart St, Athens, OH",
+      "city": "Athens",
+      "state": "OH",
+      "masjidbox_slug": "islamic-center-of-athens-oh",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/islamic-center-of-athens-oh), added 2026-12-02"
+    },
+    {
+      "name": "United American Muslim Association (Dix Hills)",
+      "address": "459 Deer Park Ave, Dix Hills, NY",
+      "city": "Dix Hills",
+      "state": "NY",
+      "masjidbox_slug": "suleymaniye-mosque-1737157056340",
+      "ref": "From Masjidbox (masjidbox.com/prayer-times/suleymaniye-mosque-1737157056340), added 2026-12-02"
     }
   ],
   "_watch_help": "jumuah_watch: {url, label} or {url, seen}. Each daily run re-reads the page. With label ('<label> at <time>'), a new time replaces the hand entry. With seen (the midday times found next to Jumu'ah words when it was set up), the hand entry stays and any difference opens a GitHub issue. A page that is gone or unreadable also opens an issue.",
-  "_masjiddashboard_help": "masjiddashboard_id: the companyId from a masjid's MasjidDashboard prayer widget. Its times replace Masjidal's for that masjid."
+  "_masjiddashboard_help": "masjiddashboard_id: the companyId from a masjid's MasjidDashboard prayer widget. Its times replace Masjidal's for that masjid.",
+  "_sources_help": "mymasjid_id: the masjid's GUID on My-Masjid (time.my-masjid.com/timingscreen/<id>); masjidbox_slug: its page name on Masjidbox (masjidbox.com/prayer-times/<slug>). Both are read daily and linked in the listing. Their times are used when the masjid has no other timetable, or when the current one is stale or has no iqamah and theirs passes the checks. The website scan also finds both on masjid homepages."
 }

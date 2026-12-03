@@ -291,6 +291,127 @@ def src_masjiddashboard(cid, today, n=7):
     return {"days": days, "jumuah": jumuah, "source": "MasjidDashboard (the masjid's website)"}
 
 
+class _Pace:
+    """One request at a time per service, spaced out; My-Masjid answers 429 to anything faster."""
+
+    def __init__(self, gap):
+        self.gap, self.lock, self.last = gap, __import__("threading").Lock(), 0.0
+
+    def get(self, url, tries=4):
+        for n in range(tries):
+            with self.lock:
+                wait = self.gap - (time.time() - self.last)
+                if wait > 0:
+                    time.sleep(wait)
+                self.last = time.time()
+                try:
+                    return http_get(url, timeout=25)
+                except urllib.error.HTTPError as e:
+                    if e.code != 429 or n == tries - 1:
+                        raise
+                    time.sleep(10 * (n + 1))
+                    self.last = time.time()
+
+
+_MYMASJID = _Pace(1.3)
+_MASJIDBOX = _Pace(0.4)
+_FIVE = [("fajr", "fajr"), ("zuhr", "dhuhr"), ("asr", "asr"), ("maghrib", "maghrib"), ("isha", "isha")]
+
+
+def _midday(t):
+    """A Jumu'ah time that can be real (11:00 AM-5:00 PM); placeholders like 12:00 AM are not."""
+    return 660 <= (minutes(t) or 0) <= 1020
+
+
+def _jumuah_fix(t):
+    """'1:30 AM' is a typo for 1:30 PM; anything else outside midday (12:00 AM, 11:30 PM) is dropped."""
+    m = minutes(t)
+    if m is not None and 60 <= m < 240:
+        t = fmt12(m // 60 + 12, m % 60)
+    return t if _midday(t) else None
+
+
+def _day_label(d):
+    return d.strftime("%A, %b %d, %Y").replace(" 0", " ")
+
+
+def src_mymasjid(guid, today, n=7):
+    """My-Masjid (time.my-masjid.com): the masjid's whole year in one request, clock times already
+    local (daylight saving included)."""
+    j = json.loads(_MYMASJID.get("https://time.my-masjid.com/api/TimingsInfoScreen/GetMasjidMultipleTimings?GuidId="
+                                 + urllib.parse.quote(guid)))
+    t = j.get("model") or {}
+    by = {(x.get("month"), x.get("day")): x for x in t.get("salahTimings") or []}
+    first = lambda x, k: ((x.get(k) or [{}])[0] or {})
+    days = []
+    for i in range(n):
+        d = today + dt.timedelta(days=i)
+        x = by.get((d.month, d.day))
+        if not x:
+            continue  # e.g. Feb 29 in a 365-day table
+        adhan = {k2: norm_time(first(x, k1).get("salahTime")) for k1, k2 in _FIVE}
+        adhan["sunrise"] = norm_time(first(x, "shouruq").get("salahTime"))
+        adhan = {k: adhan[k] for k in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"]}
+        iq = {k2: norm_time(first(x, k1).get("iqamahTime")) for k1, k2 in _FIVE}
+        days.append({"date": _day_label(d), "hijri": "", "adhan": adhan,
+                     "iqamah": {k: v for k, v in iq.items() if v}})
+    if not days or not any(days[0]["adhan"].values()):
+        raise RuntimeError("my-masjid: no timetable for today")
+    jumuah = []
+    if (t.get("masjidSettings") or {}).get("showJumahTime"):  # off = the masjid hides its Jumu'ah on My-Masjid
+        for s in t.get("jumahSalahIqamahTimings") or []:
+            st, iq = norm_time(s.get("time")), norm_time(s.get("iqamahTime"))
+            if st and _midday(st) and st not in [x["start"] for x in jumuah]:
+                jumuah.append({"start": st, **({"iqamah": iq} if iq and iq != st else {})})
+    return {"days": days, "jumuah": jumuah, "source": "My-Masjid (set by masjid)",
+            "link": {"name": "My-Masjid", "url": f"https://time.my-masjid.com/timingscreen/{guid}"}}
+
+
+def src_masjidbox(slug, today, n=7):
+    """Masjidbox public prayer-times page: 7 days of adhan, iqamah and Jumu'ah, embedded in the page as
+    ISO times in the masjid's own time zone."""
+    url = f"https://masjidbox.com/prayer-times/{urllib.parse.quote(slug)}"
+    h = _MASJIDBOX.get(url)
+    ath = re.search(r"athany:\$R\[\d+\]=\{([^}]*)\}", h)
+    show_iq = not ath or "showIqamah:!1" not in ath[1]
+    tm = lambda s: norm_time(s[11:16]) if s else None
+    days, jumuah = [], []
+    for blk in re.split(r'\$R\[\d+\]=\{fajr:"(?=[^"]*",date:")', h)[1:]:
+        blk = 'fajr:"' + blk.split("special:")[0]
+        main, _, iqp = blk.partition("iqamah:")
+        get = lambda part, k: (re.search(rf'(?<![\w]){k}:"(\d{{4}}-\d\d-\d\dT[^"]+)"', part) or [None, None])[1]
+        date = get(main, "date")
+        if not date:
+            continue
+        d = dt.date.fromisoformat(date[:10])
+        if d < today or len(days) >= n:
+            continue
+        adhan = {k: tm(get(main, k)) for k in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"]}
+        iq = {k: tm(get(iqp, k)) for k in ["fajr", "dhuhr", "asr", "maghrib", "isha"]} if show_iq else {}
+        hj = re.search(r'dayOfMonth:(\d+),.*?monthOfYear:(\d+),year:(\d+)', main)
+        days.append({"date": _day_label(d),
+                     "hijri": f"{hj[1]}, {hj[3]} {_HIJRI[int(hj[2]) - 1]}" if hj and 0 < int(hj[2]) <= 12 else "",
+                     "adhan": adhan, "iqamah": {k: v for k, v in iq.items() if v}})
+        if not jumuah:  # the first Friday in the week shown
+            ja = re.search(r"jumuah:\$R\[\d+\]=\[([^\]]*)\]", main)
+            jq = re.search(r"jumuah:\$R\[\d+\]=\[([^\]]*)\]", iqp)
+            ja = [tm(s) for s in re.findall(r'"([^"]+)"', ja[1])] if ja else []
+            jq = [tm(s) for s in re.findall(r'"([^"]+)"', jq[1])] if jq and show_iq else []
+            # the "adhan" of Jumu'ah is usually just Dhuhr's; then the iqamah is the time to give
+            if ja and any(a and a != adhan.get("dhuhr") for a in ja):
+                for k, a in enumerate(ja):
+                    q = jq[k] if k < len(jq) else None
+                    if a:
+                        jumuah.append({"start": a, **({"iqamah": q} if q and q != a else {})})
+            else:
+                jumuah = [{"start": q} for q in jq if q]
+    if not days or not any(days[0]["adhan"].values()):
+        raise RuntimeError("masjidbox: no timetable for today")
+    jumuah = [j for j in jumuah if _midday(j["start"])]
+    return {"days": days, "jumuah": jumuah, "source": "Masjidbox (set by masjid)",
+            "link": {"name": "Masjidbox", "url": url}}
+
+
 def sun_minutes(d, lat, lon, tz):
     """Local sunrise/sunset (minutes after midnight) by the NOAA solar equations."""
     n = d.timetuple().tm_yday
@@ -334,24 +455,39 @@ def bad_iqamah(day):
     return bad
 
 
+def clock_off(m, days):
+    """Minutes by which a timetable's sunrise/sunset miss the real ones (0 when unknown)."""
+    if not days or m.get("lat") is None:
+        return 0
+    try:
+        d0 = dt.datetime.strptime(days[0]["date"], "%A, %b %d, %Y").date()
+        sr, ss = sun_minutes(d0, m["lat"], m["lon"], m["tz"])
+        a = days[0].get("adhan") or {}
+        return max(abs(minutes(a["sunrise"]) - sr) if minutes(a.get("sunrise")) is not None else 0,
+                   abs(minutes(a["maghrib"]) - ss) if minutes(a.get("maghrib")) is not None else 0)
+    except (ValueError, KeyError):
+        return 0
+
+
+def timetable_score(m, days):
+    """How usable a source's timetable is today: 0 unusable (wrong clock, stale, empty), 1 adhan only, 2 iqamah too."""
+    if not days or not any((days[0].get("adhan") or {}).values()) or clock_off(m, days) > 25:
+        return 0
+    if len(bad_iqamah(days[0])) >= 2:
+        return 0
+    return 2 if days[0].get("iqamah") else 1
+
+
 def drop_bad_iqamah(m):
     """Hide impossible iqamah times. Two or more on today's timetable means the whole schedule is stale."""
     days = m.get("days") or []
     if not days:
         return
-    if m.get("lat") is not None:  # a timetable whose sunrise/sunset is off is on the wrong clock entirely
-        try:
-            d0 = dt.datetime.strptime(days[0]["date"], "%A, %b %d, %Y").date()
-            sr, ss = sun_minutes(d0, m["lat"], m["lon"], m["tz"])
-            a = days[0].get("adhan") or {}
-            off = max(abs(minutes(a["sunrise"]) - sr) if minutes(a.get("sunrise")) is not None else 0,
-                      abs(minutes(a["maghrib"]) - ss) if minutes(a.get("maghrib")) is not None else 0)
-        except (ValueError, KeyError):
-            off = 0
-        if off > 25:
-            m["days"], m["timing_source"] = [], None
-            m["iqamah_stale"], m["iqamah_note"] = True, _OFF_NOTE.format(n=round(off / 5) * 5)
-            return
+    off = clock_off(m, days)  # a timetable whose sunrise/sunset is off is on the wrong clock entirely
+    if off > 25:
+        m["days"], m["timing_source"] = [], None
+        m["iqamah_stale"], m["iqamah_note"] = True, _OFF_NOTE.format(n=round(off / 5) * 5)
+        return
     if len(bad_iqamah(days[0])) >= 2:
         for d in days:
             d["iqamah"] = {}
@@ -484,6 +620,12 @@ class Discover:
             mo = re.search(r"https?://(?:us\.)?mohid\.co/[a-z]{2}/[\w-]+/[\w-]+", h)
             if mo:
                 found["mohid_url"] = mo[0]
+            mb = re.search(r"masjidbox\.com/(?:prayer-times|widgets?/[\w-]+|athany)/([a-z0-9][\w-]{1,80})", h, re.I)
+            if mb:
+                found["masjidbox_slug"] = mb[1].lower()
+            mm = re.search(r"my-masjid\.com/[\w/]*?([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})", h, re.I)
+            if mm:
+                found["mymasjid_id"] = mm[1].lower()
             if "tribe-events" in h or "tribe_events" in h:
                 p = urllib.parse.urlparse(site)
                 found["events_wp"] = f"{p.scheme}://{p.netloc}"
@@ -781,6 +923,8 @@ def build_list():
             if tgt.get("lat") is not None:
                 s.pop("lat", None), s.pop("lon", None)
             tgt.update({k: v for k, v in s.items() if v is not None and k != "address"})
+            if s.get("name"):  # later seed entries may name it by its new name
+                by_name[(tgt["name"].lower(), tgt["state"])].append(tgt)
         elif s.get("name") and s.get("state") in STATES:
             mosques.append(s)
 
@@ -854,6 +998,25 @@ def enrich(m, disc):
             sources.append("mohid")
         except Exception as e:
             m["errors"].append(f"mohid: {str(e)[:100]}")
+    for key, fn in (("mymasjid_id", src_mymasjid), ("masjidbox_slug", src_masjidbox)):
+        if not m.get(key):
+            continue
+        try:
+            r = fn(m[key], today)
+        except Exception as e:
+            m["errors"].append(f"{key.split('_')[0]}: {str(e)[:100]}")
+            continue
+        sources.append(key)
+        m.setdefault("timetables", []).append(r["link"])
+        # keep the timetable already chosen unless it is missing, stale or has no iqamah and this one is better
+        if timetable_score(m, r["days"]) > timetable_score(m, m.get("days")):
+            m["days"], m["timing_source"] = r["days"], r["source"]
+            if m.get("masjidal_id"):
+                m["masjidal_id_hidden"] = m.pop("masjidal_id")  # visitors' browsers would swap Masjidal's back in
+            if r["jumuah"] and (not m.get("jumuah") or m.get("jumuah_source")):  # a hand-entered Jumu'ah wins
+                m["jumuah"], m["jumuah_source"] = r["jumuah"], r["source"]
+        elif r["jumuah"] and not m.get("jumuah"):
+            m["jumuah"], m["jumuah_source"] = r["jumuah"], r["source"]
     if m.get("events_wp"):
         try:
             m["events"] += src_wp_events(m["events_wp"], today)
@@ -872,7 +1035,9 @@ def enrich(m, disc):
     now = today.isoformat()
     m["events"] = sorted([e for e in m["events"] if (e.get("start") or "")[:10] >= now],
                          key=lambda e: e.get("start") or "")[:5]
-    seen = set()  # drop empty and repeated slots (some pages list the same one several times)
+    for j in m.get("jumuah") or []:
+        j["start"] = _jumuah_fix(j.get("start"))
+    seen = set()  # drop empty, impossible and repeated slots (some pages list the same one several times)
     m["jumuah"] = [j for j in (m.get("jumuah") or []) if j.get("start") and not (j["start"] in seen or seen.add(j["start"]))]
     for j in m["jumuah"]:
         j["start_min"] = minutes(j["start"])
@@ -881,7 +1046,7 @@ def enrich(m, disc):
 
 
 KEEP = ["id", "name", "aka", "address", "city", "state", "lat", "lon", "tz", "phone", "website",
-        "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "events", "live"]
+        "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "timetables", "events", "live"]
 
 
 def main():

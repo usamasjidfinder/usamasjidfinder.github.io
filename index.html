@@ -188,6 +188,8 @@ const nt = s => { const m = /^(\d{1,2}):(\d{2})\s*([AP]M)?$/i.exec(String(s || "
   let h = +m[1]; const ap = (m[3] || (h < 12 ? "AM" : "PM")).toUpperCase(); if (!m[3] && h > 12) h -= 12; return `${h % 12 || 12}:${m[2]} ${ap}`; };
 const mins = s => { s = nt(s); if (!s) return null; const [hm, ap] = s.split(" "); let [h, m] = hm.split(":").map(Number); h = h % 12 + (ap === "PM" ? 12 : 0); return h * 60 + m; };
 const fmtMin = n => `${(Math.floor(n / 60) % 12) || 12}:${String(n % 60).padStart(2, "0")} ${n >= 720 ? "PM" : "AM"}`;
+// Jumu'ah sanity: "1:30 AM" is a typo for PM; 12:00 AM placeholders and other night times are dropped.
+const jumFix = s => { let n = mins(s); if (n === null) return null; if (n >= 60 && n < 240) n += 720; return n >= 660 && n <= 1020 ? fmtMin(n) : null; };
 
 // ---- dates, always in the masjid's own time zone
 const isoIn = (tz, d = new Date()) => { try { return d.toLocaleDateString("en-CA", {timeZone: tz}); } catch { return d.toLocaleDateString("en-CA"); } };
@@ -482,6 +484,7 @@ function card(m) {
     `<a href="${map}" target="_blank" rel="noopener">Map</a>`,
     m.website && /^https?:/i.test(m.website) && `<a href="${esc(m.website)}" target="_blank" rel="noopener">Website</a>`,
     m.mohid_url && `<a href="${esc(m.mohid_url)}" target="_blank" rel="noopener">Mohid page</a>`,
+    ...(m.timetables || []).filter(t => /^https:\/\//i.test(t.url || "")).map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)} timetable</a>`),
     m.phone && `<a href="tel:${esc(m.phone.replace(/[^\d+]/g, ""))}">${esc(m.phone)}</a>`,
   ].filter(Boolean).join(" · ");
   const ev = (m.events || []).length
@@ -534,7 +537,7 @@ async function fetchLive(m) {
     dropBadIqamah(m, days);
     m.days = days; m._days = null; m.timing_source = "Masjidal (live)";
     const q0 = j.data.iqamah[0] || {};
-    const jm = Object.keys(q0).filter(k => k.startsWith("jummah")).sort().map(k => nt(q0[k])).filter((v, i, all) => v && all.indexOf(v) === i);
+    const jm = Object.keys(q0).filter(k => k.startsWith("jummah")).sort().map(k => jumFix(q0[k])).filter((v, i, all) => v && all.indexOf(v) === i);
     // the live feed only carries two slots; keep the daily list when it has a 3rd/4th Jumu'ah
     if (jm.length && jm.length >= (m.jumuah || []).length) { m.jumuah = jm.map(s => ({start: s, start_min: mins(s)})); m.jumuah_source = "Masjidal (live)"; }
     m.live = true; liveCount++; subtitle();
