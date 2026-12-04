@@ -1195,7 +1195,7 @@ def enrich(m, disc):
                                                "url": PC_URL + str(m["pc_id"])})
         c = _PCC.get(m["pc_id"]) if _PCC else {}
         when = c.get("updated") or c.get("checked") or ""
-        if c.get("iqamah") and not m.get("days"):  # only for masajid with no timetable of their own
+        if c.get("iqamah") and not m.get("days") and not m.get("iqamah_rules"):  # no own timetable, none entered by hand
             m["iqamah_rules"] = c["iqamah"]
             m["iqamah_rules_source"] = f"Iqamah as entered on PrayersConnect{(' (updated ' + when + ')') if when else ''}"
         if c.get("jumuah") and not m.get("jumuah"):

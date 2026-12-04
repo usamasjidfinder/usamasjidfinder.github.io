@@ -2434,7 +2434,12 @@
       "name": "Abu Khadra Mosque",
       "state": "MN",
       "city": "Columbia Heights",
-      "ref": "4056 7th St NE (ZIP 55421) is in Columbia Heights; PrayersConnect gives the postal name Minneapolis (2026-12-04)"
+      "iqamah_rules": {"fajr": "6:30 AM", "dhuhr": "1:15 PM", "asr": "3:00 PM", "maghrib": "+5", "isha": "7:00 PM"},
+      "iqamah_rules_source": "Iqamah from the masjid's Mawaqit screen (entered 4 Dec 2026)",
+      "jumuah": [{"start": "12:15 PM"}, {"start": "1:15 PM"}],
+      "jumuah_note": "from the masjid's Mawaqit screen, 4 Dec 2026",
+      "timetables": [{"name": "Mawaqit", "label": "Mawaqit screen", "url": "https://mawaqit.net/en/m/masjid-abu-khadra-icm-columbia-heights-55421-united-states"}],
+      "ref": "4056 7th St NE (ZIP 55421) is in Columbia Heights; PrayersConnect gives the postal name Minneapolis (2026-12-04). Times read by hand from the Mawaqit screen on 2026-12-04: iqamah Fajr 6:30, Dhuhr 1:15, Asr 3:00, Maghrib 4:38 (adhan 4:33, so +5), Isha 7:00; Jumu'ah 12:15 and 1:15. Fixed times need updating when the masjid changes them."
     },
     {
       "name": "Southeast Islamic Center",
