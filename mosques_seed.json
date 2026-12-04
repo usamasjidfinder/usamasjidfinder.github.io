@@ -2,9 +2,19 @@
   "_help": "Hand-maintained fixes. Match an entry by osm_id, masjidal_id or exact name; anything set here wins. Add 'state' (two-letter code) for new entries.",
   "exclude_masjidal": [
     "Vdwg9ode",
-    "wAaDPXL1"
+    "wAaDPXL1",
+    "1VL4QjAx",
+    "jJdGVwAP"
   ],
-  "_exclude_help": "Masjidal directory IDs to skip: Vdwg9ode = Carleton College chapel prayer room; wAaDPXL1 = 'Umm Abdulaziz', appears to be a personal account at Abu Huraira's address.",
+  "_exclude_help": "Masjidal directory IDs to skip: Vdwg9ode = Carleton College chapel prayer room; wAaDPXL1 = 'Umm Abdulaziz', appears to be a personal account at Abu Huraira's address. 1VL4QjAx = 'Madina Center', a second, out-of-date Masjidal account for Madina Center of Stockton (MjKZaMdX); jJdGVwAP = 'Muslim Association of Cleveland East', MACE's older account (macemasjid.com embeds 8KXOM9dM).",
+  "exclude_osm": [
+    "node/2561485136",
+    "node/367799015",
+    "node/6007409598",
+    "node/6991043877",
+    "way/383960188"
+  ],
+  "_exclude_osm_help": "OpenStreetMap entries not listed because the same masjid is already there: node/2561485136 = United American Muslim Association, Brooklyn: runs Fatih Mosque at the same address (node/12650765087); node/367799015 = Muslim Community Center, MD: location-only duplicate of MCC Silver Spring (15200 New Hampshire Ave); node/6007409598 = Adams Community Center, Troy MI: duplicate of way/637180526; node/6991043877 = Islamic Association of Cincinnati: duplicate of way/656797723; way/383960188 = Ibrahim Khalilullah Islamic Center (IKIC), Fremont: second OSM shape for node/13632926707",
   "exclude_prayersconnect": [
     "84010226",
     "84012915",
@@ -2419,6 +2429,20 @@
       "state": "NY",
       "masjidbox_slug": "suleymaniye-mosque-1737157056340",
       "ref": "From Masjidbox (masjidbox.com/prayer-times/suleymaniye-mosque-1737157056340), added 2026-12-02"
+    },
+    {
+      "osm_id": "node/12650765087",
+      "aka": "United American Muslim Association",
+      "ref": "Fatih Camii is run by the United American Muslim Association at 5911 8th Ave; the duplicate UAMA entry is excluded (2026-12-04)"
+    },
+    {
+      "masjidal_id": "8KXOM9dM",
+      "name": "MACE Islamic Center",
+      "state": "OH",
+      "address": "26901 Chardon Rd, Richmond Heights, OH 44143",
+      "website": "https://macemasjid.com/",
+      "aka": "Muslim Association of Cleveland East",
+      "ref": "MACE Islamic Center: address and website from macemasjid.com, which embeds this Masjidal account; the older account jJdGVwAP is excluded (2026-12-04)"
     }
   ],
   "_watch_help": "jumuah_watch: {url, label} or {url, seen}. Each daily run re-reads the page. With label ('<label> at <time>'), a new time replaces the hand entry. With seen (the midday times found next to Jumu'ah words when it was set up), the hand entry stays and any difference opens a GitHub issue. A page that is gone or unreadable also opens an issue.",

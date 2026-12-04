@@ -1014,7 +1014,8 @@ def build_list():
     seed_file = json.loads((ROOT / "mosques_seed.json").read_text())
     exclude = set(seed_file.get("exclude_masjidal", []))
     elements, osm_state = load_osm()
-    mosques = osm_to_mosques(elements)
+    osm_skip = set(seed_file.get("exclude_osm", []))  # duplicate OSM entries for a place already mapped
+    mosques = [m for m in osm_to_mosques(elements) if m["osm_id"] not in osm_skip]
     log(f"OSM: {len(mosques)} named masajid")
     by_state = defaultdict(list)
     for m in mosques:
