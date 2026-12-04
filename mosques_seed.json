@@ -2431,6 +2431,23 @@
       "ref": "From Masjidbox (masjidbox.com/prayer-times/suleymaniye-mosque-1737157056340), added 2026-12-02"
     },
     {
+      "name": "Corcoran Jumu'ah (Heritage Park)",
+      "state": "MN",
+      "city": "Corcoran",
+      "address": "20200 County Road 50, Corcoran, MN 55340",
+      "zip": "55340",
+      "lat": 45.0959264,
+      "lon": -93.5534846,
+      "jumuah_only": true,
+      "starts": "2026-12-11",
+      "jumuah_info": "Held in the Heritage Park building. Booked for Dec 11 and Dec 18; then weekly, depending on the building's availability.",
+      "seed_events": [
+        {"title": "First Jumu'ah in Corcoran (time to be announced)", "start": "2026-12-11"},
+        {"title": "Jumu'ah in Corcoran (time to be announced)", "start": "2026-12-18"}
+      ],
+      "ref": "Community announcement shared with the site on 2026-12-04: Corcoran Heritage Park building booked for the first Jumu'ah on Fri Dec 11, also Dec 18, then weekly subject to availability; time to be announced. Address from corcoranmn.gov Heritage Park page; location is the park building in OpenStreetMap. Add the time to \"jumuah\" when announced."
+    },
+    {
       "name": "Abu Khadra Mosque",
       "state": "MN",
       "city": "Columbia Heights",

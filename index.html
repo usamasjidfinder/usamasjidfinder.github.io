@@ -228,6 +228,7 @@ function calcTimes(iso, lat, lon, tz, opt = {}) {  // opt: {asr: "hanafi", adjus
 // The days shown on a card: live/snapshot timetable from today on, else calculated.
 function daysOf(m) {
   if (m._days) return m._days;
+  if (m.jumuah_only) return m._days = [];  // a Jumu'ah-only place: no daily prayers to show
   const today = todayOfTz(tzOf(m));
   const live = (m.days || []).filter(d => (dayISO(d.date) || "") >= today);
   if (live.length && dayISO(live[0].date) === today) { m._calc = false; return m._days = live; }
@@ -403,7 +404,12 @@ const save = () => { try { localStorage.setItem("usmf1", JSON.stringify(Object.f
 const syncHash = () => { const s = $("state").value, want = s ? "#" + s : ""; if (location.hash.toUpperCase() !== want) history.replaceState(null, "", want || location.pathname + location.search); };
 
 function jumuahHtml(m) {
-  if (!(m.jumuah || []).length) return `<span class="none">Jumu'ah time not published online. Call or check the website.</span>`;
+  const first = m.starts && m.starts > todayOfTz(tzOf(m)) ? `<div class="meta"><b>First Jumu'ah: ${esc(longDate(m.starts).replace(/, \d{4}$/, ""))}</b></div>` : "";
+  const info = (first + (m.jumuah_info ? `<div class="meta">${esc(m.jumuah_info)}</div>` : ""));
+  if (!(m.jumuah || []).length) return info + `<span class="none">${m.jumuah_only ? "Time to be announced." : "Jumu'ah time not published online. Call or check the website."}</span>`;
+  return info + jumuahTimes(m);
+}
+function jumuahTimes(m) {
   return m.jumuah.map(j => {
     const parts = [];
     if (j.khutbah && j.khutbah !== j.start) parts.push(`khutbah ${esc(j.khutbah)}`);
@@ -501,7 +507,7 @@ function card(m) {
   const dist = distOf(m);
   return `<article class="card" data-card="${esc(m.id)}">
     <div>
-      <h2>${esc(m.name)}</h2>${m.aka ? `<div class="meta">also listed as ${esc(m.aka)}</div>` : ""}
+      <h2>${esc(m.name)}</h2>${m.jumuah_only ? `<span class="badge calc">Jumu'ah only</span>` : ""}${m.aka ? `<div class="meta">also listed as ${esc(m.aka)}</div>` : ""}
       <div class="meta">${dist != null ? `<span class="dist">${dist < 10 ? dist.toFixed(1) : Math.round(dist)} mi away</span> · ` : ""}${esc(addr)}</div>
       <div class="meta">${links}</div>
     </div>

@@ -1128,7 +1128,7 @@ def build_list():
 
 def enrich(m, disc):
     today = dt.datetime.now(ZoneInfo(m["tz"])).date()
-    m["events"], m["errors"] = [], []
+    m["events"], m["errors"] = [dict(e) for e in m.get("seed_events") or []], []  # dated notices typed into the seed
     sources = []
     if m.get("website"):
         for k, v in disc.get(m["website"]).items():
@@ -1230,7 +1230,7 @@ def enrich(m, disc):
 
 KEEP = ["id", "name", "aka", "address", "city", "state", "lat", "lon", "tz", "phone", "website",
         "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "timetables", "events", "live",
-        "iqamah_rules", "iqamah_rules_source", "adhan_calc"]
+        "iqamah_rules", "iqamah_rules_source", "adhan_calc", "jumuah_only", "jumuah_info", "starts"]
 
 
 _PCC = None
