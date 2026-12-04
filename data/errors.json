@@ -47,9 +47,6 @@
  "masjid-al-tawheed-kentwood-mi": [
   "events: HTTP Error 404: Not Found"
  ],
- "masjid-al-wajidi-elgin-il": [
-  "events: HTTP Error 500: Internal Server Error"
- ],
  "masjid-salahadeen-plano-tx": [
   "masjidbox: HTTP Error 404: Not Found"
  ],
@@ -81,6 +78,7 @@
   "events: HTTP Error 404: Not Found"
  ],
  "husaynia-islamic-society-of-seattle-snohomish-wa": [
-  "masjidbox: HTTP Error 404: Not Found"
+  "masjidbox: HTTP Error 404: Not Found",
+  "events: The read operation timed out"
  ]
 }
