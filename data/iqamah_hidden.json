@@ -115,18 +115,6 @@
   },
   "shown": {}
  },
- "Madina Center (CA)": {
-  "stale": true,
-  "source": "Masjidal (set by masjid)",
-  "listed": {
-   "fajr": "5:00 AM",
-   "dhuhr": "1:15 PM",
-   "asr": "6:15 PM",
-   "maghrib": "4:50 PM",
-   "isha": "10:00 PM"
-  },
-  "shown": {}
- },
  "Masjid Hamza (CA)": {
   "stale": true,
   "source": "Masjidal (set by masjid)",

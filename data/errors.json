@@ -51,7 +51,7 @@
   "masjidbox: HTTP Error 404: Not Found"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 403: Forbidden"
+  "events: HTTP Error 404: Not Found"
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
@@ -78,6 +78,7 @@
   "events: HTTP Error 404: Not Found"
  ],
  "husaynia-islamic-society-of-seattle-snohomish-wa": [
-  "masjidbox: HTTP Error 404: Not Found"
+  "masjidbox: HTTP Error 404: Not Found",
+  "events: The read operation timed out"
  ]
 }

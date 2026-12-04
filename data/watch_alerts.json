@@ -1,4 +1,5 @@
 {
  "Islamic Center of Sioux Falls (SD)": "the Jumu'ah times on https://islamiccenterofsiouxfalls.com/ changed: the page used to show 1:30 PM, now 1:00 PM, 1:30 PM. The site still shows 1:30 PM; check the page and update mosques_seed.json (jumuah and jumuah_watch.seen).",
+ "Darul Huda (VA)": "could not open https://darulhudausa.org/ (<urlopen error timed out>); the site still shows 12:30 PM, 1:30 PM",
  "Ithna-asheri Muslim Association of the Northwest (IMAN) (WA)": "the Jumu'ah times on https://www.iman-wa.org/ changed: the page used to show 12:00 PM, now 12:15 PM. The site still shows 12:00 PM; check the page and update mosques_seed.json (jumuah and jumuah_watch.seen)."
 }
