@@ -1230,7 +1230,7 @@ def enrich(m, disc):
 
 KEEP = ["id", "name", "aka", "address", "city", "state", "lat", "lon", "tz", "phone", "website",
         "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "timetables", "events", "live",
-        "iqamah_rules", "iqamah_rules_source"]
+        "iqamah_rules", "iqamah_rules_source", "adhan_calc"]
 
 
 _PCC = None

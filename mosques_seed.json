@@ -2434,6 +2434,7 @@
       "name": "Abu Khadra Mosque",
       "state": "MN",
       "city": "Columbia Heights",
+      "adhan_calc": {"asr": "hanafi", "adjust": {"dhuhr": -1, "maghrib": 1}},
       "iqamah_rules": {"fajr": "6:30 AM", "dhuhr": "1:15 PM", "asr": "3:00 PM", "maghrib": "+5", "isha": "7:00 PM"},
       "iqamah_rules_source": "Iqamah from the masjid's Mawaqit screen (entered 4 Dec 2026)",
       "jumuah": [{"start": "12:15 PM"}, {"start": "1:15 PM"}],

@@ -200,7 +200,7 @@ const tzOf = m => m.tz || "America/New_York";
 const todayOfTz = tz => isoIn(tz);
 
 // ---- astronomical adhan times (praytimes.org method, ISNA 15°/15°, standard Asr)
-function calcTimes(iso, lat, lon, tz) {
+function calcTimes(iso, lat, lon, tz, opt = {}) {  // opt: {asr: "hanafi", adjust: {prayer: minutes}}, set per masjid in the seed
   const [Y, Mo, Dd] = iso.split("-").map(Number);
   const rad = x => x * Math.PI / 180, deg = x => x * 180 / Math.PI, mod = (a, n) => ((a % n) + n) % n;
   const jd = Date.UTC(Y, Mo - 1, Dd) / 864e5 + 2440587.5 - lon / 360;
@@ -212,14 +212,14 @@ function calcTimes(iso, lat, lon, tz) {
   const ang = (a, t, ccw) => { const {decl} = sun(jd + t / 24), noon = mid(t);
     const c = Math.max(-1, Math.min(1, (-Math.sin(rad(a)) - Math.sin(rad(decl)) * Math.sin(rad(lat))) / (Math.cos(rad(decl)) * Math.cos(rad(lat)))));
     const v = deg(Math.acos(c)) / 15; return noon + (ccw ? -v : v); };
-  const asr = t => { const {decl} = sun(jd + t / 24); return ang(-deg(Math.atan(1 / (1 + Math.tan(Math.abs(rad(lat - decl)))))), t, false); };
+  const asr = t => { const {decl} = sun(jd + t / 24); return ang(-deg(Math.atan(1 / ((opt.asr === "hanafi" ? 2 : 1) + Math.tan(Math.abs(rad(lat - decl)))))), t, false); };
   let t = {fajr: 5, sunrise: 6, dhuhr: 12, asr: 13, maghrib: 18, isha: 18};
   for (let i = 0; i < 2; i++) t = {fajr: ang(15, t.fajr, true), sunrise: ang(0.833, t.sunrise, true), dhuhr: mid(t.dhuhr),
     asr: asr(t.asr), maghrib: ang(0.833, t.maghrib, false), isha: ang(15, t.isha, false)};
   t.dhuhr += 1 / 60;
   const base = Date.UTC(Y, Mo - 1, Dd), out = {};
   for (const k in t) {
-    const ms = base + Math.round((t[k] - lon / 15) * 60) * 60e3;
+    const ms = base + (Math.round((t[k] - lon / 15) * 60) + ((opt.adjust || {})[k] || 0)) * 60e3;
     try { out[k] = new Date(ms).toLocaleTimeString("en-US", {timeZone: tz, hour: "numeric", minute: "2-digit"}).replace(/ /g, " "); } catch { out[k] = null; }
   }
   return out;
@@ -233,7 +233,7 @@ function daysOf(m) {
   if (live.length && dayISO(live[0].date) === today) { m._calc = false; return m._days = live; }
   if (m.lat == null) return m._days = [];
   m._calc = true;
-  const days = Array.from({length: 7}, (_, i) => { const iso = addDays(today, i), adhan = calcTimes(iso, m.lat, m.lon, tzOf(m));
+  const days = Array.from({length: 7}, (_, i) => { const iso = addDays(today, i), adhan = calcTimes(iso, m.lat, m.lon, tzOf(m), m.adhan_calc);
     const iqamah = {};  // a rule is a fixed time ("1:15 PM") or minutes after that day's adhan ("+5")
     for (const [k, v] of Object.entries(m.iqamah_rules || {})) {
       const off = /^\+(\d{1,3})$/.exec(String(v).trim()), a = off && mins(adhan[k]);
