@@ -32,6 +32,9 @@
  "dar-al-farooq-islamic-center-bloomington-mn": [
   "events: HTTP Error 500: Internal Server Error"
  ],
+ "atlanticcityislamiccenter-atlantic-city-nj": [
+  "events: HTTP Error 522: <none>"
+ ],
  "iamc-colleyville-masjid-colleyville-tx": [
   "mohid: HTTP Error 404: Not Found"
  ],
@@ -51,7 +54,7 @@
   "masjidbox: HTTP Error 404: Not Found"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 404: Not Found"
+  "events: HTTP Error 403: Forbidden"
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
@@ -78,7 +81,6 @@
   "events: HTTP Error 404: Not Found"
  ],
  "husaynia-islamic-society-of-seattle-snohomish-wa": [
-  "masjidbox: HTTP Error 404: Not Found",
-  "events: The read operation timed out"
+  "masjidbox: HTTP Error 404: Not Found"
  ]
 }

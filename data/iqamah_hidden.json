@@ -3,17 +3,17 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:35 AM",
+   "fajr": "5:36 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
    "maghrib": "4:59 PM",
-   "isha": "6:24 PM"
+   "isha": "6:25 PM"
   },
   "shown": {
-   "fajr": "5:35 AM",
+   "fajr": "5:36 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:59 PM",
-   "isha": "6:24 PM"
+   "isha": "6:25 PM"
   }
  },
  "Islamic Center of North Phoenix (AZ)": {
@@ -201,7 +201,7 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "7:15 AM",
+   "fajr": "7:16 AM",
    "dhuhr": "1:11 PM",
    "asr": "3:38 PM",
    "maghrib": "5:46 PM",
@@ -477,7 +477,7 @@
   "stale": true,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:54 AM",
+   "fajr": "5:55 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:45 PM",
    "maghrib": "4:36 PM",
@@ -489,16 +489,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:21 AM",
-   "dhuhr": "11:40 AM",
-   "asr": "2:40 PM",
+   "fajr": "5:22 AM",
+   "dhuhr": "11:41 AM",
+   "asr": "2:39 PM",
    "maghrib": "4:21 PM",
    "isha": "9:15 PM"
   },
   "shown": {
-   "fajr": "5:21 AM",
-   "dhuhr": "11:40 AM",
-   "asr": "2:40 PM",
+   "fajr": "5:22 AM",
+   "dhuhr": "11:41 AM",
+   "asr": "2:39 PM",
    "maghrib": "4:21 PM"
   }
  },
@@ -576,16 +576,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:08 AM",
+   "fajr": "6:09 AM",
    "dhuhr": "1:00 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:25 PM",
+   "maghrib": "4:24 PM",
    "isha": "5:53 PM"
   },
   "shown": {
-   "fajr": "6:08 AM",
+   "fajr": "6:09 AM",
    "dhuhr": "1:00 PM",
-   "maghrib": "4:25 PM",
+   "maghrib": "4:24 PM",
    "isha": "5:53 PM"
   }
  },
@@ -631,14 +631,14 @@
   "listed": {
    "fajr": "6:30 AM",
    "dhuhr": "1:00 PM",
-   "asr": "6:30 PM",
-   "maghrib": "5:04 PM",
+   "asr": "7:30 PM",
+   "maghrib": "5:03 PM",
    "isha": "7:00 PM"
   },
   "shown": {
    "fajr": "6:30 AM",
    "dhuhr": "1:00 PM",
-   "maghrib": "5:04 PM",
+   "maghrib": "5:03 PM",
    "isha": "7:00 PM"
   }
  },
@@ -670,6 +670,23 @@
    "isha": "8:45 PM"
   },
   "shown": {}
+ },
+ "Masjid Al-Noor (ICBR) (LA)": {
+  "stale": false,
+  "source": "Masjidal (set by masjid)",
+  "listed": {
+   "fajr": "5:15 AM",
+   "dhuhr": "12:30 PM",
+   "asr": "4:00 PM",
+   "maghrib": "5:07 PM",
+   "isha": "7:00 PM"
+  },
+  "shown": {
+   "dhuhr": "12:30 PM",
+   "asr": "4:00 PM",
+   "maghrib": "5:07 PM",
+   "isha": "7:00 PM"
+  }
  },
  "MCS Islamic Center (LA)": {
   "stale": true,
@@ -711,14 +728,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:52 AM",
+   "fajr": "5:53 AM",
    "dhuhr": "11:54 AM",
    "asr": "2:13 PM",
    "maghrib": "4:22 PM",
    "isha": "10:00 PM"
   },
   "shown": {
-   "fajr": "5:52 AM",
+   "fajr": "5:53 AM",
    "dhuhr": "11:54 AM",
    "asr": "2:13 PM",
    "maghrib": "4:22 PM"
@@ -728,11 +745,11 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "5:44 AM",
-   "dhuhr": "12:55 PM",
-   "asr": "5:00 PM",
-   "maghrib": "6:47 PM",
-   "isha": "8:04 PM"
+   "fajr": "4:46 AM",
+   "dhuhr": "12:46 PM",
+   "asr": "5:25 PM",
+   "maghrib": "7:22 PM",
+   "isha": "8:44 PM"
   },
   "shown": null
  },
@@ -760,7 +777,7 @@
    "fajr": "6:00 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:40 PM",
+   "maghrib": "4:39 PM",
    "isha": "9:00 PM"
   },
   "shown": {}
@@ -784,7 +801,7 @@
    "fajr": "6:45 AM",
    "dhuhr": "12:45 PM",
    "asr": "2:45 PM",
-   "maghrib": "3:58 PM",
+   "maghrib": "3:57 PM",
    "isha": "7:30 PM"
   },
   "shown": null
@@ -808,7 +825,7 @@
    "fajr": "10:00 AM",
    "dhuhr": "2:00 PM",
    "asr": "6:00 PM",
-   "maghrib": "5:22 PM",
+   "maghrib": "5:21 PM",
    "isha": "11:00 PM"
   },
   "shown": {}
@@ -829,16 +846,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:54 AM",
+   "fajr": "6:55 AM",
    "dhuhr": "2:30 PM",
    "asr": "5:45 PM",
-   "maghrib": "5:06 PM",
+   "maghrib": "5:05 PM",
    "isha": "6:40 PM"
   },
   "shown": {
-   "fajr": "6:54 AM",
+   "fajr": "6:55 AM",
    "dhuhr": "2:30 PM",
-   "maghrib": "5:06 PM",
+   "maghrib": "5:05 PM",
    "isha": "6:40 PM"
   }
  },
@@ -846,10 +863,10 @@
   "stale": true,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:29 AM",
+   "fajr": "6:30 AM",
    "dhuhr": "12:27 PM",
    "asr": "12:34 PM",
-   "maghrib": "5:31 PM",
+   "maghrib": "5:30 PM",
    "isha": "12:07 AM"
   },
   "shown": {}
@@ -1027,17 +1044,17 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:02 AM",
+   "fajr": "6:03 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
    "maghrib": "4:34 PM",
-   "isha": "6:01 PM"
+   "isha": "6:00 PM"
   },
   "shown": {
-   "fajr": "6:02 AM",
+   "fajr": "6:03 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:34 PM",
-   "isha": "6:01 PM"
+   "isha": "6:00 PM"
   }
  },
  "Baytul Iman Academy (NJ)": {
@@ -1090,17 +1107,34 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "5:57 AM",
+   "fajr": "5:58 AM",
    "dhuhr": "1:30 PM",
    "asr": "2:40 PM",
    "maghrib": "4:58 PM",
    "isha": "9:00 PM"
   },
   "shown": {
-   "fajr": "5:57 AM",
+   "fajr": "5:58 AM",
    "dhuhr": "1:30 PM",
    "asr": "2:40 PM",
    "maghrib": "4:58 PM"
+  }
+ },
+ "Masjid al-Rayyan (ICHC) (NJ)": {
+  "stale": false,
+  "source": "Masjidal (set by masjid)",
+  "listed": {
+   "fajr": "6:15 AM",
+   "dhuhr": "1:15 PM",
+   "asr": "3:15 PM",
+   "maghrib": "4:38 PM",
+   "isha": "9:00 PM"
+  },
+  "shown": {
+   "fajr": "6:15 AM",
+   "dhuhr": "1:15 PM",
+   "asr": "3:15 PM",
+   "maghrib": "4:38 PM"
   }
  },
  "Aisha Islamic Center (NY)": {
@@ -1286,7 +1320,7 @@
    "fajr": "6:15 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:00 PM",
-   "maghrib": "4:28 PM",
+   "maghrib": "4:27 PM",
    "isha": "9:00 PM"
   },
   "shown": {}
@@ -1322,13 +1356,13 @@
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:30 PM",
-   "maghrib": "4:29 PM",
+   "maghrib": "4:28 PM",
    "isha": "8:30 PM"
   },
   "shown": {
    "fajr": "6:20 AM",
    "dhuhr": "1:30 PM",
-   "maghrib": "4:29 PM",
+   "maghrib": "4:28 PM",
    "isha": "8:30 PM"
   }
  },
@@ -1447,16 +1481,16 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:24 AM",
+   "fajr": "6:25 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:15 PM",
-   "maghrib": "4:38 PM",
+   "maghrib": "4:37 PM",
    "isha": "5:56 PM"
   },
   "shown": {
-   "fajr": "6:24 AM",
+   "fajr": "6:25 AM",
    "dhuhr": "1:30 PM",
-   "maghrib": "4:38 PM",
+   "maghrib": "4:37 PM",
    "isha": "5:56 PM"
   }
  },
@@ -1464,14 +1498,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:24 AM",
+   "fajr": "6:25 AM",
    "dhuhr": "1:30 PM",
    "asr": "4:45 PM",
    "maghrib": "4:38 PM",
    "isha": "6:07 PM"
   },
   "shown": {
-   "fajr": "6:24 AM",
+   "fajr": "6:25 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:38 PM",
    "isha": "6:07 PM"
@@ -1481,8 +1515,8 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "3:00 AM",
-   "dhuhr": "8:56 AM",
+   "fajr": "3:01 AM",
+   "dhuhr": "8:57 AM",
    "asr": "11:05 AM",
    "maghrib": "1:23 PM",
    "isha": "2:52 PM"
@@ -1493,10 +1527,10 @@
   "stale": true,
   "source": null,
   "listed": {
-   "fajr": "7:24 AM",
+   "fajr": "7:25 AM",
    "dhuhr": "12:30 PM",
    "asr": "2:30 PM",
-   "maghrib": "5:38 PM",
+   "maghrib": "5:37 PM",
    "isha": "7:06 PM"
   },
   "shown": null
@@ -1505,14 +1539,14 @@
   "stale": false,
   "source": "Masjidal (set by masjid)",
   "listed": {
-   "fajr": "6:07 AM",
+   "fajr": "6:08 AM",
    "dhuhr": "1:30 PM",
    "asr": "4:45 PM",
    "maghrib": "4:40 PM",
    "isha": "6:16 PM"
   },
   "shown": {
-   "fajr": "6:07 AM",
+   "fajr": "6:08 AM",
    "dhuhr": "1:30 PM",
    "maghrib": "4:40 PM",
    "isha": "6:16 PM"
@@ -1549,7 +1583,7 @@
    "fajr": "5:30 AM",
    "dhuhr": "2:00 PM",
    "asr": "5:30 PM",
-   "maghrib": "5:02 PM",
+   "maghrib": "5:01 PM",
    "isha": "9:45 PM"
   },
   "shown": {}
@@ -1671,6 +1705,23 @@
    "isha": "9:00 PM"
   },
   "shown": null
+ },
+ "Islamic Center of Aubrey (TX)": {
+  "stale": false,
+  "source": "Masjidal (set by masjid)",
+  "listed": {
+   "fajr": "6:30 AM",
+   "dhuhr": "1:00 PM",
+   "asr": "4:00 PM",
+   "maghrib": "5:25 PM",
+   "isha": "7:30 PM"
+  },
+  "shown": {
+   "fajr": "6:30 AM",
+   "asr": "4:00 PM",
+   "maghrib": "5:25 PM",
+   "isha": "7:30 PM"
+  }
  },
  "Islamic Center of Forney (TX)": {
   "stale": true,
