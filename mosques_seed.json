@@ -1179,6 +1179,18 @@
       "ref": "Reported missing by a user, 2026-11-22 (Google Maps). Address and phone from as-sahabah.org; Jumu'ah khutbah 1:30 and 1:55 from its Jan 2026 timetable image (prayer-times page), which still shows the old 3435 Washington Dr address."
     },
     {
+      "name": "Annoor Center",
+      "address": "3636 W Northgate Dr, Irving, TX 75062",
+      "city": "Irving",
+      "state": "TX",
+      "zip": "75062",
+      "phone": "(972) 871-8297",
+      "website": "https://app.masjidzone.com/annoor",
+      "lat": 32.856822,
+      "lon": -96.993691,
+      "ref": "Reported missing by a user, 2026-12-03. Address and phone from its masjidzone site (app.masjidzone.com/annoor); 501(c)(3) EIN 83-4633083 (Charity Navigator). Location from the US Census geocoder. No iqamah or Jumu'ah times published online."
+    },
+    {
       "mymasjid_id": "efdc30fc-9835-411a-ab98-35cef25b58ff",
       "name": "First Hijrah Foundation",
       "state": "MD",
