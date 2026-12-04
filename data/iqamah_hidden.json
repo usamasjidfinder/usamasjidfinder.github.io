@@ -325,6 +325,23 @@
    "isha": "8:30 PM"
   }
  },
+ "Al-Hedaya Masjid (GA)": {
+  "stale": false,
+  "source": "Masjidal (set by masjid)",
+  "listed": {
+   "fajr": "7:00 AM",
+   "dhuhr": "2:00 PM",
+   "asr": "5:30 PM",
+   "maghrib": "5:34 PM",
+   "isha": "8:30 PM"
+  },
+  "shown": {
+   "fajr": "7:00 AM",
+   "dhuhr": "2:00 PM",
+   "maghrib": "5:34 PM",
+   "isha": "8:30 PM"
+  }
+ },
  "East Cobb Islamic Center (GA)": {
   "stale": false,
   "source": "Masjidal (set by masjid)",
@@ -719,6 +736,18 @@
    "maghrib": "4:22 PM"
   }
  },
+ "Bosniaks society of Boston (MA)": {
+  "stale": true,
+  "source": null,
+  "listed": {
+   "fajr": "5:44 AM",
+   "dhuhr": "12:55 PM",
+   "asr": "5:00 PM",
+   "maghrib": "6:47 PM",
+   "isha": "8:04 PM"
+  },
+  "shown": null
+ },
  "Harvard University Prayer Room (MA)": {
   "stale": false,
   "source": "Masjidal (set by masjid)",
@@ -759,6 +788,18 @@
    "isha": "9:52 PM"
   },
   "shown": {}
+ },
+ "Masjid-E-Salaam (MA)": {
+  "stale": true,
+  "source": null,
+  "listed": {
+   "fajr": "6:45 AM",
+   "dhuhr": "12:45 PM",
+   "asr": "2:45 PM",
+   "maghrib": "3:58 PM",
+   "isha": "7:30 PM"
+  },
+  "shown": null
  },
  "Islamic Society of Northern Baltimore (MD)": {
   "stale": true,
@@ -1022,6 +1063,23 @@
    "isha": "10:15 PM"
   },
   "shown": {}
+ },
+ "Bergen County Islamic Education Center (NJ)": {
+  "stale": false,
+  "source": "Mohid page",
+  "listed": {
+   "fajr": "6:05 AM",
+   "dhuhr": "1:15 PM",
+   "asr": "2:26 PM",
+   "maghrib": "4:33 PM",
+   "isha": "7:30 AM"
+  },
+  "shown": {
+   "fajr": "6:05 AM",
+   "dhuhr": "1:15 PM",
+   "asr": "2:26 PM",
+   "maghrib": "4:33 PM"
+  }
  },
  "Islamic Society of Monmouth County (NJ)": {
   "stale": false,

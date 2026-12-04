@@ -71,6 +71,26 @@
 "updated": "2026-12-01",
 "website": "https://tmcflorida.org/"
 },
+"84001516": {
+"checked": "2026-12-04",
+"iqamah": {
+"asr": "3:45 PM",
+"dhuhr": "1:00 PM",
+"fajr": "6:15 AM",
+"isha": "7:30 PM"
+},
+"jumuah": [
+{
+"start": "1:00 PM"
+},
+{
+"start": "2:15 PM"
+}
+],
+"phone": "+1 817-508-0138",
+"updated": "2026-12-01",
+"website": "https://icoeuless.com/"
+},
 "84001653": {
 "checked": "2026-12-03",
 "iqamah": {},
@@ -2865,6 +2885,20 @@
 "updated": "",
 "website": "https://noi.org/"
 },
+"84022136": {
+"checked": "2026-12-04",
+"iqamah": {
+"dhuhr": "12:15 PM"
+},
+"jumuah": [
+{
+"start": "12:30 PM"
+}
+],
+"phone": "+1 7187218881",
+"updated": "2026-11-20",
+"website": "https://masjidalhikmahnewyork.org/"
+},
 "84022267": {
 "checked": "2026-12-03",
 "iqamah": {},
@@ -3569,6 +3603,14 @@
 "updated": "",
 "website": null
 },
+"84025489": {
+"checked": "2026-12-04",
+"iqamah": {},
+"jumuah": [],
+"phone": "+1 507-304-5056",
+"updated": "",
+"website": "http://iamwisdom.org/"
+},
 "84025537": {
 "checked": "2026-12-03",
 "iqamah": {
@@ -3932,6 +3974,18 @@
 "phone": "+1 717-601-2077",
 "updated": "",
 "website": "http://bosniaksicc.org/"
+},
+"84028079": {
+"checked": "2026-12-04",
+"iqamah": {},
+"jumuah": [
+{
+"start": "1:30 PM"
+}
+],
+"phone": "+1 304-598-0512",
+"updated": "2026-11-22",
+"website": "http://www.icmorgantown.org/"
 },
 "84028134": {
 "checked": "2026-12-03",
@@ -8568,6 +8622,14 @@
 "updated": "",
 "website": "http://www.redlandspeaceacademy.com/"
 },
+"84051235": {
+"checked": "2026-12-04",
+"iqamah": {},
+"jumuah": [],
+"phone": null,
+"updated": "",
+"website": null
+},
 "84051255": {
 "checked": "2026-12-03",
 "iqamah": {},
@@ -8910,6 +8972,21 @@
 "phone": "+1 256-654-4902",
 "updated": "",
 "website": null
+},
+"84052831": {
+"checked": "2026-12-04",
+"iqamah": {},
+"jumuah": [
+{
+"start": "1:30 PM"
+},
+{
+"start": "2:30 PM"
+}
+],
+"phone": "+1 513-221-4003",
+"updated": "2026-11-09",
+"website": "http://cliftonmosque.org/"
 },
 "84052834": {
 "checked": "2026-12-03",
@@ -11395,6 +11472,29 @@
 "phone": null,
 "updated": "",
 "website": "https://aacwashington.org/"
+},
+"84064473": {
+"checked": "2026-12-04",
+"iqamah": {
+"asr": "3:30 PM",
+"dhuhr": "1:00 PM",
+"fajr": "6:45 AM",
+"isha": "7:00 PM"
+},
+"jumuah": [
+{
+"start": "12:00 PM"
+},
+{
+"start": "1:00 PM"
+},
+{
+"start": "2:00 PM"
+}
+],
+"phone": "+1 734-585-5379",
+"updated": "2026-11-29",
+"website": "http://masjidattaqwa.org/"
 },
 "84064498": {
 "checked": "2026-12-03",

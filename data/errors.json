@@ -20,6 +20,9 @@
  "imca-indianapolis-muslim-community-association-indianapolis-in": [
   "events: HTTP Error 404: Not Found"
  ],
+ "masjid-at-taqea-brooklyn-ny": [
+  "mohid: HTTP Error 404: Not Found"
+ ],
  "islamic-society-of-central-new-york-syracuse-ny": [
   "events: HTTP Error 404: Not Found"
  ],
@@ -52,5 +55,29 @@
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
+ ],
+ "salaam-islamic-center-lake-forest-ca": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "azerbaijan-society-of-america-newark-nj": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "imam-ali-masjid-pennsauken-twp-nj": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "islamic-community-cultural-center-iccc-parsippany-troy-hills-twp-nj": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "center-for-quranic-recitations-the-bronx-ny": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "masjid-tawba-niagara-falls-ny": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "islamic-center-of-mason-mason-oh": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "husaynia-islamic-society-of-seattle-snohomish-wa": [
+  "masjidbox: HTTP Error 404: Not Found"
  ]
 }

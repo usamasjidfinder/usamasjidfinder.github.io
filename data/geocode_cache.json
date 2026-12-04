@@ -9520,5 +9520,35 @@
 "-73.3427266"
 ]
 }
+],
+"r:42.36490,-83.27240": {
+"place_id": 368973407,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "relation",
+"osm_id": 134573,
+"lat": "42.3945469",
+"lon": "-83.2953927",
+"category": "boundary",
+"type": "administrative",
+"place_rank": 16,
+"importance": 0.5289556509864143,
+"addresstype": "town",
+"name": "Redford Township",
+"display_name": "Redford Township, Wayne County, Michigan, 48239, United States",
+"address": {
+"town": "Redford Township",
+"county": "Wayne County",
+"state": "Michigan",
+"ISO3166-2-lvl4": "US-MI",
+"postcode": "48239",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"42.3551800",
+"42.4426800",
+"-83.3168250",
+"-83.2659870"
 ]
+}
 }
