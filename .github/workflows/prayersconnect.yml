@@ -1,0 +1,37 @@
+name: Refresh PrayersConnect directory
+
+# Weekly: re-collect the US masajid listed on PrayersConnect (data/prayersconnect_directory.json).
+# The daily refresh reads that file, so newly listed masajid appear on the site the next morning.
+on:
+  schedule:
+    - cron: "0 3 * * 0"     # Sundays, before the daily refresh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prayersconnect
+  cancel-in-progress: false
+
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Collect the PrayersConnect directory (~1-1.5 hours, one request a second)
+        run: python3 fetch.py --pc-directory
+
+      - name: Save it to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/prayersconnect_directory.json
+          git diff --cached --quiet || git commit -m "PrayersConnect directory $(date -u +%F)"
+          git pull --rebase -q && git push || echo "push skipped"

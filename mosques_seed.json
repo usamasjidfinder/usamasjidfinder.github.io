@@ -5,6 +5,31 @@
     "wAaDPXL1"
   ],
   "_exclude_help": "Masjidal directory IDs to skip: Vdwg9ode = Carleton College chapel prayer room; wAaDPXL1 = 'Umm Abdulaziz', appears to be a personal account at Abu Huraira's address.",
+  "exclude_prayersconnect": [
+    "84010226",
+    "84012915",
+    "84015565",
+    "84016496",
+    "84022327",
+    "84025638",
+    "84037890",
+    "84038160",
+    "84038302",
+    "84039612",
+    "84041065",
+    "84045482",
+    "84055306",
+    "84058248",
+    "84067572",
+    "84081822",
+    "84091137",
+    "84092139",
+    "84095191",
+    "84097788",
+    "84099425"
+  ],
+  "_exclude_prayersconnect_help": "PrayersConnect IDs (prayersconnect.com/mosques/<id>) not added: 84010226 = Ismaili Jamatkhana: Ismaili jamatkhana, not a masjid; 84012915 = Markaz Masjid: across the street from Masjid Al Ansaar, Conroe; unclear if separate; 84015565 = Ismaili Community Center & Jamatkhana: Ismaili jamatkhana, not a masjid; 84016496 = Ismaili Center & Jamatkhana: Ismaili jamatkhana, not a masjid; 84022327 = Santa Clara Valley Jamatkhana: Ismaili jamatkhana, not a masjid; 84025638 = Ismaili Center & Jamatkhana: Ismaili jamatkhana, not a masjid; 84037890 = Oshkosh Mosque: same as Masjid Qamar Oshkosh Mosque; 84038160 = Orlando Jamat Khana: Ismaili jamatkhana, not a masjid; 84038302 = Ismaili Jamatkhana: Ismaili jamatkhana, not a masjid; 84039612 = Ismaili Center & Jamatkhana - Albuquerque: Ismaili jamatkhana, not a masjid; 84041065 = Memet Prayer Room: unclear what this is; 84045482 = Ismaili Jamatkhana - Nashville: Ismaili jamatkhana, not a masjid; 84055306 = Ismaili Jamatkhana Kansas: Ismaili jamatkhana, not a masjid; 84058248 = Ismaili Jamatkhana: Ismaili jamatkhana, not a masjid; 84067572 = Interfaith Chapel-West Pavilion 1st Floor: hospital chapel (UAB); 84081822 = MakeSpace: co-working space; 84091137 = Abu Bakr Islamic Center - ISGH: same as Masjid Abubaker (8830 Old Galveston Rd); 84092139 = Masjid Syed Jamal Uddin Afghani: same as Masjid Syed Jamal Uddin (42-66 149th St); 84095191 = Ismaili Community Center & Jamatkhana - Detroit: Ismaili jamatkhana, not a masjid; 84097788 = Orange County Ismaili Islamic Jamatkhana: Ismaili jamatkhana, not a masjid; 84099425 = Senegal Masjid (LAC Islamic Center): same corner as LAICC (4000 Buechel Bank Rd)",
+  "_prayersconnect_help": "New masajid on PrayersConnect are added automatically (data/prayersconnect_directory.json, collected weekly) unless already listed nearby. Its page is linked on each card. Only times a person entered there in the last year are used, and only for masajid with no timetable of their own: iqamah over calculated adhan, and Jumu'ah when none is known.",
   "mosques": [
     {
       "osm_id": "way/93122458",

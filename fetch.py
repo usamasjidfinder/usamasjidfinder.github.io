@@ -412,6 +412,158 @@ def src_masjidbox(slug, today, n=7):
             "link": {"name": "Masjidbox", "url": url}}
 
 
+# ---- PrayersConnect (prayersconnect.com): a community-edited mosque directory.
+# Its search pages list masajid within 20 miles of a point, 20 a page; there is no national list or open API,
+# so the directory is collected weekly (python3 fetch.py --pc-directory) into data/prayersconnect_directory.json.
+# Each mosque page shows today's times. Only times a person entered ("record", edited in the last year) are used:
+# most iqamah there is "prediction" (adhan + a default offset), which is a guess, not the masjid's schedule.
+_PC = _Pace(1.2)
+PC_URL = "https://prayersconnect.com/mosques/"
+PC_DIR = DATA / "prayersconnect_directory.json"
+PC_CACHE = DATA / "prayersconnect_cache.json"
+PC_REFRESH_DAYS = 6
+PC_MAX_PAGES = int(__import__("os").environ.get("PC_MAX_PAGES", "300"))  # per run; the cache cycles through them
+_PC_KINDS = {"mosque", "islamic-center", "jumuah-only", "non-jami", "musalla", "prayer-room", None, ""}
+
+
+def _pc_props(h):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+    if not m:
+        raise RuntimeError("prayersconnect: page has no data")
+    return json.loads(m.group(1))["props"]["pageProps"]
+
+
+def src_prayersconnect(pid):
+    """One mosque page: phone, website, and the iqamah/Jumu'ah times a person entered."""
+    mo = _pc_props(_PC.get(PC_URL + urllib.parse.quote(str(pid)))).get("mosque") or {}
+    if not mo:
+        raise RuntimeError("prayersconnect: mosque not found")
+    pt = mo.get("prayer_times") or {}
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=365)).isoformat()
+    entered = lambda p: p.get("type") == "record" and ((p.get("meta") or {}).get("updated_at") or "") >= cutoff
+    iq, upd = {}, ""
+    for k in ("fajr", "dhuhr", "asr", "maghrib", "isha"):
+        p = pt.get(k) or {}
+        t = norm_time(p.get("iqamah_human")) if entered(p) else None
+        if t:
+            iq[k] = t
+            upd = max(upd, p["meta"]["updated_at"])
+    jm = []
+    for n in range(1, 7):
+        p = pt.get(f"jummah{n}") or {}
+        t = norm_time(p.get("khutba_human") or p.get("time_human")) if entered(p) else None
+        if t and _midday(t) and t not in [j["start"] for j in jm]:
+            jm.append({"start": t})
+            upd = max(upd, p["meta"]["updated_at"])
+    web = (mo.get("website") or "").strip()
+    return {"checked": dt.date.today().isoformat(), "phone": _clean(mo.get("phone")),
+            "website": web if re.match(r"https?://", web) else None,
+            "iqamah": iq, "jumuah": jm, "updated": upd[:10]}
+
+
+def pc_directory_crawl():
+    """Walk PrayersConnect's 20-mile searches outward from every place we and it already know of masajid,
+    until every masjid found is within 15 miles of a searched point. ~500 points, ~1 request a second."""
+    old = json.loads(PC_DIR.read_text()) if PC_DIR.exists() else []
+    ours = json.loads((DATA / "masajid.json").read_text())["mosques"] if (DATA / "masajid.json").exists() else []
+    pts = [(m["lat"], m["lon"]) for m in ours + old if m.get("lat") is not None]
+    searched, queue, found = [], [], {}
+    near = lambda p, pool: any(km(p[0], p[1], q[0], q[1]) < 24 for q in pool)
+
+    def add(p):
+        if not near(p, searched) and not near(p, queue):
+            queue.append(p)
+    for p in pts:
+        add(p)
+    log(f"PrayersConnect directory: {len(queue)} starting points")
+    while queue:
+        lat, lon = queue.pop(0)
+        base, page, got = f"https://prayersconnect.com/mosques/search/x/{lat}%2C{lon}/{lat}%2C{lon}", 1, []
+        while page <= 40:
+            r = _pc_props(_PC.get(base + (f"?page={page}" if page > 1 else "")))
+            got += r.get("mosques") or []
+            if not r.get("mosques") or len(got) >= (r.get("total") or 0):
+                break
+            page += 1
+        searched.append((lat, lon))
+        for i in got:
+            if (i.get("country") or "United States") != "United States" or i.get("latitude") is None:
+                continue
+            found[str(i["id"])] = {k: i.get(k) for k in ("id", "name", "kind", "address", "city", "state", "zipcode",
+                                                         "latitude", "longitude", "reviewed", "hide", "gplace_id")}
+            add((i["latitude"], i["longitude"]))
+        if len(searched) % 50 == 0:
+            log(f"  {len(searched)} searched, {len(queue)} to go, {len(found)} masajid")
+    out = sorted(found.values(), key=lambda i: (i["state"] or "", i["name"] or ""))
+    if len(out) < 0.8 * len(old):
+        raise RuntimeError(f"prayersconnect: only {len(out)} masajid found (had {len(old)}); keeping the old list")
+    PC_DIR.write_text(json.dumps(out, indent=0, ensure_ascii=False))
+    log(f"PrayersConnect directory: {len(out)} US masajid")
+
+
+def pc_to_mosque(i):
+    if i.get("hide") or i.get("reviewed") is False or i.get("kind") not in _PC_KINDS:
+        return None
+    st = NAME_TO_CODE.get((i.get("state") or "").strip().lower())
+    zp = re.match(r"\d{5}", i.get("zipcode") or "")
+    if st not in STATES or i.get("latitude") is None:
+        return None
+    parts = [p.strip() for p in re.sub(r",?\s*(US|USA|United States)\s*$", "", i.get("address") or "").split(",")]
+    street = parts[0] if parts and re.match(r"\d", parts[0]) else None
+    if not street or re.search(r"\b(apt|apartment|unit\s*#?\d+[a-z]?$)", street, re.I):
+        return None  # no street address, or someone's home
+    return {"name": _nice_name(re.sub(r"\s+", " ", i["name"]).strip(), st), "street": street,
+            "zip": zp[0] if zp else None, "city": _clean(i.get("city")), "state": st,
+            "lat": float(i["latitude"]), "lon": float(i["longitude"]), "pc_id": str(i["id"])}
+
+
+def pc_same(d, pool):
+    """The masjid already listed that a PrayersConnect entry describes: same spot, same street address,
+    or the same distinctive name close by."""
+    best = None
+    for o in pool:
+        if o.get("lat") is None:
+            continue
+        k = km(d["lat"], d["lon"], o["lat"], o["lon"])
+        if k > 12:
+            continue
+        cd, co = core_name(d["name"]), core_name(o.get("name"))
+        ka, kb = addr_key(d.get("street")), addr_key(o.get("street"))
+        words = set(cd.split()) & set(co.split()) - {"masjid", "center", "islamic", "mosque"}
+        sd, so = cd.replace(" ", ""), co.replace(" ", "")  # "Darus Salam" = "Darussalam"
+        alike = bool(sd and so) and (sd == so or __import__("difflib").SequenceMatcher(None, sd, so).ratio() >= 0.85)
+        if (k < 0.15 or (ka and ka == kb and k < 3) or (alike and k < 10)
+                or (words and k < 1.5)) and (best is None or k < best[0]):
+            best = (k, o)
+    return best and best[1]
+
+
+class PCCache:
+    """PrayersConnect mosque pages, re-read every PC_REFRESH_DAYS days, at most PC_MAX_PAGES a run."""
+
+    def __init__(self):
+        self.d = json.loads(PC_CACHE.read_text()) if PC_CACHE.exists() else {}
+
+    def refresh(self, ids):
+        old = (dt.date.today() - dt.timedelta(days=PC_REFRESH_DAYS)).isoformat()
+        due = sorted((i for i in ids if (self.d.get(i) or {}).get("checked", "") < old),
+                     key=lambda i: (self.d.get(i) or {}).get("checked", ""))[:PC_MAX_PAGES]
+        bad = 0
+        for i in due:
+            try:
+                self.d[i] = src_prayersconnect(i)
+            except Exception as e:
+                bad += 1
+                if bad > 20 and bad > len(due) // 4:
+                    log(f"PrayersConnect: stopping after {bad} errors ({str(e)[:60]})")
+                    break
+        PC_CACHE.write_text(json.dumps(self.d, indent=0, ensure_ascii=False, sort_keys=True))
+        log(f"PrayersConnect pages: {len(due) - bad} refreshed, {len(ids)} in use")
+
+    def get(self, i):
+        return self.d.get(str(i)) or {}
+
+
 def sun_minutes(d, lat, lon, tz):
     """Local sunrise/sunset (minutes after midnight) by the NOAA solar equations."""
     n = d.timetuple().tm_yday
@@ -892,6 +1044,26 @@ def build_list():
                 tgt["name"] = keep
     log(f"Masjidal: {merged} matched to OSM, {added} added")
 
+    pc_skip = set(seed_file.get("exclude_prayersconnect", []))
+    added = merged = 0
+    for i in (json.loads(PC_DIR.read_text()) if PC_DIR.exists() else []):
+        if str(i.get("id")) in pc_skip:
+            continue
+        d = pc_to_mosque(i)
+        if not d:
+            continue
+        tgt = pc_same(d, by_state[d["state"]])
+        if tgt is None:
+            by_state[d["state"]].append(d)
+            mosques.append(d)
+            added += 1
+        elif not tgt.get("pc_id"):
+            tgt["pc_id"] = d["pc_id"]
+            for k in ("street", "zip", "city"):
+                tgt[k] = tgt.get(k) or d[k]
+            merged += 1
+    log(f"PrayersConnect: {merged} matched, {added} added")
+
     geo = Geo()
     by_osm = {m["osm_id"]: m for m in mosques if m.get("osm_id")}
     by_mid = {m["masjidal_id"]: m for m in mosques if m.get("masjidal_id")}
@@ -1017,6 +1189,16 @@ def enrich(m, disc):
                 m["jumuah"], m["jumuah_source"] = r["jumuah"], r["source"]
         elif r["jumuah"] and not m.get("jumuah"):
             m["jumuah"], m["jumuah_source"] = r["jumuah"], r["source"]
+    if m.get("pc_id"):
+        m.setdefault("timetables", []).append({"name": "PrayersConnect", "label": "PrayersConnect page",
+                                               "url": PC_URL + str(m["pc_id"])})
+        c = _PCC.get(m["pc_id"]) if _PCC else {}
+        when = c.get("updated") or c.get("checked") or ""
+        if c.get("iqamah") and not m.get("days"):  # only for masajid with no timetable of their own
+            m["iqamah_rules"] = c["iqamah"]
+            m["iqamah_rules_source"] = f"Iqamah as entered on PrayersConnect{(' (updated ' + when + ')') if when else ''}"
+        if c.get("jumuah") and not m.get("jumuah"):
+            m["jumuah"], m["jumuah_source"] = c["jumuah"], "PrayersConnect (community-entered)"
     if m.get("events_wp"):
         try:
             m["events"] += src_wp_events(m["events_wp"], today)
@@ -1046,12 +1228,27 @@ def enrich(m, disc):
 
 
 KEEP = ["id", "name", "aka", "address", "city", "state", "lat", "lon", "tz", "phone", "website",
-        "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "timetables", "events", "live"]
+        "masjidal_id", "mohid_url", "jumuah", "jumuah_source", "days", "timing_source", "iqamah_note", "iqamah_stale", "timetables", "events", "live",
+        "iqamah_rules", "iqamah_rules_source"]
+
+
+_PCC = None
+_OWN = ("masjidal_id", "masjiddashboard_id", "mohid_url", "mymasjid_id", "masjidbox_slug")
 
 
 def main():
+    global _PCC
     DATA.mkdir(exist_ok=True)
+    if "--pc-directory" in sys.argv:
+        pc_directory_crawl()
+        return
     mosques, osm_state = build_list()
+    _PCC = PCCache()  # pages only for masajid with no timetable feed of their own
+    _PCC.refresh([m["pc_id"] for m in mosques if m.get("pc_id") and not any(m.get(k) for k in _OWN)])
+    for m in mosques:
+        c = _PCC.get(m.get("pc_id"))
+        m["phone"] = m.get("phone") or c.get("phone")
+        m["website"] = m.get("website") or c.get("website")
     disc = Discover()
     disc.run([m["website"] for m in mosques if m.get("website") and re.match(r"https?://", m["website"])])
     log(f"{len(mosques)} masajid; fetching timings…")

@@ -171,8 +171,8 @@ dialog.qibla::backdrop{background:rgba(0,0,0,.45)}
   </div>
 </dialog>
 <footer class="wrap">
-  <b>Live</b> times come from each masjid's own Masjidal or Mohid feed. Cards marked <b>Calculated</b> show astronomical adhan times (ISNA, 15°/15°) in the masjid's local time zone, not iqamah, so check with the masjid before you go.
-  Mosque list © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and Masjidal.
+  <b>Live</b> times come from each masjid's own timetable (Masjidal, Mohid, MasjidDashboard, My-Masjid or Masjidbox). Cards marked <b>Calculated</b> show astronomical adhan times (ISNA, 15°/15°) in the masjid's local time zone; any iqamah shown with them was entered by the community on PrayersConnect, so check with the masjid before you go.
+  Mosque list © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, Masjidal and <a href="https://prayersconnect.com" target="_blank" rel="noopener">PrayersConnect</a>.
   In Minnesota? <a href="https://mnmasjidfinder.github.io">MN Masjid Finder</a> has hand-checked listings.<br>
   <a class="cta" id="addMasjid" target="_blank" rel="noopener">Missing a masjid, or something wrong? Tell us →</a>
 </footer>
@@ -233,11 +233,13 @@ function daysOf(m) {
   if (live.length && dayISO(live[0].date) === today) { m._calc = false; return m._days = live; }
   if (m.lat == null) return m._days = [];
   m._calc = true;
-  return m._days = Array.from({length: 7}, (_, i) => { const iso = addDays(today, i);
-    return {date: longDate(iso), adhan: calcTimes(iso, m.lat, m.lon, tzOf(m)), iqamah: {}}; });
+  const days = Array.from({length: 7}, (_, i) => { const iso = addDays(today, i);
+    return {date: longDate(iso), adhan: calcTimes(iso, m.lat, m.lon, tzOf(m)), iqamah: {...(m.iqamah_rules || {})}}; });
+  if (m.iqamah_rules) dropBadIqamah(m, days);  // times entered on PrayersConnect, checked against today's prayer windows
+  return m._days = days;
 }
 const todayOf = m => daysOf(m)[0];
-const hasIqamah = m => (m.days || m._days || []).some(d => Object.values(d.iqamah || {}).some(Boolean));
+const hasIqamah = m => (m.days || (m.iqamah_rules ? daysOf(m) : m._days) || []).some(d => Object.values(d.iqamah || {}).some(Boolean));
 
 // ---- state list
 const counts = {};
@@ -484,7 +486,7 @@ function card(m) {
     `<a href="${map}" target="_blank" rel="noopener">Map</a>`,
     m.website && /^https?:/i.test(m.website) && `<a href="${esc(m.website)}" target="_blank" rel="noopener">Website</a>`,
     m.mohid_url && `<a href="${esc(m.mohid_url)}" target="_blank" rel="noopener">Mohid page</a>`,
-    ...(m.timetables || []).filter(t => /^https:\/\//i.test(t.url || "")).map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)} timetable</a>`),
+    ...(m.timetables || []).filter(t => /^https:\/\//i.test(t.url || "")).map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.label || t.name + " timetable")}</a>`),
     m.phone && `<a href="tel:${esc(m.phone.replace(/[^\d+]/g, ""))}">${esc(m.phone)}</a>`,
   ].filter(Boolean).join(" · ");
   const ev = (m.events || []).length
@@ -501,6 +503,7 @@ function card(m) {
     <div><div class="sect">Jumu'ah (Friday)</div><div class="jum">${jumuahHtml(m)}</div></div>
     ${day ? `<div><div class="sect">${esc(day.date)}${day.hijri ? " · " + esc(day.hijri) : ""} &nbsp;
       <span class="badge ${calc ? "calc" : "live"}">${calc ? "Calculated" : "Live"}</span></div>
+      ${calc && m.iqamah_rules_source && Object.values(day.iqamah || {}).some(Boolean) ? `<div class="meta">${esc(m.iqamah_rules_source)}. Adhan is calculated.</div>` : ""}
       ${dayTable(day, m)}${week ? `<details><summary>Next ${rest.length} days</summary>${week}</details>` : ""}</div>` : ""}
     <div><div class="sect">Upcoming events</div>${ev}</div>
     ${feedbackHtml(m)}
