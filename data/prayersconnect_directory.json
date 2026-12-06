@@ -8162,6 +8162,20 @@
 "gplace_id": "ChIJsYbvYuCR54gRBsjkYKGYDwE"
 },
 {
+"id": "84030159",
+"name": "Islamic Center of St. Augustine Florida",
+"kind": "islamic-center",
+"address": "1760 State Rd 207, St Augustine, FL 32086, US",
+"city": "St Augustine",
+"state": "Florida",
+"zipcode": "32086-9370",
+"latitude": 29.84444,
+"longitude": -81.36256,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJsWeq1OmC5ogRcBzku_AGlm8"
+},
+{
 "id": "84034484",
 "name": "Islamic Center of Treasure Coast (ICTC)",
 "kind": "mosque",
@@ -22666,20 +22680,6 @@
 "gplace_id": "ChIJXcWmdJa1xokRiWkpEMOK85M"
 },
 {
-"id": "84064392",
-"name": "Islamic Center of South River",
-"kind": "mosque",
-"address": "9 Leland Ave, South River, NJ 08882, USA",
-"city": "South River",
-"state": "New Jersey",
-"zipcode": "08882-1153",
-"latitude": 40.45147,
-"longitude": -74.3834,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJr_cc8PTPw4kRPVPCRIUJ6AA"
-},
-{
 "id": "84059650",
 "name": "Islamic Center of South River",
 "kind": "islamic-center",
@@ -22692,6 +22692,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJrf80lOnPw4kRZRvGSodeANE"
+},
+{
+"id": "84064392",
+"name": "Islamic Center of South River",
+"kind": "mosque",
+"address": "9 Leland Ave, South River, NJ 08882, USA",
+"city": "South River",
+"state": "New Jersey",
+"zipcode": "08882-1153",
+"latitude": 40.45147,
+"longitude": -74.3834,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJr_cc8PTPw4kRPVPCRIUJ6AA"
 },
 {
 "id": "84043427",
@@ -26306,20 +26320,6 @@
 "gplace_id": "ChIJZ8cf6O1dwokR_eYCUT2vzKg"
 },
 {
-"id": "84014488",
-"name": "Futa Islamic Center",
-"kind": "islamic-center",
-"address": "2020 Cortelyou Rd, Brooklyn, NY 11226, USA",
-"city": "Brooklyn",
-"state": "New York",
-"zipcode": "11226",
-"latitude": 40.6434877,
-"longitude": -73.9589912,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJIe3HiTdbwokRC9yF7HCqvkg"
-},
-{
 "id": "84063170",
 "name": "Futa Islamic Center",
 "kind": "islamic-center",
@@ -26332,6 +26332,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJGc8s_Ev0wokRrLvhJC16x08"
+},
+{
+"id": "84014488",
+"name": "Futa Islamic Center",
+"kind": "islamic-center",
+"address": "2020 Cortelyou Rd, Brooklyn, NY 11226, USA",
+"city": "Brooklyn",
+"state": "New York",
+"zipcode": "11226",
+"latitude": 40.6434877,
+"longitude": -73.9589912,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJIe3HiTdbwokRC9yF7HCqvkg"
 },
 {
 "id": "84084507",
@@ -28784,18 +28798,18 @@
 "gplace_id": "ChIJufPWmPxH2YkR-vKIkcEugXY"
 },
 {
-"id": "84026591",
+"id": "84069999",
 "name": "Masjid Bilal",
 "kind": "mosque",
-"address": "364 Grant St, Buffalo, NY 14213, US",
-"city": "Buffalo",
+"address": "507 Pond St, Syracuse, New York 13203, US",
+"city": "Syracuse",
 "state": "New York",
-"zipcode": "14213-1422",
-"latitude": 42.9238,
-"longitude": -78.89008,
+"zipcode": "13208-2117",
+"latitude": 43.06644,
+"longitude": -76.15136,
 "reviewed": true,
 "hide": false,
-"gplace_id": "ChIJIYvQCbwT04kRZQv6zV5i4sM"
+"gplace_id": "ChIJh4JpL7Tz2YkRKhxl7-c5qYY"
 },
 {
 "id": "84011225",
@@ -28812,18 +28826,18 @@
 "gplace_id": "ChIJA8D2emMr6IkRjGXkENWH4vo"
 },
 {
-"id": "84069999",
+"id": "84026591",
 "name": "Masjid Bilal",
 "kind": "mosque",
-"address": "507 Pond St, Syracuse, New York 13203, US",
-"city": "Syracuse",
+"address": "364 Grant St, Buffalo, NY 14213, US",
+"city": "Buffalo",
 "state": "New York",
-"zipcode": "13208-2117",
-"latitude": 43.06644,
-"longitude": -76.15136,
+"zipcode": "14213-1422",
+"latitude": 42.9238,
+"longitude": -78.89008,
 "reviewed": true,
 "hide": false,
-"gplace_id": "ChIJh4JpL7Tz2YkRKhxl7-c5qYY"
+"gplace_id": "ChIJIYvQCbwT04kRZQv6zV5i4sM"
 },
 {
 "id": "84059662",
@@ -35028,6 +35042,20 @@
 "gplace_id": "ChIJfUyJmP6jxokRKCN1Or8u3Ow"
 },
 {
+"id": "84030273",
+"name": "Lebanon Valley Mosque",
+"kind": "mosque",
+"address": "1300 Florence St Lebanon, PA 17042 US",
+"city": "Lebanon",
+"state": "Pennsylvania",
+"zipcode": "17042-6535",
+"latitude": 40.3303,
+"longitude": -76.43169,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJOyYHoscCxokR3h-5XJkBrCg"
+},
+{
 "id": "84079972",
 "name": "MUNA Center of Upper Darby Masjid",
 "kind": "mosque",
@@ -35490,20 +35518,6 @@
 "gplace_id": "ChIJ06e1JgC5xokRxGYl1Zx6T4s"
 },
 {
-"id": "84051414",
-"name": "Masjid At-Tawheed",
-"kind": "mosque",
-"address": "48 Academy St, Wilkes-Barre, PA 18702, US",
-"city": "Wilkes-Barre",
-"state": "Pennsylvania",
-"zipcode": "18702-3802",
-"latitude": 41.24046,
-"longitude": -75.89442,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJ-XPs9IMaxYkRUGSWO_dq8u8"
-},
-{
 "id": "84046433",
 "name": "Masjid At-Tawheed",
 "kind": "mosque",
@@ -35516,6 +35530,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJxRNsWrTkb0ARSEO8RswwVZk"
+},
+{
+"id": "84051414",
+"name": "Masjid At-Tawheed",
+"kind": "mosque",
+"address": "48 Academy St, Wilkes-Barre, PA 18702, US",
+"city": "Wilkes-Barre",
+"state": "Pennsylvania",
+"zipcode": "18702-3802",
+"latitude": 41.24046,
+"longitude": -75.89442,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJ-XPs9IMaxYkRUGSWO_dq8u8"
 },
 {
 "id": "84062079",
@@ -39382,20 +39410,6 @@
 "gplace_id": "ChIJlxkDz0XCQIYRr7YC1exqH2c"
 },
 {
-"id": "84095149",
-"name": "Makkah Masjid",
-"kind": "mosque",
-"address": "3301 W Buckingham Rd, Garland, TX 75042, US",
-"city": "Garland",
-"state": "Texas",
-"zipcode": "75042-4303",
-"latitude": 32.93166,
-"longitude": -96.67943,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJcTPQKG8eTIYRMds5yfnGyBA"
-},
-{
 "id": "84028422",
 "name": "Makkah Masjid",
 "kind": "mosque",
@@ -39408,6 +39422,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJTXLoE1bcQIYRBmniSIaPRfU"
+},
+{
+"id": "84095149",
+"name": "Makkah Masjid",
+"kind": "mosque",
+"address": "3301 W Buckingham Rd, Garland, TX 75042, US",
+"city": "Garland",
+"state": "Texas",
+"zipcode": "75042-4303",
+"latitude": 32.93166,
+"longitude": -96.67943,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJcTPQKG8eTIYRMds5yfnGyBA"
 },
 {
 "id": "84007216",
@@ -39438,20 +39466,6 @@
 "gplace_id": "ChIJGc8Nl-yDToYROdzfkubu-MA"
 },
 {
-"id": "84016396",
-"name": "Mansfield Islamic Center",
-"kind": "islamic-center",
-"address": "6401 New York Ave # 135, Arlington, TX 76018, US",
-"city": "Arlington",
-"state": "Texas",
-"zipcode": "76018-3166",
-"latitude": 32.6424,
-"longitude": -97.07454,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJeTgrLsaJToYRtcOVJIVkLBw"
-},
-{
 "id": "84055356",
 "name": "Mansfield Islamic Center",
 "kind": "mosque",
@@ -39464,6 +39478,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJjau4JQCJToYR5jHaxR7KLSE"
+},
+{
+"id": "84016396",
+"name": "Mansfield Islamic Center",
+"kind": "islamic-center",
+"address": "6401 New York Ave # 135, Arlington, TX 76018, US",
+"city": "Arlington",
+"state": "Texas",
+"zipcode": "76018-3166",
+"latitude": 32.6424,
+"longitude": -97.07454,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJeTgrLsaJToYRtcOVJIVkLBw"
 },
 {
 "id": "84048266",
@@ -39578,20 +39606,6 @@
 "gplace_id": "ChIJBxxERkzJRIYRsUBhKtzHMZA"
 },
 {
-"id": "84099299",
-"name": "Masjid Al Ahad",
-"kind": "mosque",
-"address": "19214 Clay Rd k, Katy, TX 77449, US",
-"city": "Katy",
-"state": "Texas",
-"zipcode": "77449-4081",
-"latitude": 29.83195,
-"longitude": -95.70464,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJ57JmdDjYQIYRX9Lw5tlXBBA"
-},
-{
 "id": "84082606",
 "name": "Masjid Al Ahad",
 "kind": "mosque",
@@ -39604,6 +39618,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJq190xj7YQIYRxtA4GGqkO_E"
+},
+{
+"id": "84099299",
+"name": "Masjid Al Ahad",
+"kind": "mosque",
+"address": "19214 Clay Rd k, Katy, TX 77449, US",
+"city": "Katy",
+"state": "Texas",
+"zipcode": "77449-4081",
+"latitude": 29.83195,
+"longitude": -95.70464,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJ57JmdDjYQIYRX9Lw5tlXBBA"
 },
 {
 "id": "84022267",
@@ -40822,6 +40850,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJUXUlG9DdQIYRbugBgZGKm84"
+},
+{
+"id": "84081288",
+"name": "New Braunfels Islamic Center ",
+"kind": "islamic-center",
+"address": "1658 Pahmeyer Rd, New Braunfels, TX 78130",
+"city": "New Braunfels",
+"state": "Texas",
+"zipcode": "78130",
+"latitude": 29.6723933,
+"longitude": -98.1296102,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJtSN8-nK9XIYRWPwRB2CyPxc"
 },
 {
 "id": "840891901",
@@ -42306,6 +42348,20 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJacu09SNdtokRZFeOSLfbvDI"
+},
+{
+"id": "84068738",
+"name": "Khatme Nubuwwat Center",
+"kind": "mosque",
+"address": "1602 Strasburg Rd, Front Royal, VA 22630, US",
+"city": "Front Royal",
+"state": "Virginia",
+"zipcode": "22630-8000",
+"latitude": 38.95295,
+"longitude": -78.23379,
+"reviewed": true,
+"hide": false,
+"gplace_id": "ChIJtSBTfcLGtYkR5n7Te2rbtww"
 },
 {
 "id": "84086034",
@@ -43961,7 +44017,7 @@
 },
 {
 "id": "84072475",
-"name": "Sammamish Mosque",
+"name": "Sammamish Mosque (Masjid Al Noor)",
 "kind": "mosque",
 "address": "22011 SE 20th St, Sammamish, WA 98075, US",
 "city": "Sammamish",
@@ -44504,20 +44560,6 @@
 "reviewed": true,
 "hide": false,
 "gplace_id": "ChIJh3IhPrYhAIgRfDzlpuRtNiE"
-},
-{
-"id": "84041277",
-"name": "Whitewater Islamic Center",
-"kind": "islamic-center",
-"address": "W4890 Tri-county road Whitewater, Wisconsin 53190, US",
-"city": "Whitewater",
-"state": "Wisconsin",
-"zipcode": "53190-2818",
-"latitude": 42.84327,
-"longitude": -88.77636,
-"reviewed": true,
-"hide": false,
-"gplace_id": "ChIJpWu5PLkKBogRxkvt3e4mIig"
 },
 {
 "id": "84019468",
