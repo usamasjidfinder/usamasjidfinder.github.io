@@ -531,7 +531,8 @@ def pc_same(d, pool):
         ka, kb = addr_key(d.get("street")), addr_key(o.get("street"))
         words = set(cd.split()) & set(co.split()) - {"masjid", "center", "islamic", "mosque"}
         sd, so = cd.replace(" ", ""), co.replace(" ", "")  # "Darus Salam" = "Darussalam"
-        alike = bool(sd and so) and (sd == so or __import__("difflib").SequenceMatcher(None, sd, so).ratio() >= 0.85)
+        alike = (bool(sd and so) and (sd == so or __import__("difflib").SequenceMatcher(None, sd, so).ratio() >= 0.85)) \
+            or same_name(d["name"], o.get("name"))
         if (k < 0.15 or (ka and ka == kb and k < 3) or (alike and k < 10)
                 or (words and k < 1.5)) and (best is None or k < best[0]):
             best = (k, o)
@@ -929,9 +930,22 @@ _GENERIC = {"masjid", "masjed", "mosque", "islamic", "center", "centre", "of", "
             "association", "al", "inc", "society", "foundation", "and"}
 
 
+# A core that is only a state's name says nothing about which masjid it is: "Islamic Community Center
+# of Minnesota" and "Islamic Center of Minnesota" are different masajid, though both reduce to "minnesota".
+_STATE_NAMES = re.compile(r"\b(?:" + "|".join(sorted((re.escape(v[0].lower()) for v in STATES.values()),
+                                                     key=len, reverse=True)) + r")\b")
+
+
 def core_name(n):
     words = re.findall(r"[a-z0-9]+", (n or "").lower().replace("-", " "))
-    return " ".join(w for w in words if w not in _GENERIC)
+    core = " ".join(w for w in words if w not in _GENERIC)
+    return "" if not _STATE_NAMES.sub(" ", core).strip() else core
+
+
+def same_name(a, b):
+    """The same full name, ignoring case, punctuation and spacing."""
+    fa, fb = re.sub(r"[^a-z0-9]", "", (a or "").lower()), re.sub(r"[^a-z0-9]", "", (b or "").lower())
+    return bool(fa) and fa == fb
 
 
 def find_same(m, pool, near_km=0.06):
@@ -962,7 +976,7 @@ def find_same(m, pool, near_km=0.06):
         if d < near_km:
             return o
         cm, co = core_name(m.get("name")), core_name(o.get("name"))
-        if cm and cm == co and d < 10:
+        if ((cm and cm == co) or same_name(m.get("name"), o.get("name"))) and d < 10:
             return o
     return None
 
