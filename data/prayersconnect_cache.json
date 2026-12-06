@@ -4508,6 +4508,18 @@
 "updated": "",
 "website": null
 },
+"84030159": {
+"checked": "2026-12-06",
+"iqamah": {},
+"jumuah": [
+{
+"start": "1:30 PM"
+}
+],
+"phone": "+1 904-826-1991",
+"updated": "2026-11-01",
+"website": null
+},
 "84030168": {
 "checked": "2026-12-03",
 "iqamah": {},
@@ -4545,6 +4557,14 @@
 "phone": "+1 201-567-6577",
 "updated": "",
 "website": "http://www.mehfilekhorasan.net/"
+},
+"84030273": {
+"checked": "2026-12-06",
+"iqamah": {},
+"jumuah": [],
+"phone": "+1 717-813-0055",
+"updated": "",
+"website": "https://lebanon-valley-mosque.edan.io/"
 },
 "84030481": {
 "checked": "2026-12-03",
@@ -9674,6 +9694,14 @@
 "updated": "",
 "website": "http://www.tarfaustin.com/"
 },
+"84055356": {
+"checked": "2026-12-06",
+"iqamah": {},
+"jumuah": [],
+"phone": null,
+"updated": "",
+"website": null
+},
 "84055372": {
 "checked": "2026-12-03",
 "iqamah": {},
@@ -9895,6 +9923,14 @@
 "phone": "+1 480-361-5089",
 "updated": "",
 "website": null
+},
+"84056245": {
+"checked": "2026-12-06",
+"iqamah": {},
+"jumuah": [],
+"phone": "+1 802-430-9252",
+"updated": "",
+"website": "http://vticc.org/"
 },
 "84056314": {
 "checked": "2026-12-03",
@@ -12330,6 +12366,23 @@
 "phone": "+1 260-494-1718",
 "updated": "2026-11-10",
 "website": "http://www.ahlussunnahfortwayne.com/"
+},
+"84068738": {
+"checked": "2026-12-06",
+"iqamah": {
+"asr": "3:30 PM",
+"dhuhr": "1:30 PM",
+"fajr": "6:20 AM",
+"isha": "8:20 PM"
+},
+"jumuah": [
+{
+"start": "1:20 PM"
+}
+],
+"phone": "+1 540-252-4739",
+"updated": "2026-12-05",
+"website": "http://www.kncenter.org/"
 },
 "84068765": {
 "checked": "2026-12-03",
@@ -14775,6 +14828,20 @@
 "phone": null,
 "updated": "2026-12-01",
 "website": "http://www.mounthopemasjid.org/"
+},
+"84081288": {
+"checked": "2026-12-06",
+"iqamah": {
+"dhuhr": "2:00 PM"
+},
+"jumuah": [
+{
+"start": "2:10 PM"
+}
+],
+"phone": "+1 830-281-0054",
+"updated": "2026-11-04",
+"website": "http://www.nbic.us"
 },
 "84081351": {
 "checked": "2026-12-03",

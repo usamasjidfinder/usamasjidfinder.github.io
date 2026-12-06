@@ -1443,6 +1443,10 @@
 "at": "2026-12-04",
 "found": {}
 },
+"http://vticc.org/": {
+"at": "2026-12-06",
+"found": {}
+},
 "http://waterburyicc.org": {
 "at": "2026-12-02",
 "found": {}
@@ -2536,6 +2540,10 @@
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
 },
+"http://www.kncenter.org/": {
+"at": "2026-12-06",
+"found": {}
+},
 "http://www.lajamaat.org/": {
 "at": "2026-12-04",
 "found": {
@@ -3090,6 +3098,10 @@
 "found": {
 "site_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired ("
 }
+},
+"http://www.nbic.us": {
+"at": "2026-12-06",
+"found": {}
 },
 "http://www.ndmnc.org/": {
 "at": "2026-12-02",
@@ -5632,6 +5644,10 @@
 "at": "2026-12-02",
 "found": {}
 },
+"https://lebanon-valley-mosque.edan.io/": {
+"at": "2026-12-06",
+"found": {}
+},
 "https://lewistonauburnislamiccenter.com/": {
 "at": "2026-12-04",
 "found": {}
@@ -5783,6 +5799,10 @@
 "found": {
 "masjidbox_slug": "mas-1651709236356"
 }
+},
+"https://masjid-abubakr.org/": {
+"at": "2026-12-06",
+"found": {}
 },
 "https://masjid-al-guraba.business.site/?utm_source=gmb&utm_medium=referral": {
 "at": "2026-12-04",
@@ -8079,6 +8099,10 @@
 },
 "https://www.dentonmosque.com/": {
 "at": "2026-12-02",
+"found": {}
+},
+"https://www.detroitdawah.com/": {
+"at": "2026-12-06",
 "found": {}
 },
 "https://www.dhicva.org": {

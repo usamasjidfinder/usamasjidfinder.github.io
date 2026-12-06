@@ -12,7 +12,7 @@
   "events: HTTP Error 404: Not Found"
  ],
  "muslim-center-of-conway-conway-ar": [
-  "events: HTTP Error 404: Not Found"
+  "events: The read operation timed out"
  ],
  "masjid-darussalam-lombard-il": [
   "events: HTTP Error 404: Not Found"
@@ -35,6 +35,9 @@
  "iamc-colleyville-masjid-colleyville-tx": [
   "mohid: HTTP Error 404: Not Found"
  ],
+ "islamic-center-of-eastlake-chula-vista-ca": [
+  "events: HTTP Error 403: Forbidden"
+ ],
  "islamic-center-of-san-gabriel-valley-rowland-heights-ca": [
   "events: HTTP Error 404: Not Found"
  ],
@@ -51,7 +54,7 @@
   "masjidbox: HTTP Error 404: Not Found"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 403: Forbidden"
+  "events: HTTP Error 404: Not Found"
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
@@ -78,6 +81,7 @@
   "events: HTTP Error 404: Not Found"
  ],
  "husaynia-islamic-society-of-seattle-snohomish-wa": [
-  "masjidbox: HTTP Error 404: Not Found"
+  "masjidbox: HTTP Error 404: Not Found",
+  "events: The read operation timed out"
  ]
 }
