@@ -9287,43 +9287,6 @@
 }
 },
 {
-"id": "RKx6y8AO",
-"uuid": "08066ef1-e6f2-400d-a523-2c36fa64c6a0",
-"name": "Darul Arqam ",
-"address": "4101 California Ave",
-"city": "Kenner",
-"state": "Louisiana",
-"country": "US",
-"longitude": "-90.2436",
-"latitude": "30.0316",
-"zipcode": "70065",
-"phone": "5047018535",
-"meta": "-",
-"email": "nomajohayu@gmail.com",
-"website_url": "HTTPS://www.darularqamfoundation.org",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "8L76DQK5",
 "uuid": "4133d86e-fef8-4582-afd4-61e6fa2456ab",
 "name": "Darul Arqam",
@@ -9352,6 +9315,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "RKx6y8AO",
+"uuid": "08066ef1-e6f2-400d-a523-2c36fa64c6a0",
+"name": "Darul Arqam ",
+"address": "4101 California Ave",
+"city": "Kenner",
+"state": "Louisiana",
+"country": "US",
+"longitude": "-90.2436",
+"latitude": "30.0316",
+"zipcode": "70065",
+"phone": "5047018535",
+"meta": "-",
+"email": "nomajohayu@gmail.com",
+"website_url": "HTTPS://www.darularqamfoundation.org",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -12872,43 +12872,6 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
-}
-}
-},
-{
-"id": "VGA6rAeq",
-"uuid": "02a947ef-426d-462c-9bb6-78789b0b2c9b",
-"name": "ICC",
-"address": "345 Heine Ave",
-"city": "Elgin",
-"state": "Illinois",
-"country": "US",
-"longitude": "-88.3129",
-"latitude": "42.0427",
-"zipcode": "60123",
-"phone": "(847) 695-3338",
-"meta": "-",
-"email": "-",
-"website_url": "https://www.iccelgin.com/",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "https://www.iccelgin.com/",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
 }
 }
 },
@@ -20701,11 +20664,11 @@
 "donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": false,
+"app_premium_features": true,
 "premium_features": {
-"app": false,
+"app": true,
 "slideshow": true,
-"donation_app": false
+"donation_app": true
 },
 "is_shell_account": false,
 "iqamah_settings": {
@@ -21937,6 +21900,43 @@
 "asr_offset": "15",
 "maghrib_offset": "10",
 "isha_offset": "15"
+}
+}
+},
+{
+"id": "VGA6rAeq",
+"uuid": "02a947ef-426d-462c-9bb6-78789b0b2c9b",
+"name": "Islamic Community Center",
+"address": "345 Heine Ave",
+"city": "Elgin",
+"state": "Illinois",
+"country": "US",
+"longitude": "-88.3129",
+"latitude": "42.0427",
+"zipcode": "60123",
+"phone": "(847) 695-3338",
+"meta": "-",
+"email": "-",
+"website_url": "https://www.iccelgin.com/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "https://www.iccelgin.com/",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -23286,7 +23286,7 @@
 "phone": "-",
 "meta": "Masjid-e-Basheer,Islamic Society of Framingham,ISF,Framingham Masjid",
 "email": "contactus@islamicsocietyframingham.org",
-"website_url": "https://www.islamicsocietyframingham.org/",
+"website_url": "https://isframingham.org/",
 "event_url": "-",
 "donation_url": "https://www.islamicsocietyframingham.org/donate",
 "audio_url": "-",
@@ -30081,20 +30081,20 @@
 }
 },
 {
-"id": "OA8agbdp",
-"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
-"name": "Masjid Al Mustafa ",
-"address": "24039 S Val Vista Dr",
-"city": "Chandler",
-"state": "Arizona",
+"id": "eLQ2EjAM",
+"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
+"name": "Masjid Al Mustafa",
+"address": "300 E 55th St",
+"city": "Westmont",
+"state": "Illinois",
 "country": "US",
-"longitude": "-111.7559",
-"latitude": "33.2288",
-"zipcode": "85249",
+"longitude": "-87.9675",
+"latitude": "41.7886",
+"zipcode": "60559",
 "phone": "-",
 "meta": "-",
-"email": "Samsgroupllc@gmail.com",
-"website_url": "https://masjidalmustafa.org",
+"email": "bhattikj@gmail.com",
+"website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -30118,20 +30118,20 @@
 }
 },
 {
-"id": "eLQ2EjAM",
-"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
-"name": "Masjid Al Mustafa",
-"address": "300 E 55th St",
-"city": "Westmont",
-"state": "Illinois",
+"id": "OA8agbdp",
+"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
+"name": "Masjid Al Mustafa ",
+"address": "24039 S Val Vista Dr",
+"city": "Chandler",
+"state": "Arizona",
 "country": "US",
-"longitude": "-87.9675",
-"latitude": "41.7886",
-"zipcode": "60559",
+"longitude": "-111.7559",
+"latitude": "33.2288",
+"zipcode": "85249",
 "phone": "-",
 "meta": "-",
-"email": "bhattikj@gmail.com",
-"website_url": "-",
+"email": "Samsgroupllc@gmail.com",
+"website_url": "https://masjidalmustafa.org",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -31376,6 +31376,43 @@
 }
 },
 {
+"id": "1QL0GKZD",
+"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
+"name": "Masjid Al-Huda",
+"address": "1081 Irving Park Rd",
+"city": "Schaumburg",
+"state": "IL",
+"country": "US",
+"longitude": "-88.1187",
+"latitude": "41.9978",
+"zipcode": "60193",
+"phone": "6305291786",
+"meta": "-",
+"email": "masjid@masjidalhuda.org",
+"website_url": "https://masjidalhuda.org/",
+"event_url": "-",
+"donation_url": "https://donate.masjidalhuda.org/",
+"audio_url": "-",
+"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
+}
+}
+},
+{
 "id": "wLVp0ydJ",
 "uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
 "name": "MASJID AL-HUDA",
@@ -31446,43 +31483,6 @@
 "asr_offset": "10",
 "maghrib_offset": "10",
 "isha_offset": "10"
-}
-}
-},
-{
-"id": "1QL0GKZD",
-"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
-"name": "Masjid Al-Huda",
-"address": "1081 Irving Park Rd",
-"city": "Schaumburg",
-"state": "IL",
-"country": "US",
-"longitude": "-88.1187",
-"latitude": "41.9978",
-"zipcode": "60193",
-"phone": "6305291786",
-"meta": "-",
-"email": "masjid@masjidalhuda.org",
-"website_url": "https://masjidalhuda.org/",
-"event_url": "-",
-"donation_url": "https://donate.masjidalhuda.org/",
-"audio_url": "-",
-"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
 }
 }
 },
@@ -36889,43 +36889,6 @@
 }
 },
 {
-"id": "0AWpmbdj",
-"uuid": "a734f2f1-3d24-421f-a699-9154fc64c6af",
-"name": "Masjid Fatima",
-"address": "1928 Powers Ln",
-"city": "Catonsville",
-"state": "Maryland",
-"country": "US",
-"longitude": "-76.7552",
-"latitude": "39.2858",
-"zipcode": "21228",
-"phone": "410-800-4880",
-"meta": "-",
-"email": "info@masjidfatima.com",
-"website_url": "https://www.masjidfatima.com",
-"event_url": "-",
-"donation_url": "https://us.mohid.co/md/baltimore/fatima/masjid/online/donation/index/10",
-"audio_url": "-",
-"prayer_timing_url": "https://www.islamicfinder.org/world/united-states/4350635/catonsville-prayer-times/",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "QL032EKZ",
 "uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
 "name": "Masjid Fatima",
@@ -36959,6 +36922,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "0AWpmbdj",
+"uuid": "a734f2f1-3d24-421f-a699-9154fc64c6af",
+"name": "Masjid Fatima",
+"address": "1928 Powers Ln",
+"city": "Catonsville",
+"state": "Maryland",
+"country": "US",
+"longitude": "-76.7552",
+"latitude": "39.2858",
+"zipcode": "21228",
+"phone": "410-800-4880",
+"meta": "-",
+"email": "info@masjidfatima.com",
+"website_url": "https://www.masjidfatima.com",
+"event_url": "-",
+"donation_url": "https://us.mohid.co/md/baltimore/fatima/masjid/online/donation/index/10",
+"audio_url": "-",
+"prayer_timing_url": "https://www.islamicfinder.org/world/united-states/4350635/catonsville-prayer-times/",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -47969,7 +47969,7 @@
 "event_url": "-",
 "donation_url": "https://donate.sacredlearning.org/",
 "audio_url": "-",
-"prayer_timing_url": "https://sacredlearning.wpenginepowered.com/wp-content/uploads/Prayer-Timing-November-2026v1.pdf",
+"prayer_timing_url": "https://sacredlearning.wpenginepowered.com/wp-content/uploads/Prayer-Timing-December-2026v1.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
