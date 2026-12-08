@@ -2,9 +2,6 @@
  "shia-ithnaasheri-islamic-center-pico-rivera-ca": [
   "events: Expecting value: line 1 column 1 (char 0)"
  ],
- "taha-services-sunnyvale-ca": [
-  "events: Expecting value: line 1 column 1 (char 0)"
- ],
  "tracy-islamic-center-tracy-ca": [
   "events: HTTP Error 404: Not Found"
  ],
@@ -16,9 +13,6 @@
  ],
  "dar-el-salaam-islamic-center-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
- ],
- "islamic-center-of-greater-austin-austin-tx": [
-  "events: HTTP Error 504: Gateway Timeout"
  ],
  "islamic-center-of-pflugerville-pflugerville-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -185,9 +179,6 @@
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
- ],
- "princeton-islamic-center-pic-princeton-tx": [
-  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "ucc-hamtramck-mi": [
   "masjidbox: HTTP Error 403: Forbidden"

@@ -30081,20 +30081,20 @@
 }
 },
 {
-"id": "eLQ2EjAM",
-"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
-"name": "Masjid Al Mustafa",
-"address": "300 E 55th St",
-"city": "Westmont",
-"state": "Illinois",
+"id": "OA8agbdp",
+"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
+"name": "Masjid Al Mustafa ",
+"address": "24039 S Val Vista Dr",
+"city": "Chandler",
+"state": "Arizona",
 "country": "US",
-"longitude": "-87.9675",
-"latitude": "41.7886",
-"zipcode": "60559",
+"longitude": "-111.7559",
+"latitude": "33.2288",
+"zipcode": "85249",
 "phone": "-",
 "meta": "-",
-"email": "bhattikj@gmail.com",
-"website_url": "-",
+"email": "Samsgroupllc@gmail.com",
+"website_url": "https://masjidalmustafa.org",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -30118,20 +30118,20 @@
 }
 },
 {
-"id": "OA8agbdp",
-"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
-"name": "Masjid Al Mustafa ",
-"address": "24039 S Val Vista Dr",
-"city": "Chandler",
-"state": "Arizona",
+"id": "eLQ2EjAM",
+"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
+"name": "Masjid Al Mustafa",
+"address": "300 E 55th St",
+"city": "Westmont",
+"state": "Illinois",
 "country": "US",
-"longitude": "-111.7559",
-"latitude": "33.2288",
-"zipcode": "85249",
+"longitude": "-87.9675",
+"latitude": "41.7886",
+"zipcode": "60559",
 "phone": "-",
 "meta": "-",
-"email": "Samsgroupllc@gmail.com",
-"website_url": "https://masjidalmustafa.org",
+"email": "bhattikj@gmail.com",
+"website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -31339,6 +31339,43 @@
 }
 },
 {
+"id": "QKMrX9LB",
+"uuid": "b70dfd06-b32b-48a6-8495-3b929e00a016",
+"name": "Masjid Al-Hidayah  ",
+"address": "836 Lagro Dr",
+"city": "Fort Wayne",
+"state": "Indiana",
+"country": "US",
+"longitude": "-85.2053",
+"latitude": "41.0780",
+"zipcode": "46804",
+"phone": "2604798887",
+"meta": "-",
+"email": "mku99@hotmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "ZyLj5bKQ",
 "uuid": "3b7b268f-f457-4b03-9738-7a48d1e3faac",
 "name": "Masjid Al-Hikmah New York",
@@ -31360,43 +31397,6 @@
 "app_premium_features": false,
 "premium_features": {
 "app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
-"id": "1QL0GKZD",
-"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
-"name": "Masjid Al-Huda",
-"address": "1081 Irving Park Rd",
-"city": "Schaumburg",
-"state": "IL",
-"country": "US",
-"longitude": "-88.1187",
-"latitude": "41.9978",
-"zipcode": "60193",
-"phone": "6305291786",
-"meta": "-",
-"email": "masjid@masjidalhuda.org",
-"website_url": "https://masjidalhuda.org/",
-"event_url": "-",
-"donation_url": "https://donate.masjidalhuda.org/",
-"audio_url": "-",
-"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
 "slideshow": true,
 "donation_app": false
 },
@@ -31446,6 +31446,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "1QL0GKZD",
+"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
+"name": "Masjid Al-Huda",
+"address": "1081 Irving Park Rd",
+"city": "Schaumburg",
+"state": "IL",
+"country": "US",
+"longitude": "-88.1187",
+"latitude": "41.9978",
+"zipcode": "60193",
+"phone": "6305291786",
+"meta": "-",
+"email": "masjid@masjidalhuda.org",
+"website_url": "https://masjidalhuda.org/",
+"event_url": "-",
+"donation_url": "https://donate.masjidalhuda.org/",
+"audio_url": "-",
+"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -32597,43 +32634,6 @@
 }
 },
 {
-"id": "OA8axrdp",
-"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
-"name": "Masjid AL-Rahma",
-"address": "9844 Skewlee Rd",
-"city": "Thonotosassa",
-"state": "Florida",
-"country": "US",
-"longitude": "-82.3157",
-"latitude": "28.0510",
-"zipcode": "33592",
-"phone": "-",
-"meta": "-",
-"email": "Masjidalrahmafl@gmail.com",
-"website_url": "https://alrahmamasjid.org/",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "kK3G51Ke",
 "uuid": "b08434f9-c283-45b8-9653-055b265a7442",
 "name": "MASJID AL-RAHMA",
@@ -32662,6 +32662,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "OA8axrdp",
+"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
+"name": "Masjid AL-Rahma",
+"address": "9844 Skewlee Rd",
+"city": "Thonotosassa",
+"state": "Florida",
+"country": "US",
+"longitude": "-82.3157",
+"latitude": "28.0510",
+"zipcode": "33592",
+"phone": "-",
+"meta": "-",
+"email": "Masjidalrahmafl@gmail.com",
+"website_url": "https://alrahmamasjid.org/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -33892,43 +33929,6 @@
 }
 },
 {
-"id": "wdqr9lKb",
-"uuid": "60eead9c-e996-4373-a81e-a99a2d9c2a85",
-"name": "Masjid An-Noor",
-"address": "2235 9th St",
-"city": "Mandeville",
-"state": "Louisiana",
-"country": "US",
-"longitude": "-90.0897",
-"latitude": "30.3982",
-"zipcode": "70471",
-"phone": "-",
-"meta": "-",
-"email": "masjid.mandeville@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "3OA892dp",
 "uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
 "name": "Masjid An-Noor",
@@ -33962,6 +33962,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "wdqr9lKb",
+"uuid": "60eead9c-e996-4373-a81e-a99a2d9c2a85",
+"name": "Masjid An-Noor",
+"address": "2235 9th St",
+"city": "Mandeville",
+"state": "Louisiana",
+"country": "US",
+"longitude": "-90.0897",
+"latitude": "30.3982",
+"zipcode": "70471",
+"phone": "-",
+"meta": "-",
+"email": "masjid.mandeville@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -35446,6 +35483,43 @@
 }
 },
 {
+"id": "6adJeVAk",
+"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
+"name": "Masjid Bilal",
+"address": "1701 Dumesnil St",
+"city": "Louisville",
+"state": "KY",
+"country": "US",
+"longitude": "-85.7832",
+"latitude": "38.2363",
+"zipcode": "40210",
+"phone": "(502) 235-3420",
+"meta": "-",
+"email": "bilalmasjidlou@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
+}
+}
+},
+{
 "id": "0AWbOBLj",
 "uuid": "afa5ec71-39b9-47a1-8d9b-ca318ae84268",
 "name": "Masjid Bilal",
@@ -35516,43 +35590,6 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
-}
-}
-},
-{
-"id": "6adJeVAk",
-"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
-"name": "Masjid Bilal",
-"address": "1701 Dumesnil St",
-"city": "Louisville",
-"state": "KY",
-"country": "US",
-"longitude": "-85.7832",
-"latitude": "38.2363",
-"zipcode": "40210",
-"phone": "(502) 235-3420",
-"meta": "-",
-"email": "bilalmasjidlou@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
 }
 }
 },
@@ -36297,43 +36334,6 @@
 }
 },
 {
-"id": "eLQODbdM",
-"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
-"name": "Masjid Darul Quran",
-"address": "4439 E 9 Mile Rd",
-"city": "Warren",
-"state": "Michigan",
-"country": "US",
-"longitude": "-83.0605",
-"latitude": "42.4627",
-"zipcode": "48091",
-"phone": "-",
-"meta": "-",
-"email": "masjiddarulquran2019@yahoo.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "xwLVzpLJ",
 "uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
 "name": "Masjid Darul Quran ",
@@ -36367,6 +36367,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "eLQODbdM",
+"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
+"name": "Masjid Darul Quran",
+"address": "4439 E 9 Mile Rd",
+"city": "Warren",
+"state": "Michigan",
+"country": "US",
+"longitude": "-83.0605",
+"latitude": "42.4627",
+"zipcode": "48091",
+"phone": "-",
+"meta": "-",
+"email": "masjiddarulquran2019@yahoo.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -36889,43 +36926,6 @@
 }
 },
 {
-"id": "QL032EKZ",
-"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
-"name": "Masjid Fatima",
-"address": " 57-16 37th Ave",
-"city": "Woodside",
-"state": "New York",
-"country": "US",
-"longitude": "-73.9071",
-"latitude": "40.7533",
-"zipcode": "11377",
-"phone": "-",
-"meta": "-",
-"email": "fatimamasjid37@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "0AWpmbdj",
 "uuid": "a734f2f1-3d24-421f-a699-9154fc64c6af",
 "name": "Masjid Fatima",
@@ -36959,6 +36959,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "QL032EKZ",
+"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
+"name": "Masjid Fatima",
+"address": " 57-16 37th Ave",
+"city": "Woodside",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9071",
+"latitude": "40.7533",
+"zipcode": "11377",
+"phone": "-",
+"meta": "-",
+"email": "fatimamasjid37@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -38305,9 +38342,9 @@
 "longitude": "-122.1221",
 "latitude": "47.6177",
 "zipcode": "98008",
-"phone": "-",
+"phone": "4259859861",
 "meta": "-",
-"email": "-",
+"email": "yunusmo@gmail.com",
 "website_url": "http://www.masjidmadeena.com",
 "event_url": "-",
 "donation_url": "-",
@@ -38723,7 +38760,7 @@
 "app_premium_features": false,
 "premium_features": {
 "app": false,
-"slideshow": true,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
@@ -39068,6 +39105,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "QL0GPDKZ",
+"uuid": "8e1043fe-1158-461d-9787-8f6ac7ab0e33",
+"name": "Masjid Omar Bin Abdul Aziz",
+"address": " 955 Harbins Road",
+"city": "Lilburn",
+"state": "Georgia",
+"country": "US",
+"longitude": "33.8992",
+"latitude": "-84.1698",
+"zipcode": "30047",
+"phone": "-",
+"meta": "-",
+"email": "iotdsp1@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -44696,43 +44770,6 @@
 }
 },
 {
-"id": "lJAmz4dR",
-"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
-"name": "Muslim Education Center",
-"address": "8601 Menard Ave",
-"city": "Morton Grove",
-"state": "IL",
-"country": "US",
-"longitude": "-87.7710",
-"latitude": "42.0377",
-"zipcode": "60053",
-"phone": " (773) 725-9047",
-"meta": "MEC",
-"email": "-",
-"website_url": "https://mccchicago.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
-"donation_url": "https://donate.mccchicago.org/",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "kAkj8zLq",
 "uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
 "name": "Muslim Education Center",
@@ -44766,6 +44803,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "lJAmz4dR",
+"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
+"name": "Muslim Education Center",
+"address": "8601 Menard Ave",
+"city": "Morton Grove",
+"state": "IL",
+"country": "US",
+"longitude": "-87.7710",
+"latitude": "42.0377",
+"zipcode": "60053",
+"phone": " (773) 725-9047",
+"meta": "MEC",
+"email": "-",
+"website_url": "https://mccchicago.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
+"donation_url": "https://donate.mccchicago.org/",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
