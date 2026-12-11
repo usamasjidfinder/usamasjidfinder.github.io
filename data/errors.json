@@ -35,6 +35,9 @@
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "sabah-islamic-cultural-center-franklin-park-il": [
+  "events: HTTP Error 500: Internal Server Error"
+ ],
  "memphis-islamic-center-cordova-tn": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
