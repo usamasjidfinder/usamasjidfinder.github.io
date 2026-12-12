@@ -35,9 +35,6 @@
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "sabah-islamic-cultural-center-franklin-park-il": [
-  "events: HTTP Error 500: Internal Server Error"
- ],
  "memphis-islamic-center-cordova-tn": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -91,6 +88,9 @@
  ],
  "ridge-avenue-islamic-center-philadelphia-pa": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-society-of-delmarva-salisbury-md": [
+  "events: HTTP Error 404: Not Found"
  ],
  "muslim-community-center-mcc-silver-spring-md": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -154,6 +154,9 @@
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
+ ],
+ "princeton-islamic-center-pic-princeton-tx": [
+  "events: HTTP Error 404: Not Found"
  ],
  "ucc-hamtramck-mi": [
   "masjidbox: HTTP Error 403: Forbidden"
