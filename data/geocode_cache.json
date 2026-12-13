@@ -9550,5 +9550,184 @@
 "-83.3168250",
 "-83.2659870"
 ]
+},
+"r:29.95580,-95.44840": {
+"place_id": 417506632,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "relation",
+"osm_id": 1560395,
+"lat": "29.8119769",
+"lon": "-95.3741247",
+"category": "boundary",
+"type": "administrative",
+"place_rank": 12,
+"importance": 0.6111072165792513,
+"addresstype": "county",
+"name": "Harris County",
+"display_name": "Harris County, Texas, United States",
+"address": {
+"county": "Harris County",
+"state": "Texas",
+"ISO3166-2-lvl4": "US-TX",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"29.4973390",
+"30.1706958",
+"-95.9608455",
+"-94.9084924"
+]
+},
+"r:29.65950,-95.56720": {
+"place_id": 303699139,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 12401150287,
+"lat": "29.6751897",
+"lon": "-95.5517436",
+"category": "place",
+"type": "suburb",
+"place_rank": 19,
+"importance": 0.1467444869153887,
+"addresstype": "suburb",
+"name": "Westwood",
+"display_name": "Westwood, Houston, Harris County, Texas, 77031, United States",
+"address": {
+"suburb": "Westwood",
+"city": "Houston",
+"county": "Harris County",
+"state": "Texas",
+"ISO3166-2-lvl4": "US-TX",
+"postcode": "77031",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"29.6551897",
+"29.6951897",
+"-95.5717436",
+"-95.5317436"
+]
+},
+"r:29.72340,-95.60424": {
+"place_id": 303981331,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 151795342,
+"lat": "29.7110641",
+"lon": "-95.5963337",
+"category": "place",
+"type": "suburb",
+"place_rank": 19,
+"importance": 0.3793875555226289,
+"addresstype": "suburb",
+"name": "Alief",
+"display_name": "Alief, Houston, Harris County, Texas, 77082, United States",
+"address": {
+"suburb": "Alief",
+"city": "Houston",
+"county": "Harris County",
+"state": "Texas",
+"ISO3166-2-lvl4": "US-TX",
+"postcode": "77082",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"29.6910641",
+"29.7310641",
+"-95.6163337",
+"-95.5763337"
+]
+},
+"r:28.01263,-82.37423": {
+"place_id": 303311847,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 11933150021,
+"lat": "27.9880668",
+"lon": "-82.3933387",
+"category": "place",
+"type": "town",
+"place_rank": 18,
+"importance": 0.16005198672465093,
+"addresstype": "town",
+"name": "East Lake",
+"display_name": "East Lake, Hillsborough County, Florida, 33610, United States",
+"address": {
+"town": "East Lake",
+"county": "Hillsborough County",
+"state": "Florida",
+"ISO3166-2-lvl4": "US-FL",
+"postcode": "33610",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"27.9480668",
+"28.0280668",
+"-82.4333387",
+"-82.3533387"
+]
+},
+"r:35.39787,-94.40855": {
+"place_id": 335188487,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "relation",
+"osm_id": 111293,
+"lat": "35.3880338",
+"lon": "-94.4265011",
+"category": "boundary",
+"type": "administrative",
+"place_rank": 16,
+"importance": 0.5566459657473862,
+"addresstype": "city",
+"name": "Fort Smith",
+"display_name": "Fort Smith, Sebastian County, Arkansas, United States",
+"address": {
+"city": "Fort Smith",
+"county": "Sebastian County",
+"state": "Arkansas",
+"ISO3166-2-lvl4": "US-AR",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"35.2588549",
+"35.4498153",
+"-94.4355398",
+"-94.2528595"
+]
+},
+"r:42.45691,-87.83878": {
+"place_id": 371959550,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "relation",
+"osm_id": 125692,
+"lat": "42.4501169",
+"lon": "-87.8337753",
+"category": "boundary",
+"type": "administrative",
+"place_rank": 16,
+"importance": 0.44847952326013507,
+"addresstype": "town",
+"name": "Zion",
+"display_name": "Zion, Lake County, Illinois, 60099, United States",
+"address": {
+"town": "Zion",
+"county": "Lake County",
+"state": "Illinois",
+"ISO3166-2-lvl4": "US-IL",
+"postcode": "60099",
+"country": "United States",
+"country_code": "us"
+},
+"boundingbox": [
+"42.4306770",
+"42.4939440",
+"-87.8981430",
+"-87.7967019"
+]
 }
 }

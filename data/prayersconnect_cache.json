@@ -49,11 +49,11 @@
 "website": null
 },
 "84001515": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "4:00 PM",
 "dhuhr": "1:00 PM",
-"fajr": "6:15 AM",
+"fajr": "6:25 AM",
 "isha": "7:30 PM"
 },
 "jumuah": [
@@ -68,7 +68,7 @@
 }
 ],
 "phone": "(813) 310-1807",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://tmcflorida.org/"
 },
 "84001516": {
@@ -185,7 +185,7 @@
 "website": null
 },
 "84002690": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -193,7 +193,7 @@
 "website": null
 },
 "84002774": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 954-247-4234",
@@ -217,7 +217,7 @@
 "website": null
 },
 "84003641": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 805-904-6474",
@@ -233,7 +233,7 @@
 "website": null
 },
 "84003926": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -313,7 +313,7 @@
 "website": null
 },
 "84005533": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 305-910-5705",
@@ -321,7 +321,7 @@
 "website": null
 },
 "84005616": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "(650) 321-1819",
@@ -462,7 +462,7 @@
 "website": null
 },
 "84009007": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 (209) 298-7347",
@@ -478,7 +478,7 @@
 "website": "http://www.lightofislammasjid.org/"
 },
 "84009240": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -509,8 +509,20 @@
 "updated": "2026-11-03",
 "website": "https://www.israfoundation.com/"
 },
+"84009839": {
+"checked": "2026-12-12",
+"iqamah": {},
+"jumuah": [
+{
+"start": "1:30 PM"
+}
+],
+"phone": "+1 330-922-9991",
+"updated": "2026-11-04",
+"website": "https://isak.us/"
+},
 "84009873": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+18133247452",
@@ -546,7 +558,7 @@
 "website": null
 },
 "84010548": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -554,7 +566,7 @@
 "website": null
 },
 "84010656": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -615,7 +627,7 @@
 "website": null
 },
 "840112761": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1954-366-5561",
@@ -646,7 +658,7 @@
 "website": "http://www.madinamasjid.org/"
 },
 "84011347": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+18312475930",
@@ -723,7 +735,7 @@
 "website": "https://reachmuslims.com/masjids/masjid-events-list/2636"
 },
 "84011597": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -734,7 +746,7 @@
 ],
 "phone": "+1 305-930-1069",
 "updated": "2026-11-03",
-"website": null
+"website": "https://iscf.org/masjid-al-mutakaber/"
 },
 "84011610": {
 "checked": "2026-12-03",
@@ -794,7 +806,7 @@
 "website": "https://masjidalashariyya.com/"
 },
 "84011938": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -846,20 +858,20 @@
 "website": null
 },
 "84012182": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
 "jumuah": [
 {
-"start": "1:15 PM"
+"start": "1:20 PM"
 },
 {
 "start": "2:15 PM"
 }
 ],
 "phone": "+1 678-896-9257",
-"updated": "2026-11-03",
+"updated": "2026-12-04",
 "website": "https://masjidattaqwaatlanta.org/"
 },
 "84012211": {
@@ -1017,7 +1029,7 @@
 "website": "https://mosqueofislamicbrotherhood.org/"
 },
 "84012970": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -1046,7 +1058,7 @@
 "website": null
 },
 "84013153": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -1095,7 +1107,7 @@
 "website": "http://www.isvt.org/"
 },
 "84013532": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 302-762-2440",
@@ -1155,7 +1167,7 @@
 "website": "http://imamalimasjid.com/"
 },
 "84014053": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
@@ -1169,7 +1181,7 @@
 "website": "http://www.iccatlanta.org/"
 },
 "84014096": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 310-291-1187",
@@ -1177,14 +1189,14 @@
 "website": "http://zainabia-la.org/"
 },
 "84014142": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
 "start": "1:30 PM"
 }
 ],
-"phone": "+1 407-219-9943",
+"phone": "+1 407-470-0853",
 "updated": "2026-11-03",
 "website": "http://www.qubaamasjid.org/"
 },
@@ -1365,7 +1377,7 @@
 "website": "https://lewistonauburnislamiccenter.com/"
 },
 "84015339": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -1385,7 +1397,7 @@
 "website": null
 },
 "84015361": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "5599744542",
@@ -1530,7 +1542,7 @@
 "website": "https://muslimsocietyofowatonna.org/"
 },
 "84015780": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
@@ -1544,7 +1556,7 @@
 "website": "https://www.masjidtawheed.net/"
 },
 "84015783": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -1566,7 +1578,7 @@
 "website": "http://www.isgtown.org/"
 },
 "84015945": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 850-435-7238",
@@ -1619,7 +1631,7 @@
 "website": "http://www.alnoormasjid.org/"
 },
 "84016055": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:50 PM"
 },
@@ -1633,7 +1645,7 @@
 "website": "http://www.palmbeachmuslims.com/"
 },
 "84016057": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 510-638-9541",
@@ -1721,7 +1733,7 @@
 "website": "https://www.xhami.org/"
 },
 "84016283": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -1765,7 +1777,7 @@
 "website": "http://www.masjid-e-ali.org/"
 },
 "84016364": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 714-432-0060",
@@ -1793,7 +1805,7 @@
 "website": "https://mansfieldmasjid.org/"
 },
 "84016433": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 239-334-8778",
@@ -1845,7 +1857,7 @@
 "website": "https://bmcama.org/"
 },
 "84016768": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -2030,7 +2042,7 @@
 "website": "http://www.themasjidibrahim.com/"
 },
 "84017525": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 904-683-8427",
@@ -2074,7 +2086,7 @@
 "website": "https://islamicdawahcenter.org/"
 },
 "84017974": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -2091,7 +2103,7 @@
 "website": "http://www.isaugusta.com/"
 },
 "84018": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+17869014304, +1 786-274-8640",
@@ -2099,7 +2111,7 @@
 "website": "https://islamic-center-of-north-miami.business.site/?utm_source=gmb&utm_medium=referral"
 },
 "84018018": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -2119,7 +2131,7 @@
 "website": "http://www.dar-e-abbas-houston.org/"
 },
 "84018269": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -2199,7 +2211,7 @@
 "website": "http://islamiccenterofpeoria.com/"
 },
 "84018775": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 706-667-6740",
@@ -2289,12 +2301,9 @@
 "website": "http://www.almahdifoundation.org/"
 },
 "84019511": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "2:45 PM",
-"dhuhr": "1:10 PM",
-"fajr": "5:40 AM",
-"isha": "6:45 PM"
+"dhuhr": "1:10 PM"
 },
 "jumuah": [
 {
@@ -2302,7 +2311,7 @@
 }
 ],
 "phone": "+1 5627541670",
-"updated": "2026-12-01",
+"updated": "2026-11-01",
 "website": "http://www.longbeachislamiccenter.com/"
 },
 "84019541": {
@@ -2338,7 +2347,7 @@
 "website": "https://www.maibk.org/"
 },
 "84019822": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -2401,7 +2410,7 @@
 "website": "https://masjidattaqwabrooklyn.org/"
 },
 "84020386": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 909-820-3560",
@@ -2532,7 +2541,7 @@
 "website": null
 },
 "84020639": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 561-969-1584",
@@ -2584,7 +2593,7 @@
 "website": "https://www.selimiyecamii.org/"
 },
 "84020973": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+18133587860",
@@ -2600,7 +2609,7 @@
 "website": null
 },
 "84021027": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "772-713-1772",
@@ -2732,7 +2741,7 @@
 "website": null
 },
 "84021416": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -2740,7 +2749,7 @@
 "website": null
 },
 "84021417": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1-313-562-4626, +13053737460",
@@ -2951,7 +2960,7 @@
 "website": "https://bamcgroup14.weebly.com/"
 },
 "84022463": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -3088,7 +3097,7 @@
 "website": "http://maryammosque.org/"
 },
 "84022950": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -3129,7 +3138,7 @@
 "website": "https://islammessage.org/af/center/4525/--Islamic-Center-of-New-Castle-1225-Finch-Street,-New-Castle,-PA-USA-"
 },
 "84023018": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1(813)-443-5877",
@@ -3145,7 +3154,7 @@
 "website": "https://www.alsalaamcenter.net/"
 },
 "84023255": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 415-272-9924",
@@ -3244,12 +3253,9 @@
 "website": null
 },
 "84023693": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"asr": "3:45 PM",
-"dhuhr": "1:00 PM",
-"fajr": "6:30 AM",
-"isha": "7:15 PM"
+"dhuhr": "1:00 PM"
 },
 "jumuah": [
 {
@@ -3257,7 +3263,7 @@
 }
 ],
 "phone": "+1 678-829-2087",
-"updated": "2026-12-01",
+"updated": "2026-11-01",
 "website": "https://masjidibnabbas.org/"
 },
 "84023817": {
@@ -3349,7 +3355,7 @@
 "website": null
 },
 "84024085": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "4:15 PM",
 "dhuhr": "2:00 PM",
@@ -3430,7 +3436,7 @@
 "website": null
 },
 "84024551": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+18609876677",
@@ -3486,7 +3492,7 @@
 "website": "http://www.gsicnj.org/"
 },
 "84024988": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
@@ -3541,7 +3547,7 @@
 "website": "http://mccpdx.org/"
 },
 "84025137": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 305-691-2208",
@@ -3557,7 +3563,7 @@
 "website": "http://www.islamiccentermn.org/icm/user/script_files/hts_mosque.asp?fbclid=IwAR2dGYOPWiA-nBmwSun7KNHfuXpFw8uWFJ7HzwEekfMJ1KZJws4_zqLkTcs"
 },
 "84025296": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+8133977161",
@@ -3763,7 +3769,7 @@
 "website": "http://www.ic-nk.com/"
 },
 "84026719": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:45 PM"
 },
@@ -3785,7 +3791,7 @@
 "website": "https://aicutah.org/"
 },
 "84026872": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -3801,7 +3807,7 @@
 "website": "https://masjid-at-taqwa-memphis.edan.io/"
 },
 "84027015": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -3813,7 +3819,7 @@
 "website": "https://tmcflorida.org/jummah-time"
 },
 "84027050": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 661-324-1380",
@@ -3837,7 +3843,7 @@
 "website": "http://qubamasjidhouston.org/"
 },
 "84027106": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -3902,7 +3908,7 @@
 "website": "https://www.dinj.org/"
 },
 "84027649": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -3914,12 +3920,9 @@
 "website": "http://masjidalkauthar.org"
 },
 "84027735": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"asr": "4:00 PM",
-"dhuhr": "1:00 PM",
-"fajr": "6:25 AM",
-"isha": "7:00 PM"
+"dhuhr": "1:00 PM"
 },
 "jumuah": [
 {
@@ -3927,11 +3930,11 @@
 }
 ],
 "phone": "+1 404-993-3400",
-"updated": "2026-12-03",
+"updated": "2026-11-05",
 "website": "http://www.madanicenter.org/"
 },
 "84027898": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "12:30 PM"
 },
@@ -4091,7 +4094,7 @@
 "website": null
 },
 "84028353": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4099,7 +4102,7 @@
 "website": "https://www.virginmarycenter.org/"
 },
 "84028388": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "4:00 PM",
 "dhuhr": "1:00 PM",
@@ -4167,7 +4170,7 @@
 "website": "http://www.ebaharcenter.com/"
 },
 "84028774": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+17064612946",
@@ -4175,7 +4178,7 @@
 "website": "http://athensislamiccommunity.org/"
 },
 "84028868": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-925-1414",
@@ -4183,7 +4186,7 @@
 "website": "https://www.masjidimamali.com/"
 },
 "84028899": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 805-433-4699",
@@ -4191,7 +4194,7 @@
 "website": null
 },
 "84028932": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4232,7 +4235,7 @@
 "website": "http://www.noicharlestonsc.org/"
 },
 "84029051": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 408-224-8655",
@@ -4284,7 +4287,7 @@
 "website": null
 },
 "84029449": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4300,7 +4303,7 @@
 "website": "http://wkic.org/"
 },
 "84029557": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 706-351-3242",
@@ -4346,7 +4349,7 @@
 "website": null
 },
 "84029665": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -4423,7 +4426,7 @@
 "website": "http://daralrahma.org/"
 },
 "84029975": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4674,12 +4677,9 @@
 "website": "http://aliman-mosque.alimancenter.org/"
 },
 "84031152": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "3:15 PM",
-"dhuhr": "12:30 PM",
-"fajr": "6:15 AM",
-"isha": "7:00 PM"
+"dhuhr": "12:30 PM"
 },
 "jumuah": [
 {
@@ -4687,11 +4687,11 @@
 }
 ],
 "phone": null,
-"updated": "2026-12-01",
+"updated": "2026-11-01",
 "website": "http://rodeomasjid.org/"
 },
 "84031186": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4737,7 +4737,7 @@
 "website": "https://nurcommunitynetwork.org/"
 },
 "84031540": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4775,7 +4775,7 @@
 "website": "http://zainabiyastl.org/"
 },
 "84031678": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 678-973-2904",
@@ -4829,7 +4829,7 @@
 "website": "http://masjidassalaamah.org/"
 },
 "84031844": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -4905,7 +4905,7 @@
 "website": "http://al-murtaza.org/"
 },
 "84032331": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-900-9010",
@@ -4945,7 +4945,7 @@
 "website": "http://murfreesboromuslimyouth.org/"
 },
 "84032486": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-258-3690, +1 678-887-6005",
@@ -5082,7 +5082,7 @@
 "website": "http://pages.uoregon.edu/msa/contacts.html"
 },
 "84033075": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 619-535-8340",
@@ -5253,7 +5253,7 @@
 "website": null
 },
 "84034420": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -5261,7 +5261,7 @@
 "website": null
 },
 "84034484": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "12:30 PM"
 },
@@ -5275,7 +5275,7 @@
 "website": "https://ictc-fl.org/"
 },
 "84034538": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -5521,7 +5521,7 @@
 "website": "https://icmmasjid.org/"
 },
 "84036048": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 310-862-4540",
@@ -5561,7 +5561,7 @@
 "website": null
 },
 "84036137": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -5660,7 +5660,7 @@
 "website": "https://maqwh.org/#prayers"
 },
 "84036490": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 323-291-0105",
@@ -5668,7 +5668,7 @@
 "website": null
 },
 "84036539": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 610-299-6929",
@@ -5676,7 +5676,7 @@
 "website": "https://masjidbaitulaman.org/"
 },
 "84036549": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 970-352-4713, +1 631-507-0745",
@@ -5719,14 +5719,14 @@
 "website": "https://adamscenter.org/"
 },
 "84036639": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
 "start": "1:15 PM"
 }
 ],
-"phone": "+1213 944-4902",
+"phone": "+18058140335",
 "updated": "2026-11-06",
 "website": "https://masjidebrahim.org/"
 },
@@ -5763,9 +5763,12 @@
 "website": null
 },
 "84036752": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"dhuhr": "12:35 PM"
+"asr": "3:35 PM",
+"dhuhr": "12:35 PM",
+"fajr": "6:15 AM",
+"isha": "7:30 PM"
 },
 "jumuah": [
 {
@@ -5773,7 +5776,7 @@
 }
 ],
 "phone": "+1 727-546-3162",
-"updated": "2026-11-02",
+"updated": "2026-12-09",
 "website": "http://www.ispc-fl.org/"
 },
 "84036786": {
@@ -5831,7 +5834,7 @@
 "website": "https://omarmosque.org/"
 },
 "8403699": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -5898,7 +5901,7 @@
 "website": "http://jhicenter.org/"
 },
 "84037421": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+12073339024",
@@ -5914,7 +5917,7 @@
 "website": null
 },
 "84037498": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1407-523-7882, +1407-273-7750",
@@ -5982,7 +5985,7 @@
 "website": "http://mustafamasjid.org/"
 },
 "84037846": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -6002,7 +6005,7 @@
 "website": "http://www.iclky.org/"
 },
 "84037866": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -6125,7 +6128,7 @@
 "website": null
 },
 "84038338": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -6270,7 +6273,7 @@
 "website": "http://www.iscob.org/"
 },
 "84039068": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 213-925-1578",
@@ -6286,7 +6289,7 @@
 "website": null
 },
 "84039086": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 916-388-1786",
@@ -6395,7 +6398,7 @@
 "website": null
 },
 "84039789": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+16195712988",
@@ -6425,7 +6428,7 @@
 "website": null
 },
 "84039965": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -6518,12 +6521,12 @@
 "website": null
 },
 "84040548": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"asr": "3:25 PM",
+"asr": "3:30 PM",
 "dhuhr": "1:00 PM",
-"fajr": "6:30 AM",
-"isha": "6:55 PM"
+"fajr": "6:35 AM",
+"isha": "7:00 PM"
 },
 "jumuah": [
 {
@@ -6534,7 +6537,7 @@
 }
 ],
 "phone": "+1 404-294-4058",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://www.masjidalmomineen.com/"
 },
 "84040568": {
@@ -6564,18 +6567,21 @@
 "website": null
 },
 "84040843": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"dhuhr": "1:00 PM"
+"asr": "4:00 PM",
+"dhuhr": "1:00 PM",
+"fajr": "6:25 AM",
+"isha": "7:30 PM"
 },
 "jumuah": [
 {
 "start": "1:30 PM"
 }
 ],
-"phone": "+1 407-452-4332",
-"updated": "2026-11-01",
-"website": null
+"phone": "+14075074146",
+"updated": "2026-12-12",
+"website": "https://mawaqit.net/en/masjid-al-noor-kissimmee-34746-united-states"
 },
 "84040886": {
 "checked": "2026-12-03",
@@ -6594,7 +6600,7 @@
 "website": "http://www.abcentertoledo.org/"
 },
 "84041018": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-907-3883",
@@ -6633,7 +6639,7 @@
 "website": "https://ihsanonline.org/"
 },
 "84041163": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -6704,7 +6710,7 @@
 "website": "http://masjidwsalaam.tripod.com/"
 },
 "84041544": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -6864,7 +6870,7 @@
 "website": "https://www.fortworthtexas.gov/departments/parks/parks-and-trails/mosque-point-park"
 },
 "84042113": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -6900,7 +6906,7 @@
 "website": "https://ahlulbaytic.org/"
 },
 "84042210": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 347-283-8787",
@@ -6956,7 +6962,7 @@
 "website": "http://www.themosquecares.com/"
 },
 "84042346": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "12:15 PM"
 },
@@ -6965,7 +6971,7 @@
 "start": "1:15 PM"
 }
 ],
-"phone": null,
+"phone": "+17147181616",
 "updated": "2026-11-03",
 "website": "http://www.beaumontmasjid.com/"
 },
@@ -7028,7 +7034,7 @@
 "website": null
 },
 "84042929": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 347-698-8615",
@@ -7082,7 +7088,7 @@
 "website": "http://canarsie-inc.poi.place/"
 },
 "84043266": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -7134,7 +7140,7 @@
 "website": "http://masjidrahmah.org/"
 },
 "84043590": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "12:30 PM"
 },
@@ -7281,7 +7287,7 @@
 "website": null
 },
 "84044515": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 510-436-0206",
@@ -7289,7 +7295,7 @@
 "website": "https://www.muhammadmosque26oak.org/"
 },
 "84044572": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 303-667-5899",
@@ -7297,7 +7303,7 @@
 "website": "http://ladyfatimacenter.org/index.php"
 },
 "84044592": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 813-812-9032,+1(727)-560-5077",
@@ -7367,7 +7373,7 @@
 "website": "http://www.iefaz.org/"
 },
 "84045180": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -7456,7 +7462,7 @@
 "website": "http://build.masjidbaitussalam.org"
 },
 "84045495": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -7504,11 +7510,11 @@
 "website": "https://peacecentre.alminaret.com/"
 },
 "84045736": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:00 PM",
 "dhuhr": "1:15 PM",
-"fajr": "5:45 AM",
+"fajr": "6:00 AM",
 "isha": "7:30 PM"
 },
 "jumuah": [
@@ -7517,7 +7523,7 @@
 }
 ],
 "phone": "+1 714-220-1786",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://iccypress.org/"
 },
 "84045793": {
@@ -7653,7 +7659,7 @@
 "website": "https://www.nbici.org"
 },
 "84046170": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 714-999-2800",
@@ -7813,7 +7819,7 @@
 "website": "https://islammessage.org/en/center/4570/-Masjid-Al-Salam-7338-Elgin-Street,-Philadelphia,-PA-USA-"
 },
 "84047076": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 310-532-7755",
@@ -7821,7 +7827,7 @@
 "website": "http://mominlodge.com/"
 },
 "84047135": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -7857,7 +7863,7 @@
 "website": "https://noidetroit.org/"
 },
 "84047337": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "562-676-7351",
@@ -8086,7 +8092,7 @@
 "website": null
 },
 "84048261": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -8106,7 +8112,7 @@
 "website": "http://unityislamiccenter.org/"
 },
 "84048415": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 678-744-7538",
@@ -8198,7 +8204,7 @@
 "website": "http://oxfordmasjid.org/"
 },
 "84048947": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1(203) 691-6120",
@@ -8206,7 +8212,7 @@
 "website": null
 },
 "84048954": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:35 PM"
 },
@@ -8231,7 +8237,7 @@
 "website": "http://www.chicagojamaat.org/"
 },
 "84049080": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+18132264982",
@@ -8308,7 +8314,7 @@
 "website": "https://iahiccenter.org/"
 },
 "84049435": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 407-431-5396",
@@ -8368,7 +8374,7 @@
 "website": "http://www.dentonmosque.com/"
 },
 "84049659": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -8390,7 +8396,7 @@
 "website": null
 },
 "84049689": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 813-239-9419",
@@ -8422,7 +8428,7 @@
 "website": "http://www.masjidmuminun.org/"
 },
 "84050092": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -8502,7 +8508,7 @@
 "website": "https://www.iccnf.org/"
 },
 "84050451": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 786-569-3801",
@@ -8546,7 +8552,7 @@
 "website": null
 },
 "84050717": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -8619,8 +8625,16 @@
 "updated": "",
 "website": null
 },
+"84051016": {
+"checked": "2026-12-12",
+"iqamah": {},
+"jumuah": [],
+"phone": "6059515057",
+"updated": "",
+"website": "http://www.masjidattakwa.org/"
+},
 "84051194": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 909-746-8937",
@@ -8661,7 +8675,7 @@
 "website": "http://www.elfarouq.org/"
 },
 "84051408": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -8780,7 +8794,7 @@
 "website": null
 },
 "84051860": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -8792,7 +8806,7 @@
 "website": "http://imfola.org/"
 },
 "84051877": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 678-705-1361",
@@ -8812,7 +8826,7 @@
 "website": "http://www.albaseerah.org/"
 },
 "84051962": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:15 PM",
 "dhuhr": "1:15 PM",
@@ -8825,7 +8839,7 @@
 }
 ],
 "phone": "+17145193599",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://fmccmasjid.org/"
 },
 "84052034": {
@@ -8888,7 +8902,7 @@
 "website": "https://alridwanemuslimcenter.org/"
 },
 "84052274": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 239-227-8787",
@@ -9254,7 +9268,7 @@
 "website": null
 },
 "840539631": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "2:45 PM",
 "dhuhr": "12:30 PM",
@@ -9279,7 +9293,7 @@
 "website": "https://lighthousemosque.org/"
 },
 "84054219": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:45 PM"
 },
@@ -9291,7 +9305,7 @@
 "start": "2:30 PM"
 }
 ],
-"phone": "+1 561-252-6186",
+"phone": "+1 561-248-7356",
 "updated": "2026-11-04",
 "website": "https://iiopbc.org/salah-times"
 },
@@ -9313,7 +9327,7 @@
 "website": null
 },
 "84054236": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 305-258-3666",
@@ -9338,7 +9352,7 @@
 "website": "http://snoqualmiemosque.org/"
 },
 "84054269": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+19047291265",
@@ -9499,7 +9513,7 @@
 "website": "http://www.loveislam.org/"
 },
 "84054775": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "12:45 PM"
 },
@@ -9513,17 +9527,20 @@
 "website": "https://masjidsalamga.org/"
 },
 "84054782": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"dhuhr": "1:00 PM"
+"asr": "4:30 PM",
+"dhuhr": "1:00 PM",
+"fajr": "6:20 AM",
+"isha": "7:10 PM"
 },
 "jumuah": [
 {
 "start": "1:30 PM"
 }
 ],
-"phone": "+1 863-686-4713",
-"updated": "2026-11-29",
+"phone": "+18635105181",
+"updated": "2026-12-08",
 "website": "https://isogl.org/masjids/icol"
 },
 "84054840": {
@@ -9618,11 +9635,11 @@
 "website": null
 },
 "84055046": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "3:30 PM",
+"asr": "3:00 PM",
 "dhuhr": "1:00 PM",
-"fajr": "6:00 AM",
+"fajr": "6:15 AM",
 "isha": "7:00 PM"
 },
 "jumuah": [
@@ -9631,7 +9648,7 @@
 }
 ],
 "phone": "+1 415-578-0579",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://icmarin.org/"
 },
 "84055058": {
@@ -9721,7 +9738,7 @@
 "website": "https://icgolden.net/prayer-times"
 },
 "84055498": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 951-658-2837",
@@ -9888,7 +9905,7 @@
 "website": "http://www.bronxmuslimcenter.org/index.php?option=com_content&view=article&id=78&Itemid=184"
 },
 "84056194": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -9916,7 +9933,7 @@
 "website": "http://vticc.org/"
 },
 "84056314": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
@@ -9946,7 +9963,7 @@
 "website": "https://islammessage.org/"
 },
 "84056440": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -10019,7 +10036,7 @@
 "website": null
 },
 "84056652": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 916-776-6755",
@@ -10027,7 +10044,7 @@
 "website": "http://noorcenter.org/"
 },
 "84056683": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -10060,7 +10077,7 @@
 "website": "http://nbic.org/"
 },
 "84056860": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1775 267 4882",
@@ -10185,7 +10202,7 @@
 "website": null
 },
 "84057543": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 904-428-3244",
@@ -10360,7 +10377,7 @@
 "website": "https://masjidabs.weebly.com/"
 },
 "84058831": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-298-1511",
@@ -10426,7 +10443,7 @@
 "website": "https://www.hijazfoundation.org/jama-mecca-masjid/"
 },
 "84059199": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "(619) 264-4183",
@@ -10494,7 +10511,7 @@
 "website": "http://www.islamicau.org/"
 },
 "84059764": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 478-922-4223",
@@ -10510,7 +10527,7 @@
 "website": null
 },
 "84059846": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-703-0302",
@@ -10530,7 +10547,7 @@
 "website": "http://www.unitycenterneohio.com/"
 },
 "840599531": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+15306749587",
@@ -10569,7 +10586,7 @@
 "website": null
 },
 "84060090": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -10577,7 +10594,7 @@
 "website": null
 },
 "84060240": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-371-9702",
@@ -10601,7 +10618,7 @@
 "website": "https://al-welayat-islamic-center.business.site/"
 },
 "84060463": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 610-500-0737",
@@ -10711,7 +10728,7 @@
 "website": "http://www.islaminspanish.org/"
 },
 "84061027": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -10808,7 +10825,7 @@
 "website": "http://www.huntsvilleislamiccenter.org/"
 },
 "84061340": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 954-792-8009",
@@ -10816,7 +10833,7 @@
 "website": "http://aicp.org/"
 },
 "84061343": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 727-327-8483",
@@ -10849,7 +10866,7 @@
 "website": "http://www.islamsb.org/"
 },
 "84061550": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-863-7038",
@@ -10887,7 +10904,7 @@
 "website": null
 },
 "84061679": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -10967,7 +10984,7 @@
 "website": null
 },
 "84062154": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -10983,7 +11000,7 @@
 "website": "https://omarfoundation.com/"
 },
 "84062191": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-566-1639",
@@ -11050,7 +11067,7 @@
 "website": null
 },
 "84062379": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "12:45 PM"
 },
@@ -11064,6 +11081,14 @@
 ],
 "phone": "+1 304-355-5555",
 "updated": "2026-11-03",
+"website": "https://albukhariorlando.org/"
+},
+"84062442": {
+"checked": "2026-12-12",
+"iqamah": {},
+"jumuah": [],
+"phone": "+1 209-627-0607",
+"updated": "",
 "website": null
 },
 "84062463": {
@@ -11207,7 +11232,7 @@
 "website": "https://us.mohid.co/ny/newyork/futabronx#home"
 },
 "84063191": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+17703000067",
@@ -11296,11 +11321,11 @@
 "website": "https://www.masnewyork.org/"
 },
 "84063672": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "4:00 PM",
 "dhuhr": "1:05 PM",
-"fajr": "5:55 AM",
+"fajr": "6:05 AM",
 "isha": "6:30 PM"
 },
 "jumuah": [
@@ -11308,8 +11333,8 @@
 "start": "1:45 PM"
 }
 ],
-"phone": "+1 310-323-3786",
-"updated": "2026-12-01",
+"phone": "+14242645002",
+"updated": "2026-12-12",
 "website": "http://iitusa.org/"
 },
 "84063757": {
@@ -11359,7 +11384,7 @@
 "website": "https://www.alhudaislamiccenter.org/"
 },
 "84063846": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 530-666-4706",
@@ -11401,20 +11426,17 @@
 "website": "http://www.iclnmooresville.org/"
 },
 "84063990": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "4:00 PM",
-"dhuhr": "12:30 PM",
-"fajr": "6:00 AM",
-"isha": "7:20 PM"
+"dhuhr": "12:30 PM"
 },
 "jumuah": [
 {
 "start": "12:30 PM"
 }
 ],
-"phone": "+1 951-259-3764",
-"updated": "2026-12-02",
+"phone": "+14082462614",
+"updated": "2026-11-03",
 "website": "https://www.icbab.org/"
 },
 "84063999": {
@@ -11524,17 +11546,17 @@
 "website": "http://www.aacic-ct.com/"
 },
 "84064611": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
 "jumuah": [
 {
-"start": "1:35 PM"
+"start": "1:30 PM"
 }
 ],
-"phone": "+1 386-243-0423",
-"updated": "2026-11-03",
+"phone": "+1 386-753-0200",
+"updated": "2026-12-04",
 "website": "http://www.icdifl.org/"
 },
 "84064646": {
@@ -11614,7 +11636,7 @@
 "website": null
 },
 "84065068": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -11700,7 +11722,7 @@
 "website": null
 },
 "84065319": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 818-861-9786",
@@ -11747,7 +11769,7 @@
 "website": "https://www.isowinchester.org/"
 },
 "84065539": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 510-732-6786",
@@ -11802,7 +11824,7 @@
 "website": "http://masjidunnur.squarespace.com/"
 },
 "84065736": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-381-0888",
@@ -11834,7 +11856,7 @@
 "website": "http://senmasjid.com/"
 },
 "84065890": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -11911,7 +11933,7 @@
 "website": "http://sites.google.com/site/alfatimiahpa"
 },
 "84066267": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -11956,7 +11978,7 @@
 "website": null
 },
 "84066548": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -12136,7 +12158,7 @@
 "website": "http://www.muhammadstemple12.faithweb.com/"
 },
 "84067574": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 303-719-5196",
@@ -12152,7 +12174,7 @@
 "website": "http://theislamicinstitute.org/"
 },
 "84067667": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 925-682-4222",
@@ -12251,7 +12273,7 @@
 "website": "https://www.annurfoundation.org/"
 },
 "84068332": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -12301,9 +12323,12 @@
 "website": null
 },
 "84068534": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"dhuhr": "12:30 PM"
+"asr": "4:00 PM",
+"dhuhr": "12:30 PM",
+"fajr": "6:15 AM",
+"isha": "7:00 PM"
 },
 "jumuah": [
 {
@@ -12311,8 +12336,8 @@
 }
 ],
 "phone": "+1 407-592-5000",
-"updated": "2026-11-02",
-"website": null
+"updated": "2026-12-12",
+"website": "https://mawaqit.net/en/m/altazkiah-ocoee"
 },
 "84068622": {
 "checked": "2026-12-11",
@@ -12516,7 +12541,7 @@
 "website": "http://www.alghadeer.org/"
 },
 "84069519": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 407-273-8363",
@@ -12752,7 +12777,7 @@
 "website": null
 },
 "84070855": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -12825,7 +12850,7 @@
 "website": "http://www.masjidesalaam.com/"
 },
 "84071056": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 860-778-4242",
@@ -12902,7 +12927,7 @@
 "website": "https://masjidihsaan.org/#contact"
 },
 "84071522": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -13305,7 +13330,7 @@
 "website": "https://isodla.org/"
 },
 "84073695": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 (203) 709-1608",
@@ -13377,7 +13402,7 @@
 "website": "https://www.islamtx.com/"
 },
 "84073964": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -13468,7 +13493,7 @@
 "website": "http://iilm.org/"
 },
 "84074711": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:30 PM",
 "dhuhr": "12:30 PM",
@@ -13647,9 +13672,12 @@
 "website": null
 },
 "84075769": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"dhuhr": "1:30 PM"
+"asr": "3:30 PM",
+"dhuhr": "1:30 PM",
+"fajr": "6:30 AM",
+"isha": "6:30 PM"
 },
 "jumuah": [
 {
@@ -13657,7 +13685,7 @@
 }
 ],
 "phone": "+1 916-372-9031",
-"updated": "2026-11-05",
+"updated": "2026-12-12",
 "website": "http://www.masjidaisha.com/"
 },
 "84075814": {
@@ -13677,9 +13705,8 @@
 "website": "http://adammasjid.org/"
 },
 "84076047": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "2:40 PM",
 "dhuhr": "12:00 PM",
 "fajr": "5:45 AM",
 "isha": "6:30 PM"
@@ -13690,7 +13717,7 @@
 }
 ],
 "phone": "+1 562-591-5320",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://maslb.net/"
 },
 "84076148": {
@@ -13854,7 +13881,7 @@
 "website": "http://alfurqanmasjid.weebly.com/"
 },
 "84076860": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-433-6272",
@@ -13892,7 +13919,7 @@
 "website": null
 },
 "84076989": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+19043792915",
@@ -13933,7 +13960,7 @@
 "website": "http://www.icnwa.com/"
 },
 "84077096": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -14039,7 +14066,7 @@
 "website": "https://www.sacredrootscommunity.org/"
 },
 "84077877": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -14155,7 +14182,7 @@
 "website": "http://masjidalabraar.com/"
 },
 "84078184": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+13526331872",
@@ -14253,7 +14280,7 @@
 "website": null
 },
 "84078729": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -14261,7 +14288,7 @@
 "website": null
 },
 "84078740": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 951-541-3849",
@@ -14283,7 +14310,7 @@
 "website": "http://masjidumar.us/"
 },
 "84078860": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "2:00 PM"
 },
@@ -14300,11 +14327,11 @@
 "website": "http://masjiduthmanatlanta.org/"
 },
 "84078986": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:00 PM",
 "dhuhr": "1:15 PM",
-"fajr": "5:40 AM",
+"fajr": "5:55 AM",
 "isha": "7:30 PM"
 },
 "jumuah": [
@@ -14313,7 +14340,7 @@
 }
 ],
 "phone": "+1 714-554-0019",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://masjidalhedayah.com"
 },
 "84079088": {
@@ -14351,7 +14378,7 @@
 "website": "http://masjidbilal.net/"
 },
 "84079149": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 (678) 789-3233, +1 404-345-7944",
@@ -14376,7 +14403,7 @@
 "website": "http://www.tawhidhouston.com/"
 },
 "84079171": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1-203-333-9244",
@@ -14408,7 +14435,7 @@
 "website": null
 },
 "84079461": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -14420,7 +14447,7 @@
 "start": "1:10 PM"
 }
 ],
-"phone": null,
+"phone": "+17142851494",
 "updated": "2026-11-03",
 "website": "https://icsamasjid.com/"
 },
@@ -14512,7 +14539,7 @@
 "website": "http://www.guidanceacademy.com/"
 },
 "84079890": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 4074839505",
@@ -14596,7 +14623,7 @@
 "website": null
 },
 "84080252": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 480-621-0096",
@@ -14659,7 +14686,7 @@
 "website": "http://www.mnjamaat.com/"
 },
 "84080443": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 706-888-9876",
@@ -14679,7 +14706,7 @@
 "website": "https://icgm-fl.org/"
 },
 "84080623": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:30 PM",
 "dhuhr": "1:15 PM",
@@ -14692,11 +14719,11 @@
 }
 ],
 "phone": "+1 805-328-4778",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://www.islamicsocietysv.org/"
 },
 "84080647": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 302-325-4149",
@@ -14740,7 +14767,7 @@
 "website": "https://alimancenter.org/?fbclid=IwAR1x-f3IsLJDcJgfKDgR7-52BaFdtrB5NiZ-6j6UK2ouXlzfHA9PK-qwpQQ"
 },
 "84081064": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "(404) 277-5295, (770) 361-3207",
@@ -14976,7 +15003,7 @@
 "website": null
 },
 "84082311": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 916-712-9044",
@@ -15015,7 +15042,7 @@
 "website": "https://masjidaliya.org/"
 },
 "84082627": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 323-940-4646",
@@ -15023,7 +15050,7 @@
 "website": "http://www.islamiccenterofla.org/"
 },
 "84082737": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1(386) 747-2051",
@@ -15031,7 +15058,7 @@
 "website": "https://delandislamiccente.wixsite.com/icdeland"
 },
 "84082743": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-765-3048",
@@ -15145,7 +15172,7 @@
 "website": "http://www.az-zahra.org/"
 },
 "84083257": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -15353,7 +15380,7 @@
 "website": "https://www.hvicc.org/"
 },
 "84084542": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -15365,7 +15392,7 @@
 ],
 "phone": "+1 407-688-7211",
 "updated": "2026-11-03",
-"website": null
+"website": "https://iscf.org/"
 },
 "84084564": {
 "checked": "2026-12-03",
@@ -15409,7 +15436,7 @@
 "website": "http://www.islamiccenterofvernon.org/"
 },
 "84084796": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -15509,7 +15536,7 @@
 "website": "http://www.dawateislamiusa.com/"
 },
 "84085191": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 678-585-4465",
@@ -15590,11 +15617,11 @@
 "website": null
 },
 "84085567": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "3:00 PM",
 "dhuhr": "1:30 PM",
-"fajr": "6:10 AM",
+"fajr": "6:20 AM",
 "isha": "7:30 PM"
 },
 "jumuah": [
@@ -15603,7 +15630,7 @@
 }
 ],
 "phone": null,
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://mvpamusalla.org/"
 },
 "84085631": {
@@ -15615,7 +15642,7 @@
 "website": "https://www.causeiq.com/organizations/noel-islamic-center,475191903/"
 },
 "84085646": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:30 PM"
 },
@@ -15665,7 +15692,7 @@
 "website": "http://www.ikicenter.org/"
 },
 "84085817": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404-585-6020",
@@ -15735,7 +15762,7 @@
 "website": null
 },
 "84085989": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -15747,7 +15774,7 @@
 "website": "https://www.masjidalnoorrichmond.com/"
 },
 "84086015": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -15817,7 +15844,7 @@
 "website": "https://bolingbrookmasjid.com/"
 },
 "84086289": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -16155,7 +16182,7 @@
 "website": "https://icbw.org/"
 },
 "84087343": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "1:00 PM"
 },
@@ -16166,7 +16193,7 @@
 ],
 "phone": "+1 407-601-6886",
 "updated": "2026-11-03",
-"website": null
+"website": "https://iscf.org/masjid/masjid-al-azziz/"
 },
 "84087346": {
 "checked": "2026-12-03",
@@ -16243,14 +16270,14 @@
 "website": "http://www.imiec.org/"
 },
 "84087779": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
 "start": "1:30 PM"
 }
 ],
-"phone": "+1 305-624-5555, +1 301-433-1184",
+"phone": "+1 305-624-5555",
 "updated": "2026-11-04",
 "website": "https://icgm-fl.org/"
 },
@@ -16288,7 +16315,7 @@
 "website": "http://masjidsunnah.org/"
 },
 "84088089": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 661-726-4749",
@@ -16296,7 +16323,7 @@
 "website": "https://www.islamiccenternv.com/"
 },
 "84088190": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -16322,11 +16349,12 @@
 "website": "http://www.alfalah.us/"
 },
 "84088363": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
+"asr": "4:15 PM",
 "dhuhr": "2:00 PM",
-"fajr": "6:15 AM",
-"isha": "8:15 PM"
+"fajr": "6:30 AM",
+"isha": "7:20 PM"
 },
 "jumuah": [
 {
@@ -16334,7 +16362,7 @@
 }
 ],
 "phone": "+1 404-375-1501",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://www.almadinahatl.org/"
 },
 "84088380": {
@@ -16429,7 +16457,7 @@
 "website": "https://us.mohid.co/tx/houston/faizanemadina"
 },
 "840888231": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -16441,7 +16469,7 @@
 "website": "https://www.al-islamworldwideministry.com/"
 },
 "84088856": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -16508,7 +16536,7 @@
 "website": "http://www.noi.org/"
 },
 "84089165": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -16590,7 +16618,7 @@
 "website": null
 },
 "84089620": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -16620,7 +16648,7 @@
 "website": null
 },
 "84089719": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 279-667-6115",
@@ -16710,7 +16738,7 @@
 "website": "http://aicp.org/"
 },
 "84089878": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -16832,7 +16860,7 @@
 "website": "https://www.isebfremont.com/"
 },
 "84090654": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 904-374-7493",
@@ -16852,9 +16880,9 @@
 "website": "http://www.sabahchicago.com/"
 },
 "84090732": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
-"asr": "4:00 PM",
+"asr": "3:30 PM",
 "dhuhr": "1:30 PM",
 "fajr": "6:15 AM",
 "isha": "8:15 PM"
@@ -16865,7 +16893,7 @@
 }
 ],
 "phone": "+1 925-756-1652",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://islamiccenterofeastbay.org/"
 },
 "84090764": {
@@ -17024,7 +17052,7 @@
 "website": "https://www.masjidalmanara.com/"
 },
 "84091399": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 706-481-8007",
@@ -17052,7 +17080,7 @@
 "website": "https://build.albadrmasjid.org/"
 },
 "84091687": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -17060,7 +17088,7 @@
 "website": null
 },
 "84091762": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [
 {
@@ -17140,7 +17168,7 @@
 "website": "http://www.icomwa.com/"
 },
 "84092266": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 770-514-1565",
@@ -17148,7 +17176,7 @@
 "website": "https://www.masjidhedaya.com/"
 },
 "84092346": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 727-484-0389",
@@ -17190,7 +17218,7 @@
 "website": "https://www.mainemuslims.org/"
 },
 "84092526": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -17251,7 +17279,7 @@
 "website": null
 },
 "84092588": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 404 759 7099",
@@ -17259,7 +17287,7 @@
 "website": "http://https://www.ilmatlanta.org/www.ilmatlanta.org/"
 },
 "84092598": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 559-898-3161",
@@ -17299,7 +17327,7 @@
 "website": null
 },
 "84092743": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -17307,7 +17335,7 @@
 "website": "https://moorparkislamicsociety.com/"
 },
 "84092761": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 831-236-1491",
@@ -17315,7 +17343,7 @@
 "website": null
 },
 "84092770": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -17471,7 +17499,7 @@
 "website": "http://mulberrymosque.com/"
 },
 "84093395": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 626-818-0855",
@@ -17479,7 +17507,7 @@
 "website": null
 },
 "84093426": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 909-362-5059",
@@ -17529,7 +17557,7 @@
 "website": null
 },
 "84093724": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "1 404-227-1039",
@@ -17602,7 +17630,7 @@
 "website": null
 },
 "84094186": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 619-571-2988",
@@ -17610,7 +17638,7 @@
 "website": null
 },
 "84094272": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+16196460416",
@@ -17650,7 +17678,7 @@
 "website": "https://andersonislamiccenter.org/audios/"
 },
 "84094425": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -17688,7 +17716,7 @@
 "website": "https://youngstownislamiccenter.com/"
 },
 "84094543": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 407-233-5401",
@@ -17704,12 +17732,9 @@
 "website": "https://abnh.org/"
 },
 "84094636": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
-"asr": "4:30 PM",
-"dhuhr": "1:45 PM",
-"fajr": "6:00 AM",
-"isha": "7:30 PM"
+"dhuhr": "1:45 PM"
 },
 "jumuah": [
 {
@@ -17717,7 +17742,7 @@
 }
 ],
 "phone": "+17865236013",
-"updated": "2026-12-03",
+"updated": "2026-11-06",
 "website": "https://masjidummehani.org/"
 },
 "84094753": {
@@ -17761,7 +17786,7 @@
 "website": "https://sites.google.com/view/iqamatimesforsandiegomasjids/home"
 },
 "84095212": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -17790,7 +17815,7 @@
 "website": null
 },
 "84095246": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 209-941-4915",
@@ -17810,7 +17835,7 @@
 "website": null
 },
 "84095305": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "dhuhr": "12:30 PM"
 },
@@ -17851,6 +17876,20 @@
 "phone": "+1 210-986-7317",
 "updated": "",
 "website": "https://rahmanilearningcenter.org/"
+},
+"84095518": {
+"checked": "2026-12-12",
+"iqamah": {
+"dhuhr": "1:00 PM"
+},
+"jumuah": [
+{
+"start": "1:00 PM"
+}
+],
+"phone": "(440) 799-4895",
+"updated": "2026-11-10",
+"website": "http://www.iccleveland.org/"
 },
 "84095596": {
 "checked": "2026-12-03",
@@ -17894,7 +17933,7 @@
 "website": null
 },
 "84095745": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 305-970-5202",
@@ -17946,7 +17985,7 @@
 "website": "https://www.alihsaanislamiccenter.org/blank-4"
 },
 "84095898": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 303-995-5852",
@@ -17994,7 +18033,7 @@
 "website": "http://www.alsideeq.org/"
 },
 "84096237": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "4:00 PM",
 "dhuhr": "1:15 PM",
@@ -18085,7 +18124,7 @@
 "website": "http://icnbm.org/"
 },
 "84096886": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "4:00 PM",
 "dhuhr": "1:05 PM",
@@ -18104,7 +18143,7 @@
 }
 ],
 "phone": "+1 813 618 7860",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "http://www.noorcent.com/"
 },
 "84097013": {
@@ -18145,11 +18184,11 @@
 "website": "https://www.darezahra.com/"
 },
 "84097288": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "2:35 PM",
 "dhuhr": "1:15 PM",
-"fajr": "5:45 AM",
+"fajr": "6:00 AM",
 "isha": "7:00 PM"
 },
 "jumuah": [
@@ -18158,7 +18197,7 @@
 }
 ],
 "phone": "+17147140129",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://icfv.org/#"
 },
 "84097339": {
@@ -18193,7 +18232,7 @@
 "website": "http://www.jmanola.org/"
 },
 "84097414": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 559-244-9360",
@@ -18209,7 +18248,7 @@
 "website": null
 },
 "84097742": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
@@ -18240,11 +18279,11 @@
 "website": null
 },
 "84097959": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {
 "asr": "3:30 PM",
 "dhuhr": "12:45 PM",
-"fajr": "6:40 AM",
+"fajr": "6:45 AM",
 "isha": "7:05 PM"
 },
 "jumuah": [
@@ -18253,7 +18292,7 @@
 }
 ],
 "phone": "+1 404-955-7548",
-"updated": "2026-12-01",
+"updated": "2026-12-12",
 "website": "https://communitymasjid.com/"
 },
 "84097974": {
@@ -18362,7 +18401,7 @@
 "website": "https://www.ciccmasjid.org/?fbclid=IwY2xjawO2d3FleHRuA2FlbQIxMABicmlkETFtdnVzbkF5VkdvSk9oSmFWc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmTj9m0yDHPVt8DqvDwZxIKu30NrPW-BN2mIptwTLfkEhi4GGSLeCe150unZ_aem_L3ImdlhZe5LJqbIne0UgEg"
 },
 "84098737": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "asr": "2:45 PM",
 "dhuhr": "1:15 PM",
@@ -18393,7 +18432,7 @@
 "website": "http://www.iechusaini.org/"
 },
 "84098788": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {
 "dhuhr": "1:15 PM"
 },
@@ -18410,7 +18449,7 @@
 "website": "http://www.masjidashty.com/"
 },
 "84098815": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [],
 "phone": null,
@@ -18435,7 +18474,7 @@
 "website": "http://masjidicw.com/"
 },
 "84098890": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 916-524-9911",
@@ -18520,14 +18559,14 @@
 "website": "http://www.chicagomasjidaltaqwa.com"
 },
 "84099320": {
-"checked": "2026-12-03",
+"checked": "2026-12-13",
 "iqamah": {},
 "jumuah": [
 {
 "start": "1:00 PM"
 }
 ],
-"phone": "+1 415-337-1019",
+"phone": "+17077044264",
 "updated": "2026-11-03",
 "website": "https://www.sf-mcc.org/"
 },
@@ -18653,7 +18692,7 @@
 "website": "https://www.icwbluemosque.org/"
 },
 "84099966": {
-"checked": "2026-12-03",
+"checked": "2026-12-12",
 "iqamah": {},
 "jumuah": [],
 "phone": "+1 916-234-0480",
