@@ -30949,7 +30949,7 @@
 "event_url": "https://calendar.google.com/calendar/embed?src=admin%40masjidalbaqi.org&ctz=America%2FNew_York",
 "donation_url": "https://masjidalbaqi.org/donate/",
 "audio_url": "-",
-"prayer_timing_url": "https://masjidalbaqi.org/wp-content/uploads/2026/11/AlBaqi_November_2026.pdf",
+"prayer_timing_url": "https://masjidalbaqi.org/wp-content/uploads/2026/12/AlBaqi_December_2026.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -31450,43 +31450,6 @@
 }
 },
 {
-"id": "0AWpy2dj",
-"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
-"name": "Masjid Al-Huda ",
-"address": "73 Portland St",
-"city": "Portland",
-"state": "Maine",
-"country": "United States",
-"longitude": "-70.2648",
-"latitude": "43.6581",
-"zipcode": "04101",
-"phone": "-",
-"meta": "-",
-"email": "masjidalhuda207@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "10",
-"zuhr_offset": "10",
-"asr_offset": "10",
-"maghrib_offset": "10",
-"isha_offset": "10"
-}
-}
-},
-{
 "id": "wLVp0ydJ",
 "uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
 "name": "MASJID AL-HUDA",
@@ -31557,6 +31520,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "0AWpy2dj",
+"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
+"name": "Masjid Al-Huda ",
+"address": "73 Portland St",
+"city": "Portland",
+"state": "Maine",
+"country": "United States",
+"longitude": "-70.2648",
+"latitude": "43.6581",
+"zipcode": "04101",
+"phone": "-",
+"meta": "-",
+"email": "masjidalhuda207@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
+"fajr_offset": "10",
+"zuhr_offset": "10",
+"asr_offset": "10",
+"maghrib_offset": "10",
+"isha_offset": "10"
 }
 }
 },
@@ -32190,43 +32190,6 @@
 }
 },
 {
-"id": "8K9O0nAp",
-"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
-"name": "Masjid Al-Khair",
-"address": "310 14th St SE, Rochester, MN 55904",
-"city": "Rochester",
-"state": "MN",
-"country": "US",
-"longitude": "-92.4802",
-"latitude": "44.0121",
-"zipcode": "55902",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "3AOajEKe",
 "uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
 "name": "Masjid Al-Khair",
@@ -32260,6 +32223,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "8K9O0nAp",
+"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
+"name": "Masjid Al-Khair",
+"address": "310 14th St SE, Rochester, MN 55904",
+"city": "Rochester",
+"state": "MN",
+"country": "US",
+"longitude": "-92.4802",
+"latitude": "44.0121",
+"zipcode": "55902",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -32671,43 +32671,6 @@
 }
 },
 {
-"id": "OA8axrdp",
-"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
-"name": "Masjid AL-Rahma",
-"address": "9844 Skewlee Rd",
-"city": "Thonotosassa",
-"state": "Florida",
-"country": "US",
-"longitude": "-82.3157",
-"latitude": "28.0510",
-"zipcode": "33592",
-"phone": "-",
-"meta": "-",
-"email": "Masjidalrahmafl@gmail.com",
-"website_url": "https://al-rahmatampa.org/",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "kK3G51Ke",
 "uuid": "b08434f9-c283-45b8-9653-055b265a7442",
 "name": "MASJID AL-RAHMA",
@@ -32736,6 +32699,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "OA8axrdp",
+"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
+"name": "Masjid AL-Rahma",
+"address": "9844 Skewlee Rd",
+"city": "Thonotosassa",
+"state": "Florida",
+"country": "US",
+"longitude": "-82.3157",
+"latitude": "28.0510",
+"zipcode": "33592",
+"phone": "-",
+"meta": "-",
+"email": "Masjidalrahmafl@gmail.com",
+"website_url": "https://al-rahmatampa.org/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -37932,7 +37932,7 @@
 "city": "Northglenn",
 "state": "CO",
 "country": "US",
-"longitude": "-104.9670",
+"longitude": "-104.9671",
 "latitude": "39.8983",
 "zipcode": "80233",
 "phone": "-",
@@ -41477,6 +41477,43 @@
 }
 },
 {
+"id": "OLnbo1LM",
+"uuid": "f5e472e3-78c3-49c2-940b-c0d1339ae2dc",
+"name": "Masjid Yusufain",
+"address": "72 Neighborhood Rd",
+"city": "Mastic Beach",
+"state": "New York",
+"country": "US",
+"longitude": "-72.8373",
+"latitude": "40.7665",
+"zipcode": "11951",
+"phone": "-",
+"meta": "-",
+"email": "mahadmian21008@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "8KXOD3dM",
 "uuid": "27a20a5e-aab4-4c28-af46-c788932caf1d",
 "name": "Masjid Zaid - Dacula Islamic Community Center",
@@ -43599,43 +43636,6 @@
 "phone": "-",
 "meta": "-",
 "email": "mua.musallah@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
-"id": "DAgwjWA0",
-"uuid": "acebfbda-b22f-487e-b5ce-13ba0f9c767b",
-"name": "Muhammad Ibn Abdul Wahhab",
-"address": "1032 Spruce St",
-"city": "Camden",
-"state": "New Jersey",
-"country": "US",
-"longitude": "-75.1094",
-"latitude": "39.9359",
-"zipcode": "08103",
-"phone": "-",
-"meta": "-",
-"email": "masjidmiaw@yahoo.com",
 "website_url": "-",
 "event_url": "-",
 "donation_url": "-",
