@@ -129,7 +129,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 404: Not Found"
+  "events: HTTP Error 403: Forbidden"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -174,7 +174,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "center-for-quranic-recitations-the-bronx-ny": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "events: HTTP Error 404: Not Found"
  ],
  "masjid-tawba-niagara-falls-ny": [
   "events: HTTP Error 404: Not Found"
