@@ -27417,43 +27417,6 @@
 }
 },
 {
-"id": "1VL4WVKx",
-"uuid": "eb4815fc-9396-4a54-9333-e5cab9fb933d",
-"name": "Makki Masjid",
-"address": "3418 W Ainslie St",
-"city": "Chicago",
-"state": "IL",
-"country": "US",
-"longitude": "-87.7144",
-"latitude": "41.9703",
-"zipcode": "60625",
-"phone": "7735888865",
-"meta": "-",
-"email": "info@makkimasjid.com",
-"website_url": "https://makkimasjid.com",
-"event_url": "-",
-"donation_url": "https://donation.masjidal.com/MakkiMasjid",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=1VL4WVKx",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "kK3GOMKe",
 "uuid": "6b91174a-7d44-4703-8a6b-b1d691df4b0b",
 "name": "Makki Masjid",
@@ -27487,6 +27450,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "1VL4WVKx",
+"uuid": "eb4815fc-9396-4a54-9333-e5cab9fb933d",
+"name": "Makki Masjid",
+"address": "3418 W Ainslie St",
+"city": "Chicago",
+"state": "IL",
+"country": "US",
+"longitude": "-87.7144",
+"latitude": "41.9703",
+"zipcode": "60625",
+"phone": "7735888865",
+"meta": "-",
+"email": "info@makkimasjid.com",
+"website_url": "https://makkimasjid.com",
+"event_url": "-",
+"donation_url": "https://donation.masjidal.com/MakkiMasjid",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=1VL4WVKx",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -30118,20 +30118,20 @@
 }
 },
 {
-"id": "eLQ2EjAM",
-"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
-"name": "Masjid Al Mustafa",
-"address": "300 E 55th St",
-"city": "Westmont",
-"state": "Illinois",
+"id": "OA8agbdp",
+"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
+"name": "Masjid Al Mustafa ",
+"address": "24039 S Val Vista Dr",
+"city": "Chandler",
+"state": "Arizona",
 "country": "US",
-"longitude": "-87.9675",
-"latitude": "41.7886",
-"zipcode": "60559",
+"longitude": "-111.7559",
+"latitude": "33.2288",
+"zipcode": "85249",
 "phone": "-",
 "meta": "-",
-"email": "bhattikj@gmail.com",
-"website_url": "-",
+"email": "Samsgroupllc@gmail.com",
+"website_url": "https://masjidalmustafa.org",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -30155,20 +30155,20 @@
 }
 },
 {
-"id": "OA8agbdp",
-"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
-"name": "Masjid Al Mustafa ",
-"address": "24039 S Val Vista Dr",
-"city": "Chandler",
-"state": "Arizona",
+"id": "eLQ2EjAM",
+"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
+"name": "Masjid Al Mustafa",
+"address": "300 E 55th St",
+"city": "Westmont",
+"state": "Illinois",
 "country": "US",
-"longitude": "-111.7559",
-"latitude": "33.2288",
-"zipcode": "85249",
+"longitude": "-87.9675",
+"latitude": "41.7886",
+"zipcode": "60559",
 "phone": "-",
 "meta": "-",
-"email": "Samsgroupllc@gmail.com",
-"website_url": "https://masjidalmustafa.org",
+"email": "bhattikj@gmail.com",
+"website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -31154,43 +31154,6 @@
 }
 },
 {
-"id": "PAPnDrKJ",
-"uuid": "f1c6ae19-20d3-4ed0-85f9-2c42b42c7174",
-"name": "Masjid Al-furqaan",
-"address": "1525 Glenwood Ave",
-"city": "Minneapolis",
-"state": "MN",
-"country": "US",
-"longitude": "-93.3002",
-"latitude": "44.9806",
-"zipcode": "55405",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "1",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "GA6aQjLe",
 "uuid": "3aad282d-53ba-4424-b267-4ba9822cf56c",
 "name": "Masjid Al-Furqaan",
@@ -31224,6 +31187,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "PAPnDrKJ",
+"uuid": "f1c6ae19-20d3-4ed0-85f9-2c42b42c7174",
+"name": "Masjid Al-furqaan",
+"address": "1525 Glenwood Ave",
+"city": "Minneapolis",
+"state": "MN",
+"country": "US",
+"longitude": "-93.3002",
+"latitude": "44.9806",
+"zipcode": "55405",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "1",
+"isha_offset": "0"
 }
 }
 },
@@ -32190,43 +32190,6 @@
 }
 },
 {
-"id": "3AOajEKe",
-"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
-"name": "Masjid Al-Khair",
-"address": "1670 Homewood Ave",
-"city": "Youngstown",
-"state": "Ohio",
-"country": "US",
-"longitude": "-80.6269",
-"latitude": "41.0768",
-"zipcode": "44502",
-"phone": "-",
-"meta": "-",
-"email": "admin@isgyohio.org",
-"website_url": "https://www.isgyohio.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
-"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "8K9O0nAp",
 "uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
 "name": "Masjid Al-Khair",
@@ -32260,6 +32223,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "3AOajEKe",
+"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
+"name": "Masjid Al-Khair",
+"address": "1670 Homewood Ave",
+"city": "Youngstown",
+"state": "Ohio",
+"country": "US",
+"longitude": "-80.6269",
+"latitude": "41.0768",
+"zipcode": "44502",
+"phone": "-",
+"meta": "-",
+"email": "admin@isgyohio.org",
+"website_url": "https://www.isgyohio.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
+"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -33966,43 +33966,6 @@
 }
 },
 {
-"id": "3OA892dp",
-"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
-"name": "Masjid An-Noor",
-"address": "1300 Fairfield Ave",
-"city": "Bridgeport",
-"state": "CT",
-"country": "US",
-"longitude": "-73.2090",
-"latitude": "41.1742",
-"zipcode": "06605",
-"phone": "(203) 579-2211",
-"meta": "-",
-"email": "info@MasjidAn-Noor.com",
-"website_url": "https://masjidan-noor.com/",
-"event_url": "-",
-"donation_url": "https://masjidan-noor.com/donations/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "wdqr9lKb",
 "uuid": "60eead9c-e996-4373-a81e-a99a2d9c2a85",
 "name": "Masjid An-Noor",
@@ -34036,6 +33999,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "3OA892dp",
+"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
+"name": "Masjid An-Noor",
+"address": "1300 Fairfield Ave",
+"city": "Bridgeport",
+"state": "CT",
+"country": "US",
+"longitude": "-73.2090",
+"latitude": "41.1742",
+"zipcode": "06605",
+"phone": "(203) 579-2211",
+"meta": "-",
+"email": "info@MasjidAn-Noor.com",
+"website_url": "https://masjidan-noor.com/",
+"event_url": "-",
+"donation_url": "https://masjidan-noor.com/donations/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -44770,43 +44770,6 @@
 }
 },
 {
-"id": "lJAmz4dR",
-"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
-"name": "Muslim Education Center",
-"address": "8601 Menard Ave",
-"city": "Morton Grove",
-"state": "IL",
-"country": "US",
-"longitude": "-87.7710",
-"latitude": "42.0377",
-"zipcode": "60053",
-"phone": " (773) 725-9047",
-"meta": "MEC",
-"email": "-",
-"website_url": "https://mccchicago.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
-"donation_url": "https://donate.mccchicago.org/",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "kAkj8zLq",
 "uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
 "name": "Muslim Education Center",
@@ -44840,6 +44803,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "lJAmz4dR",
+"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
+"name": "Muslim Education Center",
+"address": "8601 Menard Ave",
+"city": "Morton Grove",
+"state": "IL",
+"country": "US",
+"longitude": "-87.7710",
+"latitude": "42.0377",
+"zipcode": "60053",
+"phone": " (773) 725-9047",
+"meta": "MEC",
+"email": "-",
+"website_url": "https://mccchicago.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
+"donation_url": "https://donate.mccchicago.org/",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -45142,7 +45142,7 @@
 {
 "id": "8L7m7jd5",
 "uuid": "9b65088d-5a7a-4678-8f6c-f532b93246f0",
-"name": "Najam Center Lilburn",
+"name": "Najam Center Lilburn (NCL)",
 "address": "5365 Five Forks Trickum Rd SW",
 "city": "Lilburn",
 "state": "Georgia",
