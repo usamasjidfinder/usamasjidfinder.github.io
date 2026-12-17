@@ -23421,6 +23421,43 @@
 }
 },
 {
+"id": "PAPWYZLJ",
+"uuid": "f37d27fa-0cec-4d10-afb6-9e31c83f57e8",
+"name": "Islamic Society of Greater Chattanooga",
+"address": "2533 Gunbarrel Rd",
+"city": "Chattanooga",
+"state": "Tennessee",
+"country": "US",
+"longitude": "-85.1465",
+"latitude": "35.0487",
+"zipcode": "37421",
+"phone": "14238941637",
+"meta": "-",
+"email": "riasatewubd@gmail.com",
+"website_url": "https://chattislam.org/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "eLQ0q7KM",
 "uuid": "9597c439-3c88-4800-a5f3-1fd1beb5d03a",
 "name": "Islamic Society of Greater Haverhill",
@@ -32190,43 +32227,6 @@
 }
 },
 {
-"id": "8K9O0nAp",
-"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
-"name": "Masjid Al-Khair",
-"address": "310 14th St SE, Rochester, MN 55904",
-"city": "Rochester",
-"state": "MN",
-"country": "US",
-"longitude": "-92.4802",
-"latitude": "44.0121",
-"zipcode": "55902",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "3AOajEKe",
 "uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
 "name": "Masjid Al-Khair",
@@ -32260,6 +32260,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "8K9O0nAp",
+"uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
+"name": "Masjid Al-Khair",
+"address": "310 14th St SE, Rochester, MN 55904",
+"city": "Rochester",
+"state": "MN",
+"country": "US",
+"longitude": "-92.4802",
+"latitude": "44.0121",
+"zipcode": "55902",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -35483,39 +35520,39 @@
 }
 },
 {
-"id": "6adJeVAk",
-"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
-"name": "Masjid Bilal",
-"address": "1701 Dumesnil St",
-"city": "Louisville",
-"state": "KY",
+"id": "PAPwzZLJ",
+"uuid": "caf36a6a-ecd7-4229-b92f-04eeb31a329f",
+"name": "MASJID BILAL",
+"address": "86-45 231 STREET",
+"city": "Bellerose",
+"state": "New York",
 "country": "US",
-"longitude": "-85.7832",
-"latitude": "38.2363",
-"zipcode": "40210",
-"phone": "(502) 235-3420",
+"longitude": "-73.7157",
+"latitude": "40.7245",
+"zipcode": "11427",
+"phone": "9172912629",
 "meta": "-",
-"email": "bilalmasjidlou@gmail.com",
+"email": "MNADEEM71@MSN.COM",
 "website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": false,
+"app_premium_features": true,
 "premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
+"app": true,
+"slideshow": true,
+"donation_app": true
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -35594,39 +35631,39 @@
 }
 },
 {
-"id": "PAPwzZLJ",
-"uuid": "caf36a6a-ecd7-4229-b92f-04eeb31a329f",
-"name": "MASJID BILAL",
-"address": "86-45 231 STREET",
-"city": "Bellerose",
-"state": "New York",
+"id": "6adJeVAk",
+"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
+"name": "Masjid Bilal",
+"address": "1701 Dumesnil St",
+"city": "Louisville",
+"state": "KY",
 "country": "US",
-"longitude": "-73.7157",
-"latitude": "40.7245",
-"zipcode": "11427",
-"phone": "9172912629",
+"longitude": "-85.7832",
+"latitude": "38.2363",
+"zipcode": "40210",
+"phone": "(502) 235-3420",
 "meta": "-",
-"email": "MNADEEM71@MSN.COM",
+"email": "bilalmasjidlou@gmail.com",
 "website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": true,
+"app_premium_features": false,
 "premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
+"app": false,
+"slideshow": false,
+"donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -42906,6 +42943,43 @@
 "app": true,
 "slideshow": true,
 "donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "0Lb7OGAo",
+"uuid": "39ac48cf-ff43-432d-9f16-f56519d63555",
+"name": "Mescidul Faruki Amerika",
+"address": "101 N Lenola Rd",
+"city": "Moorestown",
+"state": "New Jersey",
+"country": "US",
+"longitude": "-74.9798",
+"latitude": "39.9592",
+"zipcode": "08057",
+"phone": "8566172747",
+"meta": "-",
+"email": "Mescidulfaruki@gmail.com",
+"website_url": "Https://www.mescidulfaruki.org",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": true,
+"donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
