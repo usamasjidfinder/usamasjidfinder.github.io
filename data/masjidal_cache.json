@@ -28490,6 +28490,43 @@
 }
 },
 {
+"id": "RKxVxOAO",
+"uuid": "6538bd05-a569-42ff-8c32-e834f918c40e",
+"name": "Masjid ",
+"address": "560 E North Frontage Rd",
+"city": "Bolingbrook",
+"state": "Illinois",
+"country": "US",
+"longitude": "-88.0440",
+"latitude": "41.6984",
+"zipcode": "60440",
+"phone": "-",
+"meta": "-",
+"email": "secretary@bolingbrookmasjid.com",
+"website_url": "https://bolingbrookmasjid.com/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "wdqDPlAb",
 "uuid": "69b852fd-b7f6-4c48-98ac-9c8dbd8883f4",
 "name": "Masjid  AL Huda",
@@ -30155,20 +30192,20 @@
 }
 },
 {
-"id": "eLQ2EjAM",
-"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
-"name": "Masjid Al Mustafa",
-"address": "300 E 55th St",
-"city": "Westmont",
-"state": "Illinois",
+"id": "OA8agbdp",
+"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
+"name": "Masjid Al Mustafa ",
+"address": "24039 S Val Vista Dr",
+"city": "Chandler",
+"state": "Arizona",
 "country": "US",
-"longitude": "-87.9675",
-"latitude": "41.7886",
-"zipcode": "60559",
+"longitude": "-111.7559",
+"latitude": "33.2288",
+"zipcode": "85249",
 "phone": "-",
 "meta": "-",
-"email": "bhattikj@gmail.com",
-"website_url": "-",
+"email": "Samsgroupllc@gmail.com",
+"website_url": "https://masjidalmustafa.org",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -30192,20 +30229,20 @@
 }
 },
 {
-"id": "OA8agbdp",
-"uuid": "c35aa9a0-8aa8-4fd8-840f-ac94698b2566",
-"name": "Masjid Al Mustafa ",
-"address": "24039 S Val Vista Dr",
-"city": "Chandler",
-"state": "Arizona",
+"id": "eLQ2EjAM",
+"uuid": "ff057c9f-231d-41cd-aed0-b5dc5bd0c584",
+"name": "Masjid Al Mustafa",
+"address": "300 E 55th St",
+"city": "Westmont",
+"state": "Illinois",
 "country": "US",
-"longitude": "-111.7559",
-"latitude": "33.2288",
-"zipcode": "85249",
+"longitude": "-87.9675",
+"latitude": "41.7886",
+"zipcode": "60559",
 "phone": "-",
 "meta": "-",
-"email": "Samsgroupllc@gmail.com",
-"website_url": "https://masjidalmustafa.org",
+"email": "bhattikj@gmail.com",
+"website_url": "-",
 "event_url": "-",
 "donation_url": "-",
 "audio_url": "-",
@@ -31487,43 +31524,6 @@
 }
 },
 {
-"id": "1QL0GKZD",
-"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
-"name": "Masjid Al-Huda",
-"address": "1081 Irving Park Rd",
-"city": "Schaumburg",
-"state": "IL",
-"country": "US",
-"longitude": "-88.1187",
-"latitude": "41.9978",
-"zipcode": "60193",
-"phone": "6305291786",
-"meta": "-",
-"email": "masjid@masjidalhuda.org",
-"website_url": "https://masjidalhuda.org/",
-"event_url": "-",
-"donation_url": "https://donate.masjidalhuda.org/",
-"audio_url": "-",
-"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "wLVp0ydJ",
 "uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
 "name": "MASJID AL-HUDA",
@@ -31557,6 +31557,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "1QL0GKZD",
+"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
+"name": "Masjid Al-Huda",
+"address": "1081 Irving Park Rd",
+"city": "Schaumburg",
+"state": "IL",
+"country": "US",
+"longitude": "-88.1187",
+"latitude": "41.9978",
+"zipcode": "60193",
+"phone": "6305291786",
+"meta": "-",
+"email": "masjid@masjidalhuda.org",
+"website_url": "https://masjidalhuda.org/",
+"event_url": "-",
+"donation_url": "https://donate.masjidalhuda.org/",
+"audio_url": "-",
+"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -32708,43 +32745,6 @@
 }
 },
 {
-"id": "OA8axrdp",
-"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
-"name": "Masjid AL-Rahma",
-"address": "9844 Skewlee Rd",
-"city": "Thonotosassa",
-"state": "Florida",
-"country": "US",
-"longitude": "-82.3157",
-"latitude": "28.0510",
-"zipcode": "33592",
-"phone": "-",
-"meta": "-",
-"email": "Masjidalrahmafl@gmail.com",
-"website_url": "https://al-rahmatampa.org/",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "kK3G51Ke",
 "uuid": "b08434f9-c283-45b8-9653-055b265a7442",
 "name": "MASJID AL-RAHMA",
@@ -32773,6 +32773,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "OA8axrdp",
+"uuid": "3d990e3f-1d73-4f94-b337-03f62ee7689b",
+"name": "Masjid AL-Rahma",
+"address": "9844 Skewlee Rd",
+"city": "Thonotosassa",
+"state": "Florida",
+"country": "US",
+"longitude": "-82.3157",
+"latitude": "28.0510",
+"zipcode": "33592",
+"phone": "-",
+"meta": "-",
+"email": "Masjidalrahmafl@gmail.com",
+"website_url": "https://al-rahmatampa.org/",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v3/?masjid_id=OA8axrdp",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -36408,43 +36445,6 @@
 }
 },
 {
-"id": "xwLVzpLJ",
-"uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
-"name": "Masjid Darul Quran ",
-"address": "2514 W Thorndale Ave",
-"city": "Chicago",
-"state": "IL",
-"country": "US",
-"longitude": "-87.6928",
-"latitude": "41.9888",
-"zipcode": "60659",
-"phone": "7736810801",
-"meta": "-",
-"email": "darulquranchicago@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "eLQODbdM",
 "uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
 "name": "Masjid Darul Quran",
@@ -36478,6 +36478,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "xwLVzpLJ",
+"uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
+"name": "Masjid Darul Quran ",
+"address": "2514 W Thorndale Ave",
+"city": "Chicago",
+"state": "IL",
+"country": "US",
+"longitude": "-87.6928",
+"latitude": "41.9888",
+"zipcode": "60659",
+"phone": "7736810801",
+"meta": "-",
+"email": "darulquranchicago@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
