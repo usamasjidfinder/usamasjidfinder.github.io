@@ -31524,43 +31524,6 @@
 }
 },
 {
-"id": "wLVp0ydJ",
-"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
-"name": "MASJID AL-HUDA",
-"address": "3043 Voorhies Ave",
-"city": "Brooklyn ",
-"state": "New York",
-"country": "US",
-"longitude": "-73.9349",
-"latitude": "40.5880",
-"zipcode": "11235",
-"phone": "9297206334",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "1QL0GKZD",
 "uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
 "name": "Masjid Al-Huda",
@@ -31594,6 +31557,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "wLVp0ydJ",
+"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
+"name": "MASJID AL-HUDA",
+"address": "3043 Voorhies Ave",
+"city": "Brooklyn ",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9349",
+"latitude": "40.5880",
+"zipcode": "11235",
+"phone": "9297206334",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -31857,43 +31857,6 @@
 }
 },
 {
-"id": "kK3vZPde",
-"uuid": "f0c9f35e-e9fc-4e48-973c-0e2341a30562",
-"name": "Masjid Al-Hudaa",
-"address": "25650 101st Ave SE",
-"city": "Kent",
-"state": "WA",
-"country": "US",
-"longitude": "-122.2058",
-"latitude": "47.3711",
-"zipcode": "98030",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "3OA8mXdp",
 "uuid": "3ab6fcb2-b6c9-471f-af57-5a047c35c6dc",
 "name": "Masjid al-Hudaa",
@@ -31916,6 +31879,43 @@
 "premium_features": {
 "app": false,
 "slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
+}
+}
+},
+{
+"id": "kK3vZPde",
+"uuid": "f0c9f35e-e9fc-4e48-973c-0e2341a30562",
+"name": "Masjid Al-Hudaa",
+"address": "25650 101st Ave SE",
+"city": "Kent",
+"state": "WA",
+"country": "US",
+"longitude": "-122.2058",
+"latitude": "47.3711",
+"zipcode": "98030",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
@@ -32264,43 +32264,6 @@
 }
 },
 {
-"id": "3AOajEKe",
-"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
-"name": "Masjid Al-Khair",
-"address": "1670 Homewood Ave",
-"city": "Youngstown",
-"state": "Ohio",
-"country": "US",
-"longitude": "-80.6269",
-"latitude": "41.0768",
-"zipcode": "44502",
-"phone": "-",
-"meta": "-",
-"email": "admin@isgyohio.org",
-"website_url": "https://www.isgyohio.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
-"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "8K9O0nAp",
 "uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
 "name": "Masjid Al-Khair",
@@ -32334,6 +32297,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "3AOajEKe",
+"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
+"name": "Masjid Al-Khair",
+"address": "1670 Homewood Ave",
+"city": "Youngstown",
+"state": "Ohio",
+"country": "US",
+"longitude": "-80.6269",
+"latitude": "41.0768",
+"zipcode": "44502",
+"phone": "-",
+"meta": "-",
+"email": "admin@isgyohio.org",
+"website_url": "https://www.isgyohio.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
+"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -36445,43 +36445,6 @@
 }
 },
 {
-"id": "eLQODbdM",
-"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
-"name": "Masjid Darul Quran",
-"address": "4439 E 9 Mile Rd",
-"city": "Warren",
-"state": "Michigan",
-"country": "US",
-"longitude": "-83.0605",
-"latitude": "42.4627",
-"zipcode": "48091",
-"phone": "-",
-"meta": "-",
-"email": "masjiddarulquran2019@yahoo.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "xwLVzpLJ",
 "uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
 "name": "Masjid Darul Quran ",
@@ -36515,6 +36478,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "eLQODbdM",
+"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
+"name": "Masjid Darul Quran",
+"address": "4439 E 9 Mile Rd",
+"city": "Warren",
+"state": "Michigan",
+"country": "US",
+"longitude": "-83.0605",
+"latitude": "42.4627",
+"zipcode": "48091",
+"phone": "-",
+"meta": "-",
+"email": "masjiddarulquran2019@yahoo.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -37074,43 +37074,6 @@
 }
 },
 {
-"id": "QL032EKZ",
-"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
-"name": "Masjid Fatima",
-"address": " 57-16 37th Ave",
-"city": "Woodside",
-"state": "New York",
-"country": "US",
-"longitude": "-73.9071",
-"latitude": "40.7533",
-"zipcode": "11377",
-"phone": "-",
-"meta": "-",
-"email": "fatimamasjid37@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "0AWpmbdj",
 "uuid": "a734f2f1-3d24-421f-a699-9154fc64c6af",
 "name": "Masjid Fatima",
@@ -37144,6 +37107,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "QL032EKZ",
+"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
+"name": "Masjid Fatima",
+"address": " 57-16 37th Ave",
+"city": "Woodside",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9071",
+"latitude": "40.7533",
+"zipcode": "11377",
+"phone": "-",
+"meta": "-",
+"email": "fatimamasjid37@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -44918,43 +44918,6 @@
 }
 },
 {
-"id": "lJAmz4dR",
-"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
-"name": "Muslim Education Center",
-"address": "8601 Menard Ave",
-"city": "Morton Grove",
-"state": "IL",
-"country": "US",
-"longitude": "-87.7710",
-"latitude": "42.0377",
-"zipcode": "60053",
-"phone": " (773) 725-9047",
-"meta": "MEC",
-"email": "-",
-"website_url": "https://mccchicago.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
-"donation_url": "https://donate.mccchicago.org/",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "kAkj8zLq",
 "uuid": "8e1e9eed-e5a4-4512-b706-16d597d863d2",
 "name": "Muslim Education Center",
@@ -44988,6 +44951,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "lJAmz4dR",
+"uuid": "6e70d392-bf18-4d33-ae06-13615439db5a",
+"name": "Muslim Education Center",
+"address": "8601 Menard Ave",
+"city": "Morton Grove",
+"state": "IL",
+"country": "US",
+"longitude": "-87.7710",
+"latitude": "42.0377",
+"zipcode": "60053",
+"phone": " (773) 725-9047",
+"meta": "MEC",
+"email": "-",
+"website_url": "https://mccchicago.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=53f6e57bf0ea1448a2846ee7b6dfe490ead0d5a5cf75976e5f586debe2a89aa2%40group.calendar.google.com&ctz=America%2FChicago",
+"donation_url": "https://donate.mccchicago.org/",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -49062,6 +49062,43 @@
 }
 },
 {
+"id": "PAPWYDLJ",
+"uuid": "0e16c091-e667-4f82-9519-12ea9f790beb",
+"name": "Soni Centre Musalla (Ar-Rahmah Institute)",
+"address": "350 South Broadway",
+"city": "Hicksville",
+"state": "New York",
+"country": "US",
+"longitude": "-73.5161",
+"latitude": "40.7608",
+"zipcode": "11801",
+"phone": "5169002112",
+"meta": "-",
+"email": "arrahmahusa@gmail.com",
+"website_url": "https://arrahmahusa.org",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "nDAg1BK0",
 "uuid": "4644d774-3dcd-44af-8251-81b703a7203e",
 "name": "South Bay Islamic Association",
@@ -49195,6 +49232,43 @@
 "premium_features": {
 "app": false,
 "slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "kK3Z01de",
+"uuid": "3b7df905-c330-4816-90a3-0bb353edde8f",
+"name": "South Jersey Community and Learning Center",
+"address": "199 Berlin Rd",
+"city": "Clementon",
+"state": "New Jersey",
+"country": "US",
+"longitude": "-74.9832",
+"latitude": "39.8050",
+"zipcode": "08021",
+"phone": "-",
+"meta": "-",
+"email": "sjclcsj@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
