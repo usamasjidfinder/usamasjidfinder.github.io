@@ -110,9 +110,6 @@
  "iamc-colleyville-masjid-colleyville-tx": [
   "mohid: HTTP Error 404: Not Found"
  ],
- "isbr-basking-ridge-bernards-nj": [
-  "events: HTTP Error 403: Forbidden"
- ],
  "islamic-association-of-raleigh-iar-raleigh-nc": [
   "events: HTTP Error 502: Bad Gateway"
  ],
@@ -148,9 +145,6 @@
  ],
  "masjid-e-hamza-valley-stream-ny": [
   "masjidbox: HTTP Error 403: Forbidden"
- ],
- "nida-ul-islam-teaneck-nj": [
-  "events: The read operation timed out"
  ],
  "peace-islamic-center-burke-va": [
   "masjidbox: HTTP Error 403: Forbidden"
