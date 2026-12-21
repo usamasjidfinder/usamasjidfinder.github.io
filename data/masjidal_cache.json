@@ -14115,10 +14115,10 @@
 "donation_url": "-",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": false,
+"app_premium_features": true,
 "premium_features": {
-"app": false,
-"slideshow": false,
+"app": true,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
@@ -42864,9 +42864,9 @@
 "donation_url": "https://us.mohid.co/il/scs/mecca/masjid/online/donation/",
 "audio_url": "-",
 "prayer_timing_url": "-",
-"app_premium_features": true,
+"app_premium_features": false,
 "premium_features": {
-"app": true,
+"app": false,
 "slideshow": true,
 "donation_app": false
 },

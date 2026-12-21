@@ -59,9 +59,6 @@
  "mustafa-center-annandale-va": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "islamic-association-of-raleigh-raleigh-nc": [
-  "events: The read operation timed out"
- ],
  "alnoor-islamic-center-fuquay-varina-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -110,9 +107,6 @@
  "iamc-colleyville-masjid-colleyville-tx": [
   "mohid: HTTP Error 404: Not Found"
  ],
- "islamic-association-of-raleigh-iar-raleigh-nc": [
-  "events: HTTP Error 502: Bad Gateway"
- ],
  "islamic-center-of-north-phoenix-phoenix-az": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -138,7 +132,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 404: Not Found"
+  "events: HTTP Error 403: Forbidden"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
