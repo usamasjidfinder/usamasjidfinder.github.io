@@ -86,11 +86,11 @@
 "found": {}
 },
 "http://alfurqanmasjid.weebly.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://alhaqmasjid.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://alhidayamosque.org": {
@@ -106,7 +106,7 @@
 "found": {}
 },
 "http://alhodaic.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "jKZprMAX",
 "mohid_url": "https://us.mohid.co/nj/jerseycity/aic"
@@ -139,13 +139,13 @@
 "found": {}
 },
 "http://alzahrajax.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://alzahrajax.org"
 }
 },
 "http://amaokc.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://americanmoslemfdtn.org/": {
@@ -295,7 +295,7 @@
 }
 },
 "http://chfmosque.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://crosbyislamiccenter.com/": {
@@ -307,7 +307,7 @@
 "found": {}
 },
 "http://danburymasjid.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://daralislam.org/": {
@@ -347,7 +347,7 @@
 }
 },
 "http://darussunnahny.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://dawahcenterus.org/": {
@@ -357,7 +357,7 @@
 }
 },
 "http://diboston.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://dmaseattle.com/": {
@@ -373,7 +373,7 @@
 "found": {}
 },
 "http://etownislam.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://farooqmasjid.org/": {
@@ -427,7 +427,7 @@
 "found": {}
 },
 "http://hawamasjid.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -5] No address associated with hostname>"
 }
@@ -451,7 +451,7 @@
 "found": {}
 },
 "http://iagd.net/home/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://iagd.net",
 "masjidal_id": "4nL1kgda"
@@ -472,7 +472,7 @@
 "found": {}
 },
 "http://icbfl.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://iccga.org/": {
@@ -512,11 +512,11 @@
 "found": {}
 },
 "http://icgnc.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://icionline.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://icionline.org",
 "mohid_url": "https://us.mohid.co/mi/warren/icim"
@@ -527,7 +527,7 @@
 "found": {}
 },
 "http://icmclean.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "jKZNkNKX",
 "mohid_url": "https://us.mohid.co/il/joliet/mi"
@@ -546,7 +546,7 @@
 "found": {}
 },
 "http://icnbm.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://icnvt.com/": {
@@ -574,7 +574,7 @@
 "found": {}
 },
 "http://icpcusa.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -584,11 +584,11 @@
 "found": {}
 },
 "http://icuc.weebly.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://icva.info": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "M9L2wzAZ",
 "mohid_url": "https://us.mohid.co/va/virginiabeach/icva"
@@ -606,7 +606,7 @@
 "found": {}
 },
 "http://icwct.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://icwct.org/": {
@@ -614,7 +614,7 @@
 "found": {}
 },
 "http://iecoc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://iesmd.org/": {
@@ -728,7 +728,7 @@
 "found": {}
 },
 "http://islamiccentermidland.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -760,7 +760,7 @@
 }
 },
 "http://islamicmasumeen.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -786,7 +786,7 @@
 "found": {}
 },
 "http://istiqlalhouston.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://iswamd.org/": {
@@ -862,7 +862,7 @@
 }
 },
 "http://markaz-al-tabligh.edan.io/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://maryammosque.org/": {
@@ -872,7 +872,7 @@
 }
 },
 "http://maryumcenter.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/md/columbia1/micic"
 }
@@ -1008,7 +1008,7 @@
 "found": {}
 },
 "http://masjidassunnah-fl.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://masjidassunnah-fl.com"
 }
@@ -1026,7 +1026,7 @@
 "found": {}
 },
 "http://masjidbilalofcleveland.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://masjiddaraldawah.com/": {
@@ -1064,7 +1064,7 @@
 "found": {}
 },
 "http://masjidnuman.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://masjidnurallah.com/": {
@@ -1082,7 +1082,7 @@
 "found": {}
 },
 "http://masjidrahmah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://masjidsalaam.org/": {
@@ -1104,7 +1104,7 @@
 }
 },
 "http://masjidtawhid.us/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -1118,11 +1118,11 @@
 "found": {}
 },
 "http://masjidunnur.squarespace.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://masjiduthmanatlanta.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://masjidwsalaam.tripod.com/": {
@@ -1158,7 +1158,7 @@
 }
 },
 "http://masraleigh.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://mcccva.com": {
@@ -1172,11 +1172,11 @@
 }
 },
 "http://mccutah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://miamimuslim.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -1198,7 +1198,7 @@
 "found": {}
 },
 "http://mominlodge.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://montanaislamicsociety.org/": {
@@ -1208,7 +1208,7 @@
 }
 },
 "http://mosque32.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://mosqueofnasreen.org/": {
@@ -1222,7 +1222,7 @@
 "found": {}
 },
 "http://msmcli.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "pQKMb2LB"
 }
@@ -1244,7 +1244,7 @@
 }
 },
 "http://munacjny.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://murfreesboromuslimyouth.org/": {
@@ -1284,7 +1284,7 @@
 "found": {}
 },
 "http://ncnmo.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://ncnmo.org/about/chapters/": {
@@ -1314,7 +1314,7 @@
 "found": {}
 },
 "http://novitawheedcenter.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -1342,7 +1342,7 @@
 "found": {}
 },
 "http://pgmamd.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://piccva.org": {
@@ -1472,7 +1472,7 @@
 "found": {}
 },
 "http://toubamica.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -1484,7 +1484,7 @@
 }
 },
 "http://unityislamiccenter.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://utahmuslims.com/": {
@@ -1536,7 +1536,7 @@
 "found": {}
 },
 "http://woodlandmosque.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://worldpeaceoutreach.com/": {
@@ -1570,7 +1570,7 @@
 }
 },
 "http://www.abcentertoledo.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.abricc.org/": {
@@ -1593,7 +1593,7 @@
 }
 },
 "http://www.ahlulbayt-columbus.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.ahlussunnahfortwayne.com/": {
@@ -1626,7 +1626,7 @@
 }
 },
 "http://www.albaseerah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.albayaan.com/": {
@@ -1644,7 +1644,7 @@
 }
 },
 "http://www.alfalahsociety.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 503: Service Unavailable"
 }
@@ -1694,7 +1694,7 @@
 }
 },
 "http://www.almahdifoundation.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.almuminmosque.org/": {
@@ -1780,8 +1780,10 @@
 "found": {}
 },
 "http://www.assalammasjid.org/": {
-"at": "2026-12-13",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"mohid_url": "https://us.mohid.co/ny/newyork/mas"
+}
 },
 "http://www.astaana.com/": {
 "at": "2026-12-18",
@@ -1921,7 +1923,7 @@
 "found": {}
 },
 "http://www.chicagomasjidaltaqwa.com": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.cicnj.net": {
@@ -1937,7 +1939,7 @@
 }
 },
 "http://www.communitymosque.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "YAD4ojAN"
 }
@@ -1963,10 +1965,8 @@
 "found": {}
 },
 "http://www.dar-e-abbas-houston.org/": {
-"at": "2026-12-13",
-"found": {
-"site_error": "HTTP Error 503: Service Unavailable"
-}
+"at": "2026-12-22",
+"found": {}
 },
 "http://www.dar-ul-hikmah.org/": {
 "at": "2026-12-20",
@@ -1981,7 +1981,7 @@
 "found": {}
 },
 "http://www.darehussain.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.dareleman.org/": {
@@ -2037,7 +2037,7 @@
 "found": {}
 },
 "http://www.ebaharcenter.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.elfarouq.org/": {
@@ -2049,7 +2049,7 @@
 "found": {}
 },
 "http://www.emasseattle.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "YRKxYRLO"
 }
@@ -2059,7 +2059,7 @@
 "found": {}
 },
 "http://www.eriemasjid.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.ershadcenter.org/": {
@@ -2075,7 +2075,7 @@
 "found": {}
 },
 "http://www.foncab.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.georgiaislamicinstitute.com": {
@@ -2206,7 +2206,7 @@
 }
 },
 "http://www.iccmedford.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ma/boston/iccmedford"
 }
@@ -2250,7 +2250,7 @@
 "found": {}
 },
 "http://www.icnaatlanta.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.icnab.com/": {
@@ -2262,7 +2262,7 @@
 "found": {}
 },
 "http://www.icnel.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -2342,7 +2342,7 @@
 }
 },
 "http://www.iczsa.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.idara-e-jaferia.org/": {
@@ -2392,7 +2392,7 @@
 "found": {}
 },
 "http://www.ifsf.net/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.ihya.foundation": {
@@ -2466,7 +2466,7 @@
 "found": {}
 },
 "http://www.isgd.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -2488,7 +2488,7 @@
 }
 },
 "http://www.islamicau.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.islamiccentermn.org/icm/user/script_files/hts_mosque.asp?fbclid=IwAR2dGYOPWiA-nBmwSun7KNHfuXpFw8uWFJ7HzwEekfMJ1KZJws4_zqLkTcs": {
@@ -2518,7 +2518,7 @@
 "found": {}
 },
 "http://www.islamiccenteroftennessee.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "rdRvm3dG",
 "mohid_url": "https://us.mohid.co/tn/nashville/ictn"
@@ -2549,7 +2549,7 @@
 "found": {}
 },
 "http://www.islaminspanish.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.ismonline.org/index.php/about-us/new-mosque-by-uwm": {
@@ -2586,7 +2586,7 @@
 }
 },
 "http://www.issamasjid.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.isspmosque.com/": {
@@ -2600,7 +2600,7 @@
 "found": {}
 },
 "http://www.isvt.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.iswv.org/": {
@@ -2644,7 +2644,7 @@
 "found": {}
 },
 "http://www.khursheedunissacentre.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -2676,7 +2676,7 @@
 "found": {}
 },
 "http://www.loveislam.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.lvislamicacademy.org/contact-us.html": {
@@ -2704,7 +2704,7 @@
 "found": {}
 },
 "http://www.mahdieh.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://www.mahdieh.org"
 }
@@ -2738,7 +2738,7 @@
 "found": {}
 },
 "http://www.masjid-alfalah.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -2760,7 +2760,7 @@
 "found": {}
 },
 "http://www.masjidaisha.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -2770,7 +2770,7 @@
 "found": {}
 },
 "http://www.masjidal-rahman.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/tx/dallas/iacdallas"
 }
@@ -2806,7 +2806,7 @@
 "found": {}
 },
 "http://www.masjidalfatiha.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidalhayy.org/": {
@@ -2832,7 +2832,7 @@
 "found": {}
 },
 "http://www.masjidalquran.weebly.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidalsahabah.com/": {
@@ -2866,11 +2866,11 @@
 "found": {}
 },
 "http://www.masjidashabulyameen.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidashshaheed.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidashty.com/": {
@@ -2896,13 +2896,13 @@
 "found": {}
 },
 "http://www.masjidbilalnassau1.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ny/newyork/masjidbilal"
 }
 },
 "http://www.masjidbilalnz.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidbilalonline.com/": {
@@ -2938,7 +2938,7 @@
 }
 },
 "http://www.masjidjafaratl.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://www.masjidjafaratl.com"
 }
@@ -2980,7 +2980,7 @@
 "found": {}
 },
 "http://www.masjidmuminun.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -3002,7 +3002,7 @@
 "found": {}
 },
 "http://www.masjidqubaa.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidrahmah.us": {
@@ -3016,7 +3016,7 @@
 "found": {}
 },
 "http://www.masjidsaad.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.masjidtayyaba.com": {
@@ -3062,8 +3062,10 @@
 "found": {}
 },
 "http://www.mcc-wny.org/": {
-"at": "2026-12-13",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "<urlopen error timed out>"
+}
 },
 "http://www.mccleesburg.org/": {
 "at": "2026-12-17",
@@ -3076,7 +3078,7 @@
 "found": {}
 },
 "http://www.mccuc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -3092,7 +3094,7 @@
 "found": {}
 },
 "http://www.mcpbc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.mcqc.org/": {
@@ -3100,7 +3102,7 @@
 "found": {}
 },
 "http://www.mec1.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "1QL03QKZ"
 }
@@ -3134,7 +3136,7 @@
 "found": {}
 },
 "http://www.midtownmosque.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.milpitasmusallah.com/": {
@@ -3158,7 +3160,7 @@
 }
 },
 "http://www.momin.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.mosque36.com/": {
@@ -3172,7 +3174,7 @@
 "found": {}
 },
 "http://www.mounthopemasjid.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ny/newyork/mounthopemasjid"
 }
@@ -3186,7 +3188,7 @@
 "found": {}
 },
 "http://www.muslimfeed.com/masjiddetails.aspx?mi=730": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 429: Too Many Requests"
 }
@@ -3198,7 +3200,7 @@
 }
 },
 "http://www.muwahhideen.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.mwicny.org/": {
@@ -3264,7 +3266,7 @@
 "found": {}
 },
 "http://www.noifortworth.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -3336,7 +3338,7 @@
 "found": {}
 },
 "http://www.prosunnah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -3384,11 +3386,11 @@
 }
 },
 "http://www.rumijaic.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.scntn.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.seldenmasjid.org": {
@@ -3463,7 +3465,7 @@
 "found": {}
 },
 "http://www.themosquecares.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.tsor.org/": {
@@ -3509,7 +3511,7 @@
 "found": {}
 },
 "http://www.vric.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://www.vric.org",
 "mohid_url": "https://us.mohid.co/tx/txrgn/vric"
@@ -3528,7 +3530,7 @@
 }
 },
 "http://www.whiteplainsislamiccenter.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.wmccoregon.org/": {
@@ -3536,7 +3538,7 @@
 "found": {}
 },
 "http://www.wvicaz.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://www.yankasa.org/": {
@@ -3558,8 +3560,10 @@
 "found": {}
 },
 "http://www.zainabiasa.org/": {
-"at": "2026-12-13",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "HTTP Error 500: Internal Server Error"
+}
 },
 "http://www.ziacademy.org/home": {
 "at": "2026-12-15",
@@ -3570,13 +3574,13 @@
 "found": {}
 },
 "http://yaseened.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "http://yaseened.org"
 }
 },
 "http://zainabia-la.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "http://zainabianj.com/": {
@@ -3604,7 +3608,7 @@
 "found": {}
 },
 "https://abu-bakr-el-seddique-mosque.edan.io/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://abubakrislamiccenter.org/": {
@@ -3639,7 +3643,7 @@
 "found": {}
 },
 "https://ahcmasjid.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "masjidbox_slug": "masjid-al-huda-center"
 }
@@ -3707,11 +3711,11 @@
 "found": {}
 },
 "https://al-madni-masjid.slue.io/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://al-murtaza.ueniweb.com/?utm_campaign=gmb": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://al-rahmatampa.org/": {
@@ -3733,7 +3737,7 @@
 }
 },
 "https://alaminjamemasjid.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue"
 }
@@ -3825,7 +3829,7 @@
 }
 },
 "https://alhudamke.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "nDAgZDL0"
 }
@@ -3847,7 +3851,7 @@
 }
 },
 "https://alimanislamiccenter.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://alimanislamiccenter.org"
 }
@@ -3879,13 +3883,13 @@
 }
 },
 "https://aljaned-islamic-center.business.site/?utm_source=gmb&utm_medium=referral": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
 },
 "https://alkarimislamiccenter.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://allenmasjid.com/": {
@@ -3897,7 +3901,7 @@
 "found": {}
 },
 "https://almasjid.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://almuhajreen.org/": {
@@ -3919,7 +3923,7 @@
 "found": {}
 },
 "https://alnoormcc.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "0xdyP4AX"
 }
@@ -3929,7 +3933,7 @@
 "found": {}
 },
 "https://alnurbartow.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://alnurpa.alminaret.com/": {
@@ -4005,7 +4009,7 @@
 "found": {}
 },
 "https://annurfoundation.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://app.masjidzone.com/annoor": {
@@ -4029,7 +4033,7 @@
 "found": {}
 },
 "https://as-sahabah.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://as-suffahmn.org": {
@@ -4083,7 +4087,7 @@
 "found": {}
 },
 "https://azky.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://badrudeen.net/": {
@@ -4103,7 +4107,7 @@
 "found": {}
 },
 "https://bamcgroup15.weebly.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -4165,7 +4169,7 @@
 }
 },
 "https://bicmilwaukee.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://bmcama.org/": {
@@ -4206,7 +4210,7 @@
 "found": {}
 },
 "https://broadwaymasjid.com": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://build.albadrmasjid.org/": {
@@ -4260,15 +4264,15 @@
 }
 },
 "https://chinguetti-center.vercel.app/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://ciacademy.us/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://cicaftmyers.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://cicmi.org/": {
@@ -4284,13 +4288,13 @@
 }
 },
 "https://citcd.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/il/scs/citacd"
 }
 },
 "https://clermontmasjid.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://cliftonblueacademy.com/": {
@@ -4316,13 +4320,13 @@
 "found": {}
 },
 "https://coronamuslims.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ca/losangeles/iscn"
 }
 },
 "https://crescentcommunity.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://crescentcommunity.com"
 }
@@ -4435,7 +4439,7 @@
 }
 },
 "https://darusalam.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://darussalaam.org/": {
@@ -4455,7 +4459,7 @@
 }
 },
 "https://darussalammasjidatl.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://darussalammasjidatl.org"
 }
@@ -4471,7 +4475,7 @@
 "found": {}
 },
 "https://dbrmc.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -4487,7 +4491,7 @@
 }
 },
 "https://directory.alfafaa.com/listing/al-razzaq-islamic-centre/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://directory.alfafaa.com/listing/annur-islamic-center-inc/": {
@@ -4535,7 +4539,7 @@
 }
 },
 "https://downeymasjid.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired ("
 }
@@ -4573,7 +4577,7 @@
 }
 },
 "https://eejmmc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://emananw.org/": {
@@ -4587,7 +4591,7 @@
 "found": {}
 },
 "https://endicottislamiccenterny.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -4617,7 +4621,7 @@
 }
 },
 "https://faizaneaisha.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://faizanemadinah.com/": {
@@ -4637,7 +4641,7 @@
 "found": {}
 },
 "https://ficny.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -4696,10 +4700,9 @@
 "found": {}
 },
 "https://greenvillencmasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
-"events_wp": "https://greenvillencmasjid.org",
-"masjidal_id": "p8KXlYKM"
+"site_error": "<urlopen error [Errno -5] No address associated with hostname>"
 }
 },
 "https://greenwaymasjidaz.com/": {
@@ -4707,7 +4710,7 @@
 "found": {}
 },
 "https://grmasjid.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://grmasjid.org"
 }
@@ -4725,15 +4728,17 @@
 "found": {}
 },
 "https://hajnabihmasjid.com/": {
-"at": "2026-12-13",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "HTTP Error 500: Internal Server Error"
+}
 },
 "https://hamidiyemosque.org/": {
 "at": "2026-12-15",
 "found": {}
 },
 "https://hart.community/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://hatfieldjamemasjid.org/": {
@@ -4745,7 +4750,7 @@
 "found": {}
 },
 "https://hayward.masjidfurqaan.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "0Lb7eVAo"
 }
@@ -4783,7 +4788,7 @@
 "found": {}
 },
 "https://iamcenter.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/tx/trgn/iamc"
 }
@@ -4844,7 +4849,7 @@
 "found": {}
 },
 "https://icbrushycreek.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icburlington.org/": {
@@ -4883,7 +4888,7 @@
 }
 },
 "https://iccl.alminaret.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/pa/philadelphia/islamiccenter"
 }
@@ -4921,7 +4926,7 @@
 }
 },
 "https://iccypress.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icdga.org/": {
@@ -4939,8 +4944,10 @@
 }
 },
 "https://icfmasjid.org": {
-"at": "2026-12-12",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "<urlopen error timed out>"
+}
 },
 "https://icfv.org/#": {
 "at": "2026-12-15",
@@ -4971,7 +4978,7 @@
 "found": {}
 },
 "https://iciah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icirmo.org/contact-us/": {
@@ -4995,10 +5002,8 @@
 }
 },
 "https://icjv.org": {
-"at": "2026-12-12",
-"found": {
-"site_error": "HTTP Error 500: Internal Server Error"
-}
+"at": "2026-12-22",
+"found": {}
 },
 "https://ickansas.org": {
 "at": "2026-12-16",
@@ -5023,7 +5028,7 @@
 }
 },
 "https://icmc-us.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "1XAl4AbY"
 }
@@ -5036,7 +5041,7 @@
 }
 },
 "https://icmcnj.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icmississippi.org/": {
@@ -5044,7 +5049,7 @@
 "found": {}
 },
 "https://icmks.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icmmasjid.org/": {
@@ -5066,7 +5071,7 @@
 }
 },
 "https://icmoscow.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icnaples.org/": {
@@ -5076,7 +5081,7 @@
 }
 },
 "https://icnava.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -5086,8 +5091,10 @@
 "found": {}
 },
 "https://icnef.org/": {
-"at": "2026-12-12",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "The read operation timed out"
+}
 },
 "https://icnf.org/": {
 "at": "2026-12-20",
@@ -5096,7 +5103,7 @@
 }
 },
 "https://icnlruston.net": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://icnmasjid.org": {
@@ -5229,7 +5236,7 @@
 "found": {}
 },
 "https://icwweb.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://iec-houston.org/": {
@@ -5300,7 +5307,7 @@
 }
 },
 "https://imaanmasjid.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://imam-us.org/location/imam-ali-islamic-center": {
@@ -5338,7 +5345,7 @@
 "found": {}
 },
 "https://isbcc.org/getting-here/#x-section-2": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://isbri.org/": {
@@ -5375,7 +5382,7 @@
 "found": {}
 },
 "https://iscnyonline.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://iscnyonline.com"
 }
@@ -5387,7 +5394,7 @@
 }
 },
 "https://iscp.me/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://iscs.info/": {
@@ -5412,13 +5419,13 @@
 }
 },
 "https://isgd.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
 },
 "https://isgh.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -5452,7 +5459,7 @@
 "found": {}
 },
 "https://islamic-center-of-el-cajon-masjid-al-firdaws.business.site/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -5515,7 +5522,7 @@
 "found": {}
 },
 "https://islamiccenterofeastmadison.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -5550,7 +5557,7 @@
 }
 },
 "https://islamiccenterofnorthseattle.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://islamiccenterofpetaluma.org/": {
@@ -5584,7 +5591,7 @@
 "found": {}
 },
 "https://islamicinstituteofmn.com/eden_prairie.html": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://islamicinstituteofmn.com/maplewood.html": {
@@ -5592,7 +5599,7 @@
 "found": {}
 },
 "https://islamicoutreachcenterofcolorado.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -5636,7 +5643,7 @@
 "found": {}
 },
 "https://islamindallas.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://islaminfortworth.org/": {
@@ -5652,7 +5659,7 @@
 "found": {}
 },
 "https://islammessage.org/af/center/4525/--Islamic-Center-of-New-Castle-1225-Finch-Street,-New-Castle,-PA-USA-": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://islammessage.org/en/center/4347/--Masjid-Ali-Shah-1230-Beatties-Ford-Road,-Charlotte,-NC-USA-": {
@@ -5672,7 +5679,7 @@
 "found": {}
 },
 "https://islamnd.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://islamsb.org/": {
@@ -5720,7 +5727,7 @@
 "found": {}
 },
 "https://isogs.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "M9L2yNKZ",
 "mohid_url": "https://us.mohid.co/il/schicago/isogs"
@@ -5731,7 +5738,7 @@
 "found": {}
 },
 "https://isstcc.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://isstcc.org"
 }
@@ -5799,7 +5806,7 @@
 }
 },
 "https://kalkalmasjid.wordpress.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://kashmirislam.com/": {
@@ -5851,11 +5858,11 @@
 "found": {}
 },
 "https://linktr.ee/Warwick_Isoc?fbclid=IwAR004pNtg3NjSNKy5QT7AFrbFdXLlqcRqTpPuOMdF9ID5j0GPiAClIAxMtg": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://linktr.ee/darelquran": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://lodimuslimmosque.madinasites.com/": {
@@ -5899,7 +5906,7 @@
 "found": {}
 },
 "https://madinahmasjid.us/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 503: Service Unavailable"
 }
@@ -5909,20 +5916,20 @@
 "found": {}
 },
 "https://madinamasjid.us/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://madinamasjid.us",
 "masjidal_id": "MA5ZGDdr"
 }
 },
 "https://mahdiah.business.site/?utm_source=gmb&utm_medium=referral": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
 },
 "https://makkimasjid.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "1VL4WVKx"
 }
@@ -5934,7 +5941,7 @@
 }
 },
 "https://maldenislamiccenter.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://mankatoislamiccenter.org": {
@@ -5971,7 +5978,7 @@
 }
 },
 "https://markazaltaqwa.info": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://maryammasjidofspokane.org": {
@@ -6008,7 +6015,7 @@
 "found": {}
 },
 "https://masjid-al-guraba.business.site/?utm_source=gmb&utm_medium=referral": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
@@ -6032,7 +6039,7 @@
 "found": {}
 },
 "https://masjid-e-ali.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjid-e-kausar.weebly.com/": {
@@ -6044,7 +6051,7 @@
 "found": {}
 },
 "https://masjid-iqra.weebly.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjid-marjaan.business.site/?utm_source=gmb&utm_medium=referral": {
@@ -6104,7 +6111,7 @@
 "found": {}
 },
 "https://masjidal-islam.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidalabraar.com/": {
@@ -6138,11 +6145,11 @@
 }
 },
 "https://masjidalhaqq.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidalhuda.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "1QL0GKZD"
 }
@@ -6213,7 +6220,7 @@
 "found": {}
 },
 "https://masjidassaffat.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certif"
 }
@@ -6231,7 +6238,7 @@
 }
 },
 "https://masjidattaqwa.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidattaqwa.org/": {
@@ -6325,7 +6332,7 @@
 "found": {}
 },
 "https://masjidfatimaalzahra.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidhidayath.org": {
@@ -6347,7 +6354,7 @@
 }
 },
 "https://masjidicf.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidihsaan.org/#contact": {
@@ -6425,7 +6432,7 @@
 }
 },
 "https://masjidomarharvey.org/salah/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://masjidomarharvey.org"
 }
@@ -6488,7 +6495,7 @@
 "found": {}
 },
 "https://masjidtaqwa.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "p8KXaELM",
 "mohid_url": "https://us.mohid.co/fl/florida/masjidtaqwa"
@@ -6527,7 +6534,7 @@
 "found": {}
 },
 "https://masjidummehani.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidusman.org/": {
@@ -6539,7 +6546,7 @@
 "found": {}
 },
 "https://masjidwh.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://masjidyusufain.com/": {
@@ -6559,7 +6566,7 @@
 "found": {}
 },
 "https://massacramento.org/massacramento": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ca/sacramento/mcyc"
 }
@@ -6839,7 +6846,7 @@
 }
 },
 "https://muslimcenter.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://muslimcenter.org"
 }
@@ -6923,17 +6930,17 @@
 }
 },
 "https://nbicny.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://ncnmo.org/about/chapters/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 404: Not Found"
 }
 },
 "https://nebraskaislamicfoundation.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://niccna.org/": {
@@ -6961,11 +6968,11 @@
 "found": {}
 },
 "https://noidc.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://noidetroit.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://noinb.org/": {
@@ -7119,7 +7126,7 @@
 }
 },
 "https://portland.ahmadiyya.us/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://pullmanislamicassociation.org/": {
@@ -7127,7 +7134,7 @@
 "found": {}
 },
 "https://pwicva.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://qiaminstitute.org/": {
@@ -7202,7 +7209,7 @@
 }
 },
 "https://restonislamiccenter.org/home": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://richmondmasjid.org/": {
@@ -7264,7 +7271,7 @@
 "found": {}
 },
 "https://sabereenpa.alminaret.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://sachsemasjid.org/": {
@@ -7272,11 +7279,11 @@
 "found": {}
 },
 "https://salamcenter.org/arden-center/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://salamcommunitymn.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://salamdesoto.org/": {
@@ -7324,7 +7331,7 @@
 "found": {}
 },
 "https://sites.google.com/view/ahmadiyyamovementinislam/home": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://sites.google.com/view/alzahra-islamic-center/home?authuser=0": {
@@ -7346,7 +7353,7 @@
 }
 },
 "https://slidellmasjid.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://smamosque.org/": {
@@ -7362,7 +7369,7 @@
 "found": {}
 },
 "https://soflomuslims.com/directory/masjid-al-muhmin-islamic-center/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -7388,7 +7395,7 @@
 "found": {}
 },
 "https://taqwact.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -7467,7 +7474,7 @@
 "found": {}
 },
 "https://thesmcc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://thfoundation.com/": {
@@ -7539,7 +7546,7 @@
 "found": {}
 },
 "https://umatulislam.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
 }
@@ -7559,7 +7566,7 @@
 }
 },
 "https://us.mohid.co/ca/sacramento/diriv#home": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ca/sacramento/diriv"
 }
@@ -7613,7 +7620,7 @@
 }
 },
 "https://us.mohid.co/tx/txrgn/alkhair": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/tx/txrgn/alkhair"
 }
@@ -7637,7 +7644,7 @@
 }
 },
 "https://usa.thedawoodibohras.com/communities/boston/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -7655,7 +7662,7 @@
 }
 },
 "https://uuqcenter.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://uyghurislamiccenter.org/": {
@@ -7777,13 +7784,13 @@
 "found": {}
 },
 "https://www.ahicm.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/mi/canton/ahicm"
 }
 },
 "https://www.ahlulbeyt.net/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -7855,9 +7862,9 @@
 "found": {}
 },
 "https://www.alarqamcenter.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
-"site_error": "HTTP Error 403: Forbidden"
+"site_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
 }
 },
 "https://www.alarqamislamicschool.org/": {
@@ -7957,7 +7964,7 @@
 "found": {}
 },
 "https://www.alrashideenislamiccenter.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -8004,7 +8011,7 @@
 }
 },
 "https://www.amco.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "nDAgOA0J"
 }
@@ -8028,7 +8035,7 @@
 "found": {}
 },
 "https://www.annoorusa.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "masjidbox_slug": "annoorusaorg"
 }
@@ -8118,7 +8125,7 @@
 "found": {}
 },
 "https://www.bccd.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.bic-dfw.com/prayer-schedule": {
@@ -8138,7 +8145,7 @@
 "found": {}
 },
 "https://www.binghamtonislamiccenter.com/home": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.bisweb.org/": {
@@ -8214,7 +8221,7 @@
 "found": {}
 },
 "https://www.ciccmasjid.org/?fbclid=IwY2xjawO2d3FleHRuA2FlbQIxMABicmlkETFtdnVzbkF5VkdvSk9oSmFWc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmTj9m0yDHPVt8DqvDwZxIKu30NrPW-BN2mIptwTLfkEhi4GGSLeCe150unZ_aem_L3ImdlhZe5LJqbIne0UgEg": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.ciclodi.org/": {
@@ -8244,13 +8251,13 @@
 }
 },
 "https://www.cvicohio.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/oh/cleveland/cvicohio"
 }
 },
 "https://www.daicwestland.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.dar-alhijrahchicago.org": {
@@ -8266,7 +8273,7 @@
 "found": {}
 },
 "https://www.daralislam.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.daralnoor.org": {
@@ -8298,7 +8305,7 @@
 }
 },
 "https://www.darulhedayah.org/about/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.darulislah.org/": {
@@ -8330,7 +8337,7 @@
 }
 },
 "https://www.darululoomsd.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.darunnaeiminstitute.org": {
@@ -8345,7 +8352,7 @@
 }
 },
 "https://www.davismasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.dawahcenter.org/": {
@@ -8387,7 +8394,7 @@
 "found": {}
 },
 "https://www.dentonmosque.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.detroitdawah.com/": {
@@ -8417,7 +8424,7 @@
 }
 },
 "https://www.dutx.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.eastsidemosque.com/": {
@@ -8459,7 +8466,7 @@
 "found": {}
 },
 "https://www.facebook.com/IslamicCenterOfFederalWay/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.facebook.com/MasjidAlfurqanPhiladelphia/": {
@@ -8535,11 +8542,11 @@
 "found": {}
 },
 "https://www.flaah.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.flintislamiccenter.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.fortworthtexas.gov/departments/parks/parks-and-trails/mosque-point-park": {
@@ -8669,7 +8676,7 @@
 "found": {}
 },
 "https://www.icbr.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.icbrsite.org/": {
@@ -8714,8 +8721,10 @@
 }
 },
 "https://www.iccnf.org/": {
-"at": "2026-12-13",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "<urlopen error [Errno -2] Name or service not known>"
+}
 },
 "https://www.iccnystamford.com/": {
 "at": "2026-12-15",
@@ -8724,8 +8733,10 @@
 }
 },
 "https://www.iccofdesplaines.com/": {
-"at": "2026-12-12",
-"found": {}
+"at": "2026-12-22",
+"found": {
+"site_error": "<urlopen error [Errno -2] Name or service not known>"
+}
 },
 "https://www.icconline.org/": {
 "at": "2026-12-19",
@@ -8830,7 +8841,7 @@
 "found": {}
 },
 "https://www.icolakeworth.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.icolc.org/main.html": {
@@ -8840,7 +8851,7 @@
 }
 },
 "https://www.icommd.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "BYADmQdN"
 }
@@ -8874,7 +8885,7 @@
 }
 },
 "https://www.icpcnj.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.icptx.org/": {
@@ -8892,7 +8903,7 @@
 "found": {}
 },
 "https://www.icrmuslim.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.icsaonline.org/": {
@@ -8932,7 +8943,7 @@
 }
 },
 "https://www.ictorrance.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.ictpmn.org": {
@@ -8990,7 +9001,7 @@
 "found": {}
 },
 "https://www.ifnymasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.iio.org/": {
@@ -9032,7 +9043,7 @@
 }
 },
 "https://www.iqraacademyva.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.iqracenterstockton.org/": {
@@ -9073,7 +9084,7 @@
 "found": {}
 },
 "https://www.iscj.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.isebfremont.com/": {
@@ -9111,7 +9122,7 @@
 "found": {}
 },
 "https://www.islamiccentercowetacounty.org/home": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.islamiccenterfrankfortky.org/": {
@@ -9127,7 +9138,7 @@
 }
 },
 "https://www.islamiccenternv.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -9161,23 +9172,23 @@
 "found": {}
 },
 "https://www.islamiccenterofmaine.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.islamiccenterofriverside.net/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ca/losangeles/icr"
 }
 },
 "https://www.islamiccenterofterrehaute.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "wdqDBPAb"
 }
 },
 "https://www.islamiccenterofvallejo.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.islamiccenterofvernon.org": {
@@ -9214,7 +9225,7 @@
 "found": {}
 },
 "https://www.islamincenla.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.islamtx.com/": {
@@ -9233,7 +9244,7 @@
 }
 },
 "https://www.isnb.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.isnf.org/": {
@@ -9265,7 +9276,7 @@
 }
 },
 "https://www.isocmasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.isofnh.org": {
@@ -9275,11 +9286,11 @@
 }
 },
 "https://www.isofwc.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.isogs.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "M9L2yNKZ",
 "mohid_url": "https://us.mohid.co/il/schicago/isogs"
@@ -9308,7 +9319,7 @@
 }
 },
 "https://www.issa-nh.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "yLjOmjAQ"
 }
@@ -9337,11 +9348,11 @@
 "found": {}
 },
 "https://www.jcislamiccenter.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.jolietislamiccenter.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.joplinmasjid.org/": {
@@ -9349,11 +9360,11 @@
 "found": {}
 },
 "https://www.kcmasjidomar.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.khaircenter.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -9384,7 +9395,7 @@
 "found": {}
 },
 "https://www.lightofislammasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://www.lightofislammasjid.org"
 }
@@ -9402,7 +9413,7 @@
 "found": {}
 },
 "https://www.madanimasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/il/secs/madanimasjid"
 }
@@ -9497,7 +9508,7 @@
 "found": {}
 },
 "https://www.masjidalbayyinah.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidalemaan.com": {
@@ -9539,7 +9550,7 @@
 }
 },
 "https://www.masjidalmuminun336.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidalnoor.org": {
@@ -9622,7 +9633,7 @@
 "found": {}
 },
 "https://www.masjidbilalcanton.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/mi/canton/mbc"
 }
@@ -9761,7 +9772,7 @@
 }
 },
 "https://www.masjidqiblatain.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidquba.net/": {
@@ -9769,7 +9780,7 @@
 "found": {}
 },
 "https://www.masjidsabireen.com/home": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidsalahadeen.org": {
@@ -9777,7 +9788,7 @@
 "found": {}
 },
 "https://www.masjidtawheed.net/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidtawheedallentown.com/": {
@@ -9785,11 +9796,11 @@
 "found": {}
 },
 "https://www.masjidtawheedkissimmee.com": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidullah.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.masjidunuurkc.org/": {
@@ -9797,7 +9808,7 @@
 "found": {}
 },
 "https://www.masjidusalaam.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "site_error": "<urlopen error [Errno -2] Name or service not known>"
 }
@@ -9853,7 +9864,7 @@
 "found": {}
 },
 "https://www.mcecc.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/tx/sanantonio/mcecc"
 }
@@ -9958,7 +9969,7 @@
 "found": {}
 },
 "https://www.msdvpa.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "site_error": "HTTP Error 403: Forbidden"
 }
@@ -10037,7 +10048,7 @@
 }
 },
 "https://www.myisw.org/index.php": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {
 "mohid_url": "https://us.mohid.co/ks/wichita/isw"
 }
@@ -10071,7 +10082,7 @@
 "found": {}
 },
 "https://www.newtampamasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.niamasjid.org/": {
@@ -10114,7 +10125,7 @@
 }
 },
 "https://www.nwicstl.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "rdRvQDdG"
 }
@@ -10136,7 +10147,7 @@
 }
 },
 "https://www.occofwa.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.onthesunnah.org/": {
@@ -10146,7 +10157,7 @@
 }
 },
 "https://www.orlandocenter.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.ormms.org/": {
@@ -10179,7 +10190,7 @@
 "found": {}
 },
 "https://www.qcicmasjid.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "events_wp": "https://www.qcicmasjid.org"
 }
@@ -10343,7 +10354,7 @@
 "found": {}
 },
 "https://www.springhillmosque.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.srvic.org/": {
@@ -10443,7 +10454,7 @@
 "found": {}
 },
 "https://www.themasjidmalcolmshabazz.com/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.themuslimcenter.com": {
@@ -10451,7 +10462,7 @@
 "found": {}
 },
 "https://www.themuslimcenter.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.theummahcenter.org/": {
@@ -10459,7 +10470,7 @@
 "found": {}
 },
 "https://www.ticga.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "8K9q5nKp"
 }
@@ -10489,7 +10500,7 @@
 }
 },
 "https://www.tricityislamiccenter.org/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.turabi.org": {
@@ -10497,7 +10508,7 @@
 "found": {}
 },
 "https://www.ulucami.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.umarmasjid.org/": {
@@ -10531,7 +10542,7 @@
 "found": {}
 },
 "https://www.wasatiyah.org": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.wc-ic.org/": {
@@ -10545,7 +10556,7 @@
 "found": {}
 },
 "https://www.wcmas.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.westendislamiccenter.org/": {
@@ -10583,7 +10594,7 @@
 "found": {}
 },
 "https://www.xs-dfw.com/": {
-"at": "2026-12-13",
+"at": "2026-12-22",
 "found": {}
 },
 "https://www.yaseen.org/": {
@@ -10641,7 +10652,7 @@
 }
 },
 "https://zaytechacademy.org/": {
-"at": "2026-12-12",
+"at": "2026-12-22",
 "found": {
 "masjidal_id": "nL1JRRAa"
 }
