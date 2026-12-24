@@ -1,4 +1,7 @@
 {
+ "islamic-center-of-sacramento-sacramento-ca": [
+  "events: HTTP Error 403: Forbidden"
+ ],
  "shia-ithnaasheri-islamic-center-pico-rivera-ca": [
   "events: Expecting value: line 1 column 1 (char 0)"
  ],
@@ -16,6 +19,12 @@
  ],
  "dar-el-salaam-islamic-center-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "valley-ranch-islamic-center-vric-irving-tx": [
+  "events: HTTP Error 403: Forbidden"
+ ],
+ "islamic-da-wah-center-houston-tx": [
+  "events: HTTP Error 403: Forbidden"
  ],
  "islamic-center-of-pflugerville-pflugerville-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -38,15 +47,6 @@
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "islamic-foundation-north-libertyville-il": [
-  "events: <urlopen error timed out>"
- ],
- "mosque-foundation-bridgeview-il": [
-  "events: The read operation timed out"
- ],
- "masjid-al-islam-iie-elgin-il": [
-  "events: <urlopen error [Errno 101] Network is unreachable>"
- ],
  "memphis-islamic-center-cordova-tn": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -68,6 +68,9 @@
  "abubakar-asaddiq-islamic-center-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "marshfield-masjid-marshfield-wi": [
+  "events: The read operation timed out"
+ ],
  "mcm-islamic-cultural-association-farmington-hills-mi": [
   "events: <urlopen error timed out>"
  ],
@@ -80,9 +83,6 @@
  "all-dulles-area-muslim-society-center-herndon-va": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "dar-al-hijrah-islamic-center-falls-church-va": [
-  "events: Expecting value: line 1 column 1 (char 0)"
- ],
  "mustafa-center-annandale-va": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -91,9 +91,6 @@
  ],
  "al-huda-islamic-center-athens-ga": [
   "masjidbox: HTTP Error 403: Forbidden"
- ],
- "imca-indianapolis-muslim-community-association-indianapolis-in": [
-  "events: <urlopen error timed out>"
  ],
  "masjid-at-taqea-brooklyn-ny": [
   "mohid: HTTP Error 404: Not Found"
@@ -161,17 +158,11 @@
  "islamic-center-of-north-phoenix-phoenix-az": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "islamic-society-of-framingham-framingham-ma": [
-  "events: HTTP Error 429: Too Many Requests"
- ],
  "madina-masjid-rosenberg-tx": [
   "events: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "maps-snohomish-county-marysville-wa": [
   "events: HTTP Error 403: Forbidden"
- ],
- "mas-salaam-center-msc-braintree-ma": [
-  "events: HTTP Error 429: Too Many Requests"
  ],
  "masjid-al-tawheed-kentwood-mi": [
   "events: HTTP Error 404: Not Found"
@@ -320,6 +311,9 @@
  ],
  "muhammadi-masjid-houston-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "valley-ranch-islamic-center-north-campus-vric-irving-tx": [
+  "events: HTTP Error 403: Forbidden"
  ],
  "adams-center-fairfax-fairfax-va": [
   "masjidbox: HTTP Error 403: Forbidden"
