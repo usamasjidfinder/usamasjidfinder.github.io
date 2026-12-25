@@ -1067,16 +1067,16 @@
       "state": "WA",
       "jumuah": [
         {
-          "start": "12:00 PM"
+          "start": "12:15 PM"
         }
       ],
       "jumuah_watch": {
         "url": "https://www.iman-wa.org/",
         "seen": [
-          "12:00 PM"
+          "12:15 PM"
         ]
       },
-      "ref": "Jumu'ah from the masjid's homepage, checked 2026-11-19"
+      "ref": "Jumu'ah from the masjid's homepage, checked 2026-12-25 (was 12:00 PM)"
     },
     {
       "name": "Islamic Center of North Fulton",
@@ -2453,6 +2453,10 @@
       "name": "Abu Khadra Mosque",
       "state": "MN",
       "city": "Columbia Heights",
+      "address": "4056 7th St NE, Columbia Heights, MN 55421",
+      "zip": "55421",
+      "lat": 45.0426222,
+      "lon": -93.257982,
       "adhan_calc": {"asr": "hanafi", "adjust": {"dhuhr": -1, "maghrib": 1}},
       "iqamah_rules": {"fajr": "6:30 AM", "dhuhr": "1:15 PM", "asr": "3:00 PM", "maghrib": "+5", "isha": "7:00 PM"},
       "iqamah_rules_source": "Iqamah from the masjid's Mawaqit screen (entered 4 Dec 2026)",

@@ -808,16 +808,20 @@ class Discover:
 
 def load_osm():
     cache = DATA / "osm_cache.json"
+    last = len(json.loads(cache.read_text())["elements"]) if cache.exists() else 0
     body = urllib.parse.urlencode({"data": OSM_QUERY}).encode()
     for url in OVERPASS:
         try:
             j = http_json(url, data=body, timeout=400, ua=GEO_UA)
-            codes = sum(1 for e in j.get("elements", []) if e.get("type") == "st")
-            if codes >= 45:  # a partial answer would silently drop whole states
+            got = j.get("elements", [])
+            codes = {e["tags"].get("code", "")[3:] for e in got if e.get("type") == "st"}
+            gone = sorted(set(STATES) - codes)
+            # a partial answer would silently drop masajid: every state must be there, and about as many entries as last time
+            if not gone and len(got) >= 0.97 * last:
                 cache.write_text(json.dumps(j))
-                log(f"OSM: {len(j['elements'])} elements, {codes} states, from {url}")
+                log(f"OSM: {len(j['elements'])} elements, {len(codes)} states, from {url}")
                 return j["elements"], "live"
-            log(f"OSM {url}: only {codes} states in answer")
+            log(f"OSM {url}: incomplete answer, {len(got)} elements (last time {last}), missing states: {', '.join(gone) or 'none'}")
         except Exception as e:
             log(f"OSM {url}: {str(e)[:80]}")
     if cache.exists():
@@ -1113,6 +1117,9 @@ def build_list():
             if s.get("name"):  # later seed entries may name it by its new name
                 by_name[(tgt["name"].lower(), tgt["state"])].append(tgt)
         elif s.get("name") and s.get("state") in STATES:
+            if s.get("lat") is None and not s.get("address"):  # only adds details to a listed masjid; alone it is an empty card
+                log(f"Seed: no listed masjid matches {s['name']} ({s['state']}), skipped")
+                continue
             mosques.append(s)
 
     missing = [m for m in mosques if not m.get("city") and m.get("lat") is not None]
