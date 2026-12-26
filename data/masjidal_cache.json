@@ -9361,43 +9361,6 @@
 }
 },
 {
-"id": "RKx6y8AO",
-"uuid": "08066ef1-e6f2-400d-a523-2c36fa64c6a0",
-"name": "Darul Arqam ",
-"address": "4101 California Ave",
-"city": "Kenner",
-"state": "Louisiana",
-"country": "US",
-"longitude": "-90.2436",
-"latitude": "30.0316",
-"zipcode": "70065",
-"phone": "5047018535",
-"meta": "-",
-"email": "nomajohayu@gmail.com",
-"website_url": "HTTPS://www.darularqamfoundation.org",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "8L76DQK5",
 "uuid": "4133d86e-fef8-4582-afd4-61e6fa2456ab",
 "name": "Darul Arqam",
@@ -9426,6 +9389,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "RKx6y8AO",
+"uuid": "08066ef1-e6f2-400d-a523-2c36fa64c6a0",
+"name": "Darul Arqam ",
+"address": "4101 California Ave",
+"city": "Kenner",
+"state": "Louisiana",
+"country": "US",
+"longitude": "-90.2436",
+"latitude": "30.0316",
+"zipcode": "70065",
+"phone": "5047018535",
+"meta": "-",
+"email": "nomajohayu@gmail.com",
+"website_url": "HTTPS://www.darularqamfoundation.org",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -31302,43 +31302,6 @@
 }
 },
 {
-"id": "PAPnDrKJ",
-"uuid": "f1c6ae19-20d3-4ed0-85f9-2c42b42c7174",
-"name": "Masjid Al-furqaan",
-"address": "1525 Glenwood Ave",
-"city": "Minneapolis",
-"state": "MN",
-"country": "US",
-"longitude": "-93.3002",
-"latitude": "44.9806",
-"zipcode": "55405",
-"phone": "-",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "1",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "GA6aQjLe",
 "uuid": "3aad282d-53ba-4424-b267-4ba9822cf56c",
 "name": "Masjid Al-Furqaan",
@@ -31372,6 +31335,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "PAPnDrKJ",
+"uuid": "f1c6ae19-20d3-4ed0-85f9-2c42b42c7174",
+"name": "Masjid Al-furqaan",
+"address": "1525 Glenwood Ave",
+"city": "Minneapolis",
+"state": "MN",
+"country": "US",
+"longitude": "-93.3002",
+"latitude": "44.9806",
+"zipcode": "55405",
+"phone": "-",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "1",
+"isha_offset": "0"
 }
 }
 },
@@ -31598,39 +31598,39 @@
 }
 },
 {
-"id": "0AWpy2dj",
-"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
-"name": "Masjid Al-Huda ",
-"address": "73 Portland St",
-"city": "Portland",
-"state": "Maine",
-"country": "United States",
-"longitude": "-70.2648",
-"latitude": "43.6581",
-"zipcode": "04101",
-"phone": "-",
+"id": "1QL0GKZD",
+"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
+"name": "Masjid Al-Huda",
+"address": "1081 Irving Park Rd",
+"city": "Schaumburg",
+"state": "IL",
+"country": "US",
+"longitude": "-88.1187",
+"latitude": "41.9978",
+"zipcode": "60193",
+"phone": "6305291786",
 "meta": "-",
-"email": "masjidalhuda207@gmail.com",
-"website_url": "-",
+"email": "masjid@masjidalhuda.org",
+"website_url": "https://masjidalhuda.org/",
 "event_url": "-",
-"donation_url": "-",
+"donation_url": "https://donate.masjidalhuda.org/",
 "audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
+"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
+"app_premium_features": true,
 "premium_features": {
-"app": false,
-"slideshow": false,
+"app": true,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
-"enabled": true,
-"fajr_offset": "10",
-"zuhr_offset": "10",
-"asr_offset": "10",
-"maghrib_offset": "10",
-"isha_offset": "10"
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -31672,39 +31672,39 @@
 }
 },
 {
-"id": "1QL0GKZD",
-"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
-"name": "Masjid Al-Huda",
-"address": "1081 Irving Park Rd",
-"city": "Schaumburg",
-"state": "IL",
-"country": "US",
-"longitude": "-88.1187",
-"latitude": "41.9978",
-"zipcode": "60193",
-"phone": "6305291786",
+"id": "0AWpy2dj",
+"uuid": "08f4eda0-d5a2-418f-9fd4-f981fe26d33a",
+"name": "Masjid Al-Huda ",
+"address": "73 Portland St",
+"city": "Portland",
+"state": "Maine",
+"country": "United States",
+"longitude": "-70.2648",
+"latitude": "43.6581",
+"zipcode": "04101",
+"phone": "-",
 "meta": "-",
-"email": "masjid@masjidalhuda.org",
-"website_url": "https://masjidalhuda.org/",
+"email": "masjidalhuda207@gmail.com",
+"website_url": "-",
 "event_url": "-",
-"donation_url": "https://donate.masjidalhuda.org/",
+"donation_url": "-",
 "audio_url": "-",
-"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
-"app_premium_features": true,
+"prayer_timing_url": "-",
+"app_premium_features": false,
 "premium_features": {
-"app": true,
-"slideshow": true,
+"app": false,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
+"enabled": true,
+"fajr_offset": "10",
+"zuhr_offset": "10",
+"asr_offset": "10",
+"maghrib_offset": "10",
+"isha_offset": "10"
 }
 }
 },
@@ -34114,43 +34114,6 @@
 }
 },
 {
-"id": "3OA892dp",
-"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
-"name": "Masjid An-Noor",
-"address": "1300 Fairfield Ave",
-"city": "Bridgeport",
-"state": "CT",
-"country": "US",
-"longitude": "-73.2090",
-"latitude": "41.1742",
-"zipcode": "06605",
-"phone": "(203) 579-2211",
-"meta": "-",
-"email": "info@MasjidAn-Noor.com",
-"website_url": "https://masjidan-noor.com/",
-"event_url": "-",
-"donation_url": "https://masjidan-noor.com/donations/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "wdqr9lKb",
 "uuid": "60eead9c-e996-4373-a81e-a99a2d9c2a85",
 "name": "Masjid An-Noor",
@@ -34184,6 +34147,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "3OA892dp",
+"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
+"name": "Masjid An-Noor",
+"address": "1300 Fairfield Ave",
+"city": "Bridgeport",
+"state": "CT",
+"country": "US",
+"longitude": "-73.2090",
+"latitude": "41.1742",
+"zipcode": "06605",
+"phone": "(203) 579-2211",
+"meta": "-",
+"email": "info@MasjidAn-Noor.com",
+"website_url": "https://masjidan-noor.com/",
+"event_url": "-",
+"donation_url": "https://masjidan-noor.com/donations/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -35631,43 +35631,6 @@
 }
 },
 {
-"id": "PAPwzZLJ",
-"uuid": "caf36a6a-ecd7-4229-b92f-04eeb31a329f",
-"name": "MASJID BILAL",
-"address": "86-45 231 STREET",
-"city": "Bellerose",
-"state": "New York",
-"country": "US",
-"longitude": "-73.7157",
-"latitude": "40.7245",
-"zipcode": "11427",
-"phone": "9172912629",
-"meta": "-",
-"email": "MNADEEM71@MSN.COM",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "0AWbOBLj",
 "uuid": "afa5ec71-39b9-47a1-8d9b-ca318ae84268",
 "name": "Masjid Bilal",
@@ -35728,6 +35691,43 @@
 "app": false,
 "slideshow": false,
 "donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "PAPwzZLJ",
+"uuid": "caf36a6a-ecd7-4229-b92f-04eeb31a329f",
+"name": "MASJID BILAL",
+"address": "86-45 231 STREET",
+"city": "Bellerose",
+"state": "New York",
+"country": "US",
+"longitude": "-73.7157",
+"latitude": "40.7245",
+"zipcode": "11427",
+"phone": "9172912629",
+"meta": "-",
+"email": "MNADEEM71@MSN.COM",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
 },
 "is_shell_account": false,
 "iqamah_settings": {
@@ -39623,6 +39623,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "9L2oP9AZ",
+"uuid": "d3ea909f-98c8-4dfd-b619-6163d45a5cb7",
+"name": "Masjid Rahman",
+"address": "360 Wallace Rd",
+"city": "Nashville",
+"state": "Tennessee",
+"country": "US",
+"longitude": "-86.7227",
+"latitude": "36.0787",
+"zipcode": "37211",
+"phone": "-",
+"meta": "-",
+"email": "hedie622@gmail.com",
+"website_url": "https://www.masjidarrahman.net",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
