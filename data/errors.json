@@ -5,9 +5,6 @@
  "masjid-al-mustafa-chandler-az": [
   "events: HTTP Error 404: Not Found"
  ],
- "abubakr-islamic-of-center-tukwila-wa": [
-  "events: Expecting value: line 1 column 1 (char 0)"
- ],
  "dar-el-salaam-islamic-center-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -65,6 +62,9 @@
  "alnoor-islamic-center-fuquay-varina-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-center-of-north-fulton-alpharetta-ga": [
+  "events: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired ("
+ ],
  "al-huda-islamic-center-athens-ga": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -116,6 +116,9 @@
  "maps-snohomish-county-marysville-wa": [
   "events: HTTP Error 403: Forbidden"
  ],
+ "mas-youth-center-of-nj-north-brunswick-township-nj": [
+  "events: HTTP Error 404: Not Found"
+ ],
  "masjid-al-tawheed-kentwood-mi": [
   "events: HTTP Error 404: Not Found"
  ],
@@ -132,7 +135,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 404: Not Found"
+  "events: HTTP Error 403: Forbidden"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -142,6 +145,9 @@
  ],
  "peace-islamic-center-burke-va": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "picc-hampton-va": [
+  "mohid: HTTP Error 404: Not Found"
  ],
  "ucc-hamtramck-mi": [
   "masjidbox: HTTP Error 403: Forbidden"
