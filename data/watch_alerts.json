@@ -1,5 +1,4 @@
 {
  "Islamic Center of North Fulton (GA)": "could not open https://icnf.org/ (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi); the site still shows 12:45 PM, 1:45 PM, 2:45 PM",
- "Islamic Center of Sioux Falls (SD)": "the Jumu'ah times on https://islamiccenterofsiouxfalls.com/ changed: the page used to show 1:30 PM, now 1:00 PM, 1:30 PM. The site still shows 1:30 PM; check the page and update mosques_seed.json (jumuah and jumuah_watch.seen).",
  "Islamic Center of Bothell (WA)": "the Jumu'ah times on https://bothellmosque.org changed: the page used to show 12:45 PM, 1:30 PM, now 12:05 PM, 12:45 PM, 1:30 PM. The site still shows 12:45 PM, 1:30 PM; check the page and update mosques_seed.json (jumuah and jumuah_watch.seen)."
 }

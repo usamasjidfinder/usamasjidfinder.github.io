@@ -122,9 +122,6 @@
  "masjid-al-tawheed-kentwood-mi": [
   "events: HTTP Error 404: Not Found"
  ],
- "masjid-al-noor-sammamish-wa": [
-  "events: HTTP Error 500: Internal Server Error"
- ],
  "masjid-an-nur-roanoke-roanoke-va": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -135,7 +132,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 403: Forbidden"
+  "events: HTTP Error 404: Not Found"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
