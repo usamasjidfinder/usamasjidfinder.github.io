@@ -24,30 +24,12 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "muslim-center-of-conway-conway-ar": [
-  "events: HTTP Error 404: Not Found"
- ],
- "masjid-darussalam-lombard-il": [
-  "events: HTTP Error 404: Not Found"
- ],
- "downtown-islamic-center-chicago-il": [
-  "masjidbox: HTTP Error 403: Forbidden"
+  "events: HTTP Error 403: Forbidden"
  ],
  "memphis-islamic-center-cordova-tn": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "al-farooq-islamic-center-nashville-tn": [
-  "masjidbox: HTTP Error 403: Forbidden"
- ],
- "masjid-omar-ibn-el-khattab-columbus-oh": [
-  "masjidbox: HTTP Error 403: Forbidden"
- ],
- "masjid-as-sahaba-columbus-oh": [
-  "masjidbox: HTTP Error 403: Forbidden"
- ],
- "islamic-association-of-cincinnati-cincinnati-oh": [
-  "masjidbox: HTTP Error 403: Forbidden"
- ],
- "abubakar-asaddiq-islamic-center-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-as-salaam-detroit-mi": [
@@ -62,10 +44,25 @@
  "alnoor-islamic-center-fuquay-varina-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "islamic-center-of-north-fulton-alpharetta-ga": [
-  "events: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired ("
- ],
  "al-huda-islamic-center-athens-ga": [
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-darussalam-lombard-il": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "downtown-islamic-center-chicago-il": [
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-omar-ibn-el-khattab-columbus-oh": [
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-as-sahaba-columbus-oh": [
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-association-of-cincinnati-cincinnati-oh": [
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "abubakar-asaddiq-islamic-center-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-at-taqea-brooklyn-ny": [
