@@ -11,6 +11,9 @@
  "islamic-center-of-pflugerville-pflugerville-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "cypress-islamic-center-cypress-tx": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
  "islamic-society-of-southern-texas-corpus-christi-tx": [
   "events: HTTP Error 404: Not Found"
  ],
@@ -24,7 +27,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "muslim-center-of-conway-conway-ar": [
-  "events: HTTP Error 403: Forbidden"
+  "events: HTTP Error 404: Not Found"
  ],
  "memphis-islamic-center-cordova-tn": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -53,6 +56,9 @@
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "sabah-islamic-cultural-center-franklin-park-il": [
+  "events: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ ],
  "masjid-omar-ibn-el-khattab-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -65,8 +71,8 @@
  "abubakar-asaddiq-islamic-center-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "masjid-at-taqea-brooklyn-ny": [
-  "mohid: HTTP Error 404: Not Found"
+ "islamic-society-of-akron-and-kent-cuyahoga-falls-oh": [
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "islamic-society-of-central-new-york-syracuse-ny": [
   "events: HTTP Error 404: Not Found"
@@ -80,8 +86,17 @@
  "iscny-islamic-community-center-jamesville-ny": [
   "events: HTTP Error 404: Not Found"
  ],
+ "muhammad-mosque-12-nation-of-islam-philadelphia-pa": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "masjid-al-noor-norristown-pa": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
  "ridge-avenue-islamic-center-philadelphia-pa": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "muhammad-mosque-12-philadelphia-pa": [
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "muslim-community-center-mcc-silver-spring-md": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -89,14 +104,14 @@
  "islamic-center-of-passaic-county-paterson-nj": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "dar-ul-islah-teaneck-nj": [
-  "events: HTTP Error 404: Not Found"
- ],
  "muslim-center-of-middlesex-county-piscataway-nj": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-umar-ibn-al-khattab-hartford-ct": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "dar-al-qalam-islamic-center-minneapolis-mn": [
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "dar-al-farooq-islamic-center-bloomington-mn": [
   "events: HTTP Error 500: Internal Server Error"
@@ -104,11 +119,23 @@
  "as-siddiq-muslim-organization-south-ozone-park-ny": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "atlanticcityislamiccenter-atlantic-city-nj": [
+  "events: HTTP Error 403: Forbidden"
+ ],
+ "darul-huda-houston-tx": [
+  "events: <urlopen error timed out>"
+ ],
  "iamc-colleyville-masjid-colleyville-tx": [
   "mohid: HTTP Error 404: Not Found"
  ],
  "islamic-center-of-north-phoenix-phoenix-az": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-center-of-san-gabriel-valley-rowland-heights-ca": [
+  "events: HTTP Error 404: Not Found"
+ ],
+ "islamic-society-of-augusta-martinez-ga": [
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "maps-snohomish-county-marysville-wa": [
   "events: HTTP Error 403: Forbidden"
@@ -129,7 +156,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 404: Not Found"
+  "events: HTTP Error 403: Forbidden"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -137,8 +164,12 @@
  "masjid-e-hamza-valley-stream-ny": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "norristown-islamic-society-norristown-pa": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
  "peace-islamic-center-burke-va": [
-  "masjidbox: HTTP Error 403: Forbidden"
+  "masjidbox: HTTP Error 403: Forbidden",
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "picc-hampton-va": [
   "mohid: HTTP Error 404: Not Found"
@@ -152,6 +183,15 @@
  "salaam-islamic-center-lake-forest-ca": [
   "events: HTTP Error 404: Not Found"
  ],
+ "yaseen-educational-foundation-anaheim-ca": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "masjid-as-sunnah-kissimmee-fl": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "islamic-society-of-augusta-icca-augusta-ga": [
+  "events: Expecting value: line 1 column 1 (char 0)"
+ ],
  "muslim-american-society-iowa-mas-cedar-rapids-ia": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -162,7 +202,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "imam-ali-masjid-pennsauken-twp-nj": [
-  "events: HTTP Error 404: Not Found"
+  "events: Expecting value: line 1 column 1 (char 0)"
  ],
  "islamic-center-of-america-nj-east-orange-nj": [
   "masjidbox: HTTP Error 403: Forbidden"
