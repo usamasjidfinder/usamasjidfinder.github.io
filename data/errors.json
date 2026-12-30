@@ -56,9 +56,6 @@
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "sabah-islamic-cultural-center-franklin-park-il": [
-  "events: <urlopen error [Errno -3] Temporary failure in name resolution>"
- ],
  "masjid-omar-ibn-el-khattab-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],

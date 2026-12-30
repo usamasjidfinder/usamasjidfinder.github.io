@@ -5328,6 +5328,43 @@
 }
 },
 {
+"id": "JAm23GdR",
+"uuid": "cddd4c14-2636-41c9-a268-32e8e5039a92",
+"name": "Baitul Ateeq Muslim Center ",
+"address": "32-23 61st St",
+"city": "Woodside",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9012",
+"latitude": "40.7553",
+"zipcode": "11377",
+"phone": "-",
+"meta": "-",
+"email": "baitululateeqny@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "GA66NxAe",
 "uuid": "81730e6d-6950-483d-8661-a626558742d5",
 "name": "Baitul Huda Masjid and Learning Center",
@@ -31598,39 +31635,39 @@
 }
 },
 {
-"id": "wLVp0ydJ",
-"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
-"name": "MASJID AL-HUDA",
-"address": "3043 Voorhies Ave",
-"city": "Brooklyn ",
-"state": "New York",
+"id": "1QL0GKZD",
+"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
+"name": "Masjid Al-Huda",
+"address": "1081 Irving Park Rd",
+"city": "Schaumburg",
+"state": "IL",
 "country": "US",
-"longitude": "-73.9349",
-"latitude": "40.5880",
-"zipcode": "11235",
-"phone": "9297206334",
+"longitude": "-88.1187",
+"latitude": "41.9978",
+"zipcode": "60193",
+"phone": "6305291786",
 "meta": "-",
-"email": "-",
-"website_url": "-",
+"email": "masjid@masjidalhuda.org",
+"website_url": "https://masjidalhuda.org/",
 "event_url": "-",
-"donation_url": "-",
+"donation_url": "https://donate.masjidalhuda.org/",
 "audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
+"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
+"app_premium_features": true,
 "premium_features": {
-"app": false,
-"slideshow": false,
+"app": true,
+"slideshow": true,
 "donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -31672,39 +31709,39 @@
 }
 },
 {
-"id": "1QL0GKZD",
-"uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
-"name": "Masjid Al-Huda",
-"address": "1081 Irving Park Rd",
-"city": "Schaumburg",
-"state": "IL",
+"id": "wLVp0ydJ",
+"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
+"name": "MASJID AL-HUDA",
+"address": "3043 Voorhies Ave",
+"city": "Brooklyn ",
+"state": "New York",
 "country": "US",
-"longitude": "-88.1187",
-"latitude": "41.9978",
-"zipcode": "60193",
-"phone": "6305291786",
+"longitude": "-73.9349",
+"latitude": "40.5880",
+"zipcode": "11235",
+"phone": "9297206334",
 "meta": "-",
-"email": "masjid@masjidalhuda.org",
-"website_url": "https://masjidalhuda.org/",
+"email": "-",
+"website_url": "-",
 "event_url": "-",
-"donation_url": "https://donate.masjidalhuda.org/",
+"donation_url": "-",
 "audio_url": "-",
-"prayer_timing_url": "https://1drv.ms/i/c/7c84ce27582a2862/IQC-c6P1vfAQQojC8ncJOLGGATL09NTe-KjEAvP4qtRogQQ?e=k91obc",
-"app_premium_features": true,
+"prayer_timing_url": "-",
+"app_premium_features": false,
 "premium_features": {
-"app": true,
-"slideshow": true,
+"app": false,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
 "iqamah_settings": {
 "athan": {
 "enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -32338,43 +32375,6 @@
 }
 },
 {
-"id": "3AOajEKe",
-"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
-"name": "Masjid Al-Khair",
-"address": "1670 Homewood Ave",
-"city": "Youngstown",
-"state": "Ohio",
-"country": "US",
-"longitude": "-80.6269",
-"latitude": "41.0768",
-"zipcode": "44502",
-"phone": "-",
-"meta": "-",
-"email": "admin@isgyohio.org",
-"website_url": "https://www.isgyohio.org/",
-"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
-"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": true
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "8K9O0nAp",
 "uuid": "03e5fb2a-51a7-46ff-b832-4624e4a9ad9d",
 "name": "Masjid Al-Khair",
@@ -32408,6 +32408,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "3AOajEKe",
+"uuid": "8271eef6-c9c7-48ce-b62a-8044c2d9faa8",
+"name": "Masjid Al-Khair",
+"address": "1670 Homewood Ave",
+"city": "Youngstown",
+"state": "Ohio",
+"country": "US",
+"longitude": "-80.6269",
+"latitude": "41.0768",
+"zipcode": "44502",
+"phone": "-",
+"meta": "-",
+"email": "admin@isgyohio.org",
+"website_url": "https://www.isgyohio.org/",
+"event_url": "https://calendar.google.com/calendar/embed?src=isgyiot%40gmail.com&ctz=America%2FNew_York",
+"donation_url": "https://donation.masjidal.com/MasjidAl-Khair/campaign/masjid-donation-75/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=3AOajEKe",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": true
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -36482,43 +36519,6 @@
 }
 },
 {
-"id": "xwLVzpLJ",
-"uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
-"name": "Masjid Darul Quran ",
-"address": "2514 W Thorndale Ave",
-"city": "Chicago",
-"state": "IL",
-"country": "US",
-"longitude": "-87.6928",
-"latitude": "41.9888",
-"zipcode": "60659",
-"phone": "7736810801",
-"meta": "-",
-"email": "darulquranchicago@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "eLQODbdM",
 "uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
 "name": "Masjid Darul Quran",
@@ -36552,6 +36552,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "xwLVzpLJ",
+"uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
+"name": "Masjid Darul Quran ",
+"address": "2514 W Thorndale Ave",
+"city": "Chicago",
+"state": "IL",
+"country": "US",
+"longitude": "-87.6928",
+"latitude": "41.9888",
+"zipcode": "60659",
+"phone": "7736810801",
+"meta": "-",
+"email": "darulquranchicago@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -43238,6 +43275,43 @@
 "premium_features": {
 "app": false,
 "slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "rdR8bPLG",
+"uuid": "661dc2dc-6ab8-4f10-938d-115bd335980b",
+"name": "MFC at Waterloo",
+"address": "5796 Waterloo Rd",
+"city": "Columbia",
+"state": "Maryland",
+"country": "US",
+"longitude": "-76.8017",
+"latitude": "39.2119",
+"zipcode": "21045",
+"phone": "-",
+"meta": "-",
+"email": "sani.sheikh@mfcmd.org",
+"website_url": "https://www.muslimfamilycenter.org",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
 "donation_app": false
 },
 "is_shell_account": false,
