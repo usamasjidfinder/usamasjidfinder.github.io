@@ -1,60 +1,903 @@
 {
+ "muslim-association-of-hawaii-honolulu-hi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-sacramento-sacramento-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ya-rasool-allah-lodi-lodi-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-monterey-county-seaside-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rribat-al-aslami-san-diego-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-santa-cruz-santa-cruz-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-inglewood-ici-inglewood-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "ar-rahman-islamic-center-fontana-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "south-bay-islamic-association-san-jose-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "king-fahad-mosque-culver-city-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "san-ramon-valley-islamic-center-san-ramon-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-association-santa-clara-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "badr-islamic-center-fresno-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-jurupa-valley-jurupa-valley-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-zakariya-fremont-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "mountain-house-musalla-mountain-house-ca": [
+  "masjidal: masjidal status error"
+ ],
  "tracy-islamic-center-tracy-ca": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
  ],
+ "zaytech-academy-mountain-house-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-san-francisco-san-francisco-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "yaseen-belmont-masjid-belmont-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-noor-mca-santa-clara-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-emaan-stockton-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-merced-merced-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "west-valley-muslim-association-los-gatos-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-fremont-fremont-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "salam-sacramento-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-northridge-los-angeles-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-mcc-east-bay-pleasanton-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-alameda-alameda-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-santa-clarita-valley-santa-clarita-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-richmond-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-manteca-masjid-ar-rahmaan-mante-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-santa-rosa-santa-rosa-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "evergreen-islamic-center-san-jose-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-dar-al-taqwa-fontana-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-livermore-livermore-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-conejo-valley-thousand-oaks-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-modesto-modesto-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "bilal-masjid-beaverton-or": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-portland-masjid-as-saber-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-of-hillsboro-hillsboro-or": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-alshuhada-downtown-denver-islamic-center-denver-co": [
+  "masjidal: masjidal status error"
+ ],
+ "denver-islamic-society-denver-co": [
+  "masjidal: masjidal status error"
+ ],
+ "colorado-muslim-society-denver-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-centre-of-fort-collins-fort-collins-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-taqwa-northeast-denver-islamic-center-denver-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-golden-golden-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-laramie-laramie-wy": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-tucson-tucson-az": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-of-tempe-tempe-az": [
+  "masjidal: masjidal status error"
+ ],
+ "united-islamic-center-of-arizona-glendale-az": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-east-valley-chandler-az": [
+  "masjidal: masjidal status error"
+ ],
  "masjid-al-mustafa-chandler-az": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "es-salaam-mosque-chandler-az": [
+  "masjidal: masjidal status error"
+ ],
+ "snmic-southern-new-mexico-islamic-center-las-cruces-nm": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-maple-valley-maple-valley-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "abubakar-islamic-center-of-seattle-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-american-youth-foundation-mayf-burien-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-eastside-icoe-north-bellevue-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-north-seattle-lake-city-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-madeena-bellevue-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "qiyam-foundation-for-community-development-islamic-center-of-tacoma-tacoma-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-association-of-puget-sound-redmond-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-redmond-icor-redmond-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-house-of-seattle-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "idris-mosque-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-nur-islamic-center-of-olympia-olympia-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-tri-cities-west-richland-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "abubakr-islamic-of-center-tukwila-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-yakima-yakima-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "pullman-islamic-center-pullman-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "spokane-islamic-center-spokane-valley-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-kitsap-county-bremerton-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-eastside-icoe-bellevue-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "billings-islamic-center-billings-mt": [
+  "masjidal: masjidal status error"
+ ],
+ "makkah-masjid-of-greater-houston-houston-tx": [
+  "masjidal: masjidal status error"
  ],
  "dar-el-salaam-islamic-center-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "mckinney-islamic-center-mckinney-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ahad-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ayesha-missouri-city-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "alkhair-islamic-society-of-rgv-edinburg-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "valley-ranch-islamic-center-vric-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "hart-islamic-community-center-richmond-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-round-rock-round-rock-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-north-texas-richardson-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "nueces-mosque-austin-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "north-austin-muslim-community-center-masjid-aisha-austin-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-of-bryan-college-station-college-station-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-amarillo-amarillo-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ul-mumineen-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "bayt-al-karim-islamic-center-fort-worth-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-houston-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibrahim-austin-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-academy-of-san-antonio-san-antonio-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-fort-worth-masjid-al-sahaabah-watauga-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "main-mosque-islamic-center-of-south-plain-lubbock-tx": [
+  "masjidal: masjidal status error"
+ ],
  "islamic-center-of-pflugerville-pflugerville-tx": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-center-of-brushy-creek-cedar-park-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "east-plano-islamic-center-epic-plano-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-triplex-beaumont-mosque-beaumont-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "al-noor-muslim-community-center-of-manor-manor-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lake-travis-austin-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "desoto-house-of-peace-desoto-tx": [
+  "masjidal: masjidal status error"
+ ],
  "cypress-islamic-center-cypress-tx": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "masjidal: masjidal status error"
+ ],
+ "du-masjid-arafat-sugar-land-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "maryam-islamic-center-sugar-land-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "kalkan-masjid-houston-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-un-noor-sugar-land-tx": [
+  "masjidal: masjidal status error"
  ],
  "islamic-society-of-southern-texas-corpus-christi-tx": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "muslim-children-education-civic-center-san-antonio-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-baton-rouge-baton-rouge-la": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-central-louisiana-alexandria-la": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-osceola-county-kissimmee-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-hoda-academy-gainesville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-mumin-titusville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "momin-community-center-st-johns-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-broward-icb-sunrise-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "nur-ul-islam-masjid-cooper-city-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-uloom-institute-pembroke-pines-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-north-west-florida-pensacola-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "baymeadows-islamic-center-jacksonville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-brandon-brandon-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-daytona-beach-daytona-beach-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-sarasota-and-bradenton-sarasota-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-tarpon-springs-fl": [
+  "masjidal: masjidal status error"
  ],
  "al-amin-center-boynton-beach-fl": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-society-of-new-tampa-thonotosassa-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-khaliq-thonotosassa-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-orlando-jama-masjid-orlando-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "daar-ul-islam-ballwin-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-west-pine-st-louis-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "west-florissant-masjid-st-louis-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-aljalal-islamic-center-hazelwood-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "iccm-islamic-center-of-central-missouri-columbia-columbia-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "nwic-northwest-islamic-center-of-st-louis-st-louis-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-springfield-missouri-icsm-springfield-mo": [
+  "masjidal: masjidal status error"
+ ],
  "islamic-society-of-greater-kansas-city-kansas-city-mo": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "dar-ul-iman-mosque-st-charles-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-johnson-county-overland-park-ks": [
+  "masjidal: masjidal status error"
+ ],
+ "shawnee-mission-islamic-education-center-merriam-ks": [
+  "masjidal: masjidal status error"
  ],
  "islamic-center-of-manhattan-manhattan-ks": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-center-of-emporia-emporia-ks": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-norman-norman-ok": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-stillwater-stillwater-ok": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-tulsa-masjid-al-salam-tulsa-ok": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-omaha-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "millard-islamic-foundation-mif-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "american-muslim-institute-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "lincoln-islamic-foundation-lincoln-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "rapid-city-islamic-center-mosque-rapid-city-sd": [
+  "masjidal: masjidal status error"
+ ],
  "muslim-center-of-conway-conway-ar": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
  ],
+ "bentonville-islamic-center-bentonville-ar": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-jonesboro-jonesboro-ar": [
+  "masjidal: masjidal status error"
+ ],
+ "mco-muslim-community-organization-masjid-noor-des-moines-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-arqum-islamic-centre-ames-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "shaficiyyah-islamic-and-cultural-center-des-moines-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "louisville-islamic-center-of-compassion-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "the-muslim-communnity-center-of-louisville-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "al-nur-mosque-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-ibn-rabah-lexington-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-murfreesboro-murfreesboro-tn": [
+  "masjidal: masjidal status error"
+ ],
  "memphis-islamic-center-cordova-tn": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "masjid-al-salam-muslim-society-of-memphis-memphis-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-mahdi-islamic-center-nashville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-nashville-nashville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-chattanooga-chattanooga-tn": [
+  "masjidal: masjidal status error"
+ ],
  "al-farooq-islamic-center-nashville-tn": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "flint-islamic-center-flint-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-unity-center-michigan-bloomfield-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-salam-dearborn-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-ypsilanti-ypsilanti-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lansing-lansing-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "traverse-city-islamic-center-traverse-city-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-institute-of-knowledge-iiok-dearborn-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "al-falah-institute-masjid-farmington-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "mcm-islamic-cultural-association-farmington-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "tawheed-center-farmington-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "kalamazoo-islamic-center-kic-kalamazoo-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-center-detroit-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibrahim-ypsilanti-ypsilanti-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ali-ibn-abi-talib-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-hamtramck-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-lansing-east-lansing-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-greater-detroit-iagd-rochester-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-western-suburbs-mcws-canton-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-canton-canton-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqan-detroit-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-madinatul-ilm-westland-mi": [
+  "masjidal: masjidal status error"
  ],
  "masjid-as-salaam-detroit-mi": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "muslim-community-association-of-ann-arbor-mca-ann-arbor-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "albanian-islamic-center-harper-woods-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahma-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "american-muslim-diversity-association-sterling-heights-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "madani-muslim-community-service-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "american-muslim-center-dearborn-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "grand-blanc-islamic-center-grand-blanc-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-virginia-icva-richmond-va": [
+  "masjidal: masjidal status error"
+ ],
+ "adams-gainesville-nokesville-va": [
+  "masjidal: masjidal status error"
+ ],
+ "prince-william-islamic-center-manassas-va": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-new-river-valley-blacksburg-va": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-alnoor-islamic-community-center-manassas-va": [
+  "masjidal: masjidal status error"
+ ],
  "all-dulles-area-muslim-society-center-herndon-va": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-center-of-northern-virginia-fairfax-va": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-hijrah-islamic-center-falls-church-va": [
+  "masjidal: masjidal status error"
+ ],
+ "mclean-islamic-center-vienna-va": [
+  "masjidal: masjidal status error"
+ ],
+ "mosque-and-islamic-center-of-hampton-roads-hampton-va": [
+  "masjidal: masjidal status error"
+ ],
+ "the-islamic-center-of-the-shenandoah-valley-harrisonburg-city-va": [
+  "masjidal: masjidal status error"
  ],
  "mustafa-center-annandale-va": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-center-of-fredericksburg-fredericksburg-va": [
+  "masjidal: masjidal status error"
+ ],
+ "west-end-islamic-center-glen-allen-va": [
+  "masjidal: masjidal status error"
+ ],
+ "south-boston-masjid-and-islamic-center-south-boston-va": [
+  "masjidal: masjidal status error"
+ ],
+ "zia-musallah-zakaria-islamic-academy-chantilly-va": [
+  "masjidal: masjidal status error"
+ ],
+ "apex-mosque-apex-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-triad-greensboro-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-charlotte-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "jamaat-ibad-ar-rahman-durham-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "ar-razzaq-islamic-center-durham-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-charlotte-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
  "alnoor-islamic-center-fuquay-varina-nc": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-association-of-eastern-north-carolina-greenville-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "north-raleigh-masjid-raleigh-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "community-mosque-of-high-point-high-point-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-macon-macon-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-musab-bin-umair-cumming-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-jannah-islamic-center-columbus-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "yasser-community-center-canton-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "al-farooq-masjid-of-atlanta-atlanta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-omar-bin-abdul-aziz-mosque-lilburn-ga": [
+  "masjidal: masjidal status error"
  ],
  "al-huda-islamic-center-athens-ga": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "grand-strand-islamic-center-myrtle-beach-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greenville-taylors-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-center-of-greater-chicago-northbrook-il": [
+  "masjidal: masjidal status error"
+ ],
+ "belleville-masjid-islamic-education-center-belleville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-springfield-springfield-il": [
+  "masjidal: masjidal status error"
+ ],
  "masjid-darussalam-lombard-il": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "masjid-al-ihsan-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "central-illinois-mosque-and-islamic-center-urbana-il": [
+  "masjidal: masjidal status error"
+ ],
+ "makki-masjid-chicago-il": [
+  "masjidal: masjidal status error"
  ],
  "downtown-islamic-center-chicago-il": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-community-center-of-illinois-icci-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "chicago-mosque-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "madinah-masjid-sunni-sufi-qadri-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "at-takaful-islamic-society-icc-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-us-sunnah-masjid-and-community-center-evanston-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-suffah-skokie-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-naperville-al-hidayah-naperville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-education-center-morton-grove-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-qur-an-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-ul-eimaan-islamic-community-center-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-rahmat-e-alam-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "jamia-masjid-of-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "rahmat-e-alam-foundation-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mahdavia-islamic-center-of-chicago-micc-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "noor-masjid-of-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "hometown-mercy-mosque-hometown-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-naperville-naperville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "wheaton-islamic-center-wheaton-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-foundation-north-libertyville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mab-masjid-al-jumu-ah-bolingbrook-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-schaumburg-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mosque-foundation-bridgeview-il": [
+  "masjidal: masjidal status error"
+ ],
+ "the-prayer-center-of-orland-park-orland-park-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-center-of-des-plaines-des-plaines-il": [
+  "masjidal: masjidal status error"
+ ],
+ "batavia-islamic-center-batavia-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-islam-bolingbrook-il": [
+  "masjidal: masjidal status error"
+ ],
+ "sacred-learning-center-lincolnwood-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-mclean-county-bloomington-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mecca-center-willowbrook-il": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-mcc-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-sunnah-skokie-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-istiqamah-burbank-il": [
+  "masjidal: masjidal status error"
+ ],
+ "ghousia-islamic-center-harvey-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-haqq-lombard-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-uthman-lombard-il": [
+  "masjidal: masjidal status error"
+ ],
+ "sabah-islamic-cultural-center-franklin-park-il": [
+  "events: The read operation timed out"
+ ],
+ "palos-islamic-center-palos-park-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-islam-iie-elgin-il": [
+  "masjidal: masjidal status error"
+ ],
+ "al-aqsa-community-center-plainfield-il": [
+  "masjidal: masjidal status error"
+ ],
+ "da-wah-center-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-north-america-plainfield-in": [
+  "masjidal: masjidal status error"
+ ],
+ "imca-indianapolis-muslim-community-association-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "northwest-indiana-islamic-center-nwiic-crown-point-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-michiana-south-bend-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-bloomington-bloomington-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-noor-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "alhuda-islamic-center-of-indiana-aici-fishers-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-amin-gary-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahman-milwaukee-islamic-dawah-center-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-south-milwaukee-south-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "american-albanian-islamic-center-of-wisconsin-kenosha-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "the-islamic-center-of-madison-madison-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "the-islamic-society-of-milwaukee-university-center-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "al-taqwa-masjid-islamic-center-barron-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-qur-an-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-milwaukee-ism-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-us-sunnah-madison-madison-wi": [
+  "masjidal: masjidal status error"
  ],
  "masjid-omar-ibn-el-khattab-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -62,135 +905,3494 @@
  "masjid-as-sahaba-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-society-of-north-west-ohio-isnwo-holland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "the-ummah-center-columbia-station-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-greater-cincinnati-west-chester-oh": [
+  "masjidal: masjidal status error"
+ ],
  "islamic-association-of-cincinnati-cincinnati-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-saad-foundation-sylvania-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-youngstown-youngstown-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-cleveland-parma-oh": [
+  "masjidal: masjidal status error"
  ],
  "abubakar-asaddiq-islamic-center-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "islamic-society-of-akron-and-kent-cuyahoga-falls-oh": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "akron-masjid-akron-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "chagrin-valley-islamic-center-solon-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-association-of-huntington-huntington-wv": [
+  "masjidal: masjidal status error"
+ ],
+ "jami-masjid-buffalo-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-majlis-of-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "noor-al-islam-society-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ihsan-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-mission-center-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taufiq-elmhurst-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "isnf-masjid-an-noor-getzville-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "sheepshead-bay-muslim-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-kadir-mosque-spring-valley-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hanafia-woodside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hikmah-astoria-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "shahjalal-masjid-astoria-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "bangla-bazar-masjid-bronx-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "vanwyck-muslim-center-vmc-queens-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "sunnyside-mimar-sinan-mosque-sunnyside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "bay-ridge-islamic-center-masjid-hamza-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-khulafa-mosque-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "lackawanna-islamic-mosque-lackawanna-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "north-shore-islamic-center-albertson-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-melville-melville-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mcc-muslim-womens-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-maryam-and-community-center-of-bayridge-inc-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-wadood-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-umm-ul-qura-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "woodside-baitul-jannah-masjid-woodside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ikhlas-newburgh-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-arqam-center-of-saratoga-halfmoon-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-ahnaf-new-york-new-york-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-iqra-darul-ehsan-suffern-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jaam-e-masjid-bellmore-bellmore-ny": [
+  "masjidal: masjidal status error"
  ],
  "islamic-society-of-central-new-york-syracuse-ny": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "brooklyn-islamic-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
  ],
  "masjid-al-ikhlas-astoria-ny": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "masjid-eesa-ibn-maryam-hollis-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jamaica-muslim-center-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "fultoli-islamic-center-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-circle-of-north-america-icna-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "assafa-islamic-center-new-york-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahman-queens-village-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibrahim-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-youth-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abou-bakr-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-center-of-new-york-new-york-ny": [
+  "masjidal: masjidal status error"
+ ],
  "masjid-al-jama-ozone-park-ny": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-al-ansar-queens-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-taqwa-islamic-center-flushing-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-isa-ibn-maryam-syracuse-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "suffolk-islamic-center-lake-ronkonkoma-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-mukarram-jame-masjid-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-noor-huntington-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-rochester-rochester-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilall-farmingdale-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-long-island-westbury-ny": [
+  "masjidal: masjidal status error"
  ],
  "iscny-islamic-community-center-jamesville-ny": [
   "events: HTTP Error 404: Not Found"
  ],
- "muhammad-mosque-12-nation-of-islam-philadelphia-pa": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "hillside-islamic-center-new-hyde-park-ny": [
+  "masjidal: masjidal status error"
  ],
- "masjid-al-noor-norristown-pa": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "muhammadi-masjid-elmont-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hidaya-center-latham-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "port-washington-masjid-port-washington-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "shelter-rock-islamic-center-roslyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahman-watervliet-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-at-taqwa-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "westchester-muslim-center-mount-vernon-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "daar-at-tawheed-wa-sunnah-clarence-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-fajr-chester-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-chester-chester-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-sabiqun-chester-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ahlus-sunnah-wal-jammah-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salaam-philadelphia-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-muhammad-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "hershey-islamic-center-hummelstown-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-chester-county-west-goshen-township-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-association-of-lehigh-valley-whitehall-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-education-center-of-pennsylvania-allentown-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-pittsburgh-pittsburgh-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "attawheed-islamic-center-aic-carnegie-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "zubaida-foundation-masjid-yardley-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-aqsa-islamic-society-philadelphia-pa": [
+  "masjidal: masjidal status error"
  ],
  "ridge-avenue-islamic-center-philadelphia-pa": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
- "muhammad-mosque-12-philadelphia-pa": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "united-muslim-movement-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "isgvf-islamic-society-of-greater-valley-forge-devon-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-jamia-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "north-penn-mosque-lansdale-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqan-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-maqasid-macungie-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-of-greater-pittsburgh-monroeville-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-delaware-county-havertown-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "rihlatul-ilm-foundation-mosque-lansdale-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-taqwa-islamic-center-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rawdah-islamic-center-catasauqua-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-delmarva-salisbury-md": [
+  "masjidal: masjidal status error"
+ ],
+ "al-madina-masjid-woodlawn-md": [
+  "masjidal: masjidal status error"
+ ],
+ "imaam-centerr-silver-spring-md": [
+  "masjidal: masjidal status error"
  ],
  "muslim-community-center-mcc-silver-spring-md": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "islamic-society-of-baltimore-windsor-mill-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-northern-baltimore-lutherville-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-zamzam-dundalk-community-center-dundalk-md": [
+  "masjidal: masjidal status error"
+ ],
+ "randallstown-islamic-center-windsor-mill-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-fatima-catonsville-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ul-haqq-baltimore-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bait-allah-of-baltimore-baltimore-md": [
+  "masjidal: masjidal status error"
+ ],
+ "diyanet-center-of-america-lanham-seabrook-md": [
+  "masjidal: masjidal status error"
+ ],
+ "avondale-islamic-center-mount-rainier-md": [
+  "masjidal: masjidal status error"
+ ],
+ "prince-george-s-muslim-association-lanham-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-of-laurel-laurel-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-frederick-frederick-md": [
+  "masjidal: masjidal status error"
+ ],
+ "harford-county-education-society-masjid-al-falaah-abingdon-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-maryland-gaithersburg-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lexington-park-lexington-park-md": [
+  "masjidal: masjidal status error"
+ ],
  "islamic-center-of-passaic-county-paterson-nj": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "dar-ul-islah-teaneck-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "jamia-masjid-boonton-boonton-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "house-of-peace-west-deptford-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "istijabah-muslim-association-trenton-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-saffat-trenton-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "circassian-mosque-wayne-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-wali-edison-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "iqra-academy-piscataway-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-atlantic-city-atlantic-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "el-zahra-islamic-center-midland-park-midland-park-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "al-tawheed-islamic-center-jersey-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "nia-masjid-community-center-newark-nj": [
+  "masjidal: masjidal status error"
+ ],
  "muslim-center-of-middlesex-county-piscataway-nj": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "north-hudson-islamic-educational-center-union-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-of-paramus-paramus-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-central-jersey-monmouth-junction-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-new-jersey-mcnj-fords-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-sadar-community-center-parlin-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "carteret-islamic-center-carteret-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibrahim-isd-newark-de": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-islam-washington-dc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-rindge-avenue-cambridge-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-burlington-burlington-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-boston-cultural-center-roxbury-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "worcester-islamic-center-worcester-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "andover-islamic-center-andover-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "yusuf-mosque-brighton-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-boston-cambridge-cambridge-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "the-islamic-center-of-greater-worcester-worcester-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "lynn-mosque-north-shore-islamic-center-lynn-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "waltham-islamic-society-waltham-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-alrahmaan-portland-me": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-portland-me": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-vermont-colchester-vt": [
+  "masjidal: masjidal status error"
+ ],
+ "isgn-islamic-society-of-greater-nashua-nashua-nh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-new-hampshire-manchester-nh": [
+  "masjidal: masjidal status error"
+ ],
+ "windham-muslim-community-center-mosque-londonderry-nh": [
+  "masjidal: masjidal status error"
+ ],
+ "portsmouth-mosque-islamic-society-of-the-seacoast-area-issa-portsmouth-nh": [
+  "masjidal: masjidal status error"
+ ],
+ "alhedayah-masjid-islamic-center-stamford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "omar-islamic-center-middletown-ct": [
+  "masjidal: masjidal status error"
  ],
  "masjid-umar-ibn-al-khattab-hartford-ct": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "masjid-an-noor-bridgeport-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-at-uconn-storrs-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "al-madany-islamic-center-of-norwalk-norwalk-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "stamford-islamic-center-stamford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "daar-ul-ehsaan-usa-headquarters-bristol-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "danbury-masjid-islamic-society-of-western-connecticut-danbury-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-greater-hartford-berlin-mosque-berlin-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-iacc-new-britain-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "icnl-islamic-center-of-new-london-groton-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-islam-new-haven-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-mustafa-east-hartford-east-hartford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "west-haven-islamic-center-unh-west-haven-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "farmington-valley-american-muslim-center-avon-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-south-windsor-south-windsor-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rawdah-meriden-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-wallingford-wallingford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "bridgeport-islamic-community-center-bicc-bridgeport-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-grand-forks-gra-nd": [
+  "masjidal: masjidal status error"
+ ],
+ "isfm-islamic-society-of-fargo-moorhead-fargo-nd": [
+  "masjidal: masjidal status error"
+ ],
+ "rawdah-mosque-somali-cultural-institute-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-da-wah-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mercy-center-masjid-alrahma-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
  "dar-al-qalam-islamic-center-minneapolis-mn": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "masjidal: masjidal status error"
  ],
  "dar-al-farooq-islamic-center-bloomington-mn": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 500: Internal Server Error"
  ],
+ "tawfiq-islamic-center-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-of-bosniacs-in-minnesota-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-omar-al-farooq-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abubakr-al-seddiq-rochester-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "the-islamic-institute-of-minnesota-burnsville-mosque-burnsville-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-institute-of-minnesota-eden-prairie-mosque-eden-prairie-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "maplewood-mosque-maplewood-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-community-center-masjid-al-huda-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "samaha-islamic-center-of-shakopee-shakopee-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-an-nur-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-madina-association-rosemount-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "south-metro-islamic-center-rosemount-masjid-mas-minnesota-rosemount-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "abubakar-as-saddique-islamic-center-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "blaine-masjid-mas-minnesota-blaine-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-huda-islamic-center-east-grand-forks-east-grand-forks-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqaan-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "albir-islamic-association-kissimmee-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-arqam-center-of-excellence-blaine-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "darun-naeim-institute-sugar-hill-masjid-sugar-hill-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-brighton-beach-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-north-pinellas-dunedin-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hikma-association-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "abu-bakr-as-siddiq-richmond-va": [
+  "masjidal: masjidal status error"
+ ],
+ "abu-huraira-islamic-center-st-anthony-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "abu-huraira-islamic-center-of-michigan-canton-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "abubakar-as-saddique-islamic-center-faribault-faribault-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "abubakar-islamic-center-pdx-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "aca-masjid-phoenix-az": [
+  "masjidal: masjidal status error"
+ ],
+ "addison-musalla-addison-il": [
+  "masjidal: masjidal status error"
+ ],
+ "aisha-cultural-center-orlando-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "aisha-islamic-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-ansar-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-ansar-society-richardson-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "al-falah-center-bridgewater-bridgewater-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "al-farooq-masjid-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "al-furqaan-mosque-of-charleston-goose-creek-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hadi-association-lakeville-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hamed-danvers-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hidaya-masjid-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hikmah-islamic-center-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "al-hira-community-center-wood-dale-il": [
+  "masjidal: masjidal status error"
+ ],
+ "al-huda-greenfield-greenfield-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "al-huda-islamic-center-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "al-iman-islamic-center-lorton-va": [
+  "masjidal: masjidal status error"
+ ],
+ "al-madinah-islamic-academy-upper-darby-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-manar-masjid-gloucester-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "al-masjid-alomary-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "al-medina-education-center-newark-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "al-mursaleen-community-center-cypress-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "al-noorani-islamic-center-of-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-nour-center-escondido-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "al-qalam-foundation-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rahma-islamic-center-moreno-valley-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rahma-mosque-henderson-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "al-salam-foundation-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "al-amaan-center-minnetonka-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-andalus-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-ansar-islamic-movement-of-minnesota-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-azhar-islamic-foundation-barrington-il": [
+  "masjidal: masjidal status error"
+ ],
+ "al-furqan-islamic-center-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "al-haqq-foundation-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "al-huda-islamic-center-nashville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "al-imraan-islamic-center-kent-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-nahda-center-worth-il": [
+  "masjidal: masjidal status error"
+ ],
+ "al-noor-waterloo-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "al-noor-islamic-center-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rahman-community-center-queens-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "al-rowda-masjid-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "al-salaam-center-ellicott-city-md": [
+  "masjidal: masjidal status error"
+ ],
+ "al-taqwa-islamic-center-of-elkhorn-aic-elkhorn-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "alazhar-foundation-westfield-in": [
+  "masjidal: masjidal status error"
+ ],
+ "albukhari-center-inc-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "albuquerque-islamic-center-albuquerque-nm": [
+  "masjidal: masjidal status error"
+ ],
+ "alfatiha-center-pearland-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "alfirdows-dawah-center-federal-way-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "alhoda-islamic-center-jersey-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "alhuda-society-chelsea-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "alkarim-islamic-center-educational-and-cultural-services-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "alkhairia-islamic-center-fieldsboro-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "alnoor-center-of-melvindale-melvindale-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "alrahma-brooklyn-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "alrashidden-islamic-center-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "alrashideen-islamic-center-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "alsajdah-academy-torrance-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "altaqwa-islamic-center-of-st-louis-st-louis-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "altoona-masjid-altoona-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "amcc-longwood-longwood-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "amco-masjid-lake-in-the-hills-il": [
+  "masjidal: masjidal status error"
+ ],
+ "american-islamic-association-frankfort-il": [
+  "masjidal: masjidal status error"
+ ],
+ "american-moslem-society-of-coldwater-coldwater-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "american-muslim-center-everett-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "american-society-for-islamic-awareness-webster-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "ampo-mundelein-mundelein-il": [
+  "masjidal: masjidal status error"
+ ],
+ "an-noor-islamic-community-center-springfield-il": [
+  "masjidal: masjidal status error"
+ ],
+ "ankeny-muslim-community-center-ankeny-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "anna-islamic-center-anna-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "ansarudeen-masjid-sugarland-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "aqsa-center-sterling-va": [
+  "masjidal: masjidal status error"
+ ],
+ "as-salam-islamic-center-asic-roanoke-roanoke-va": [
+  "masjidal: masjidal status error"
+ ],
+ "as-salaam-mosque-los-angeles-ca": [
+  "masjidal: masjidal status error"
+ ],
  "as-siddiq-muslim-organization-south-ozone-park-ny": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "as-sunnah-islamic-center-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "asic-falls-church-va": [
+  "masjidal: masjidal status error"
+ ],
+ "at-taqwa-center-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "at-taqwa-society-malden-ma": [
+  "masjidal: masjidal status error"
  ],
  "atlanticcityislamiccenter-atlantic-city-nj": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 403: Forbidden"
+ ],
+ "avon-islamic-community-center-avon-in": [
+  "masjidal: masjidal status error"
+ ],
+ "badr-community-center-of-dumfries-dumfries-va": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-ateeq-learning-center-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-ateeq-muslim-center-woodside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-huda-masjid-and-learning-center-evanston-il": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-ma-moor-sunni-islamic-center-jame-masjid-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-mukarram-lake-worth-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-mukarram-masjid-danbury-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-mukarram-masjid-mi-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "baitul-maqdis-masjid-blaine-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "barkaat-ul-quran-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "bartlett-muslim-society-bartlett-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "bayonne-islamic-center-bayonne-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "bayonne-masjid-and-community-center-bayonne-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "bayt-ul-mamur-masque-manchester-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "baytul-iman-academy-old-bridge-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "baytul-ahad-masjid-bristol-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "baytul-iman-academy-hazlet-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "bcis-community-panama-city-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "bellevue-islamic-center-bellevue-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "bensalem-jame-masjid-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "bethany-musalla-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "bethlehem-islamic-center-bethlehem-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "bg-social-learning-center-wind-gap-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "bilal-islamic-center-linda-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "bilal-islamic-center-of-wa-everett-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "bilal-masjid-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "bilal-oromo-dawa-center-fridley-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "billerica-islamic-center-billerica-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "binghamton-islamic-cultural-center-vestal-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "birmingham-islamic-society-homewood-masjid-hoover-al": [
+  "masjidal: masjidal status error"
+ ],
+ "bismarck-muslim-community-center-bismarck-nd": [
+  "masjidal: masjidal status error"
+ ],
+ "bloomfield-muslim-community-center-bloomfield-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "blossom-valley-muslim-community-center-san-jose-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "boroughs-islamic-society-westborough-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "bosnian-american-islamic-cultural-center-hartford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "bosnian-herzegovinian-islamic-center-new-york-long-island-city-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "bradley-msa-peoria-il": [
+  "masjidal: masjidal status error"
+ ],
+ "brentwood-muslim-community-center-brentwood-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "bridgewater-musallah-princeton-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "brooklyn-broadway-jame-mosque-and-islamic-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "brooklyn-park-islamic-center-brooklyn-park-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "burmese-rohingya-community-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "burmese-rohingya-community-masjid-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "canton-islamic-center-canton-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "cass-mosque-university-islamic-center-of-detroit-uicd-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "center-city-mosque-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "center-for-dawah-and-research-cdr-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "center-for-islamic-teachings-and-community-development-harvey-il": [
+  "masjidal: masjidal status error"
+ ],
+ "central-mosque-of-charleston-charleston-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "chapel-hill-islamic-center-chapel-hill-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "charlotte-islamic-academy-masjid-al-tawbah-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "chicago-islamic-center-cic-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "children-of-adam-center-of-excellence-huntington-station-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "clear-lake-islamic-center-inc-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "clear-lake-jama-masjid-iqra-center-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "clemmons-islamic-center-cic-clemmons-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "clemson-masjid-clemson-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "cmcc-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "college-point-islamic-center-college-point-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "columbia-university-earl-hall-musalla-new-york-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "community-mosque-of-winston-salem-winston-salem-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "community-of-african-muslims-cam-az-glendale-az": [
+  "masjidal: masjidal status error"
+ ],
+ "crescent-community-center-virginia-beach-va": [
+  "masjidal: masjidal status error"
+ ],
+ "crescent-connection-academy-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "cultural-and-religious-center-north-royalton-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "danville-masjid-danville-va": [
+  "masjidal: masjidal status error"
+ ],
+ "danville-masjid-and-islamic-center-danville-va": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-salaam-woodbridge-va": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-taqwa-ellicott-city-md": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-hijrah-minneapolis-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-al-quran-wa-sunnah-institute-nashville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-ut-tawheed-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-alhijrah-center-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-us-salaam-college-park-md": [
+  "masjidal: masjidal status error"
+ ],
+ "dar-us-salam-burnsville-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-arqam-torrance-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-arqam-kenner-la": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-hidayah-jackson-heights-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-hikmah-islamic-center-alexandria-va": [
+  "masjidal: masjidal status error"
  ],
  "darul-huda-houston-tx": [
-  "events: <urlopen error timed out>"
+  "masjidal: masjidal status error"
+ ],
+ "darul-huda-masjid-snellville-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-ihsan-cultural-center-usa-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-quba-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-quran-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-quran-academy-and-ich-masjid-mcdonough-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-uloom-niagara-falls-niagara-falls-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "darul-uloom-islamic-center-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "darun-nusrah-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "darusalam-islamic-center-otsego-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "davenport-masjid-davenport-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "dawah-institute-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "deen-center-valrico-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "des-plaines-downtown-masjid-des-plaines-il": [
+  "masjidal: masjidal status error"
+ ],
+ "dfw-islamic-center-nmad-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "dinuba-islamic-center-dinuba-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "diwan-center-for-muslim-life-at-cornell-university-ithaca-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "diyanet-mosque-of-kentucky-ahiskan-turks-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "downtown-islamic-center-d-i-c-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "dutx-texas-sugar-land-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "eagan-islamic-center-eagan-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "east-cobb-islamic-center-marietta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "east-grand-forks-islamic-center-east-grand-forks-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "eastern-twin-cities-islamic-center-etcic-afton-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "easton-phillipsburg-muslim-association-easton-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "edison-muslim-community-center-emcc-edison-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "emas-seattle-seatac-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "eugene-islamic-center-eugene-or": [
+  "masjidal: masjidal status error"
+ ],
+ "everett-muslim-community-center-everett-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "evergreen-islamic-institute-dar-al-arqam-lynnwood-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "faizan-ul-quran-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "fawzaan-bronx-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "florida-islamic-center-minneola-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "fort-dodge-islamic-center-fort-dodge-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "fouta-islamic-center-of-philadelphia-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "futa-islamic-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "futa-islamic-center-of-new-jersey-newark-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "gawsul-azam-jame-masjid-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "gcc-mccordsville-in": [
+  "masjidal: masjidal status error"
+ ],
+ "gclea-cherry-hill-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "georgetown-islamic-center-round-rock-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "georgia-islamic-institute-lawrenceville-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "glen-ellyn-islamic-center-glen-ellyn-il": [
+  "masjidal: masjidal status error"
+ ],
+ "glic-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "granger-musalla-granger-in": [
+  "masjidal: masjidal status error"
+ ],
+ "gwinnett-islamic-circle-suwanee-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "hamlin-park-islamic-center-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "hamzah-islamic-center-alpharetta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "hanford-islamic-center-hanford-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "harvard-university-prayer-room-cambridge-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "haskay-community-masjid-woodbridge-va": [
+  "masjidal: masjidal status error"
+ ],
+ "hassan-bin-thabet-rah-masjid-and-islamic-institute-inc-st-louis-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "hawa-center-fairfax-va": [
+  "masjidal: masjidal status error"
+ ],
+ "hidaya-academy-of-champaign-urbana-champaign-il": [
+  "masjidal: masjidal status error"
+ ],
+ "high-point-masjid-west-seattle-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "hikmah-masjid-st-cloud-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "hira-institute-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "hira-masjid-jeffersonville-in": [
+  "masjidal: masjidal status error"
+ ],
+ "hoffman-estates-musallah-hoffman-estates-il": [
+  "masjidal: masjidal status error"
+ ],
+ "hollywood-masjid-los-angeles-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "house-of-the-believers-fort-pierce-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "huda-community-center-san-diego-ca": [
+  "masjidal: masjidal status error"
  ],
  "iamc-colleyville-masjid-colleyville-tx": [
+  "masjidal: masjidal status error",
   "mohid: HTTP Error 404: Not Found"
+ ],
+ "icbs-blue-springs-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "icc-al-nour-community-center-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "icc-behar-kentwood-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "icc-masjid-bilal-conroe-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "iccd-schenectady-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "iccg-islamic-community-center-of-gainesville-gainesville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "icd-masjid-dekalb-dekalb-il": [
+  "masjidal: masjidal status error"
+ ],
+ "icfa-masjid-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "icfw-islamic-center-of-federal-way-kent-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "ick-kent-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "ickc-st-charles-il": [
+  "masjidal: masjidal status error"
+ ],
+ "icn-248th-an-noor-naperville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "icn-ogden-naperville-il": [
+  "masjidal: masjidal status error"
+ ],
+ "icna-center-oakbrook-terrace-il": [
+  "masjidal: masjidal status error"
+ ],
+ "icna-nassau-community-center-new-hyde-park-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "icna-outreach-center-ioc-cypress-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "icna-virginia-masjid-alexandria-va": [
+  "masjidal: masjidal status error"
+ ],
+ "icne-quincy-quincy-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "icne-sharon-sharon-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "icoi-irvine-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "icop-islamic-center-of-preston-preston-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "icops-islamic-center-of-puget-sound-lynnwood-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "icsj-islamic-center-of-south-jersey-palmyra-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "ifs-villa-park-il": [
+  "masjidal: masjidal status error"
+ ],
+ "ifsws-masjid-meraj-plainfield-il": [
+  "masjidal: masjidal status error"
+ ],
+ "ihya-foundation-grand-prairie-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "illiana-islamic-association-highland-in": [
+  "masjidal: masjidal status error"
+ ],
+ "ilm-center-concord-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "imam-al-asr-masjid-alexandria-va": [
+  "masjidal: masjidal status error"
+ ],
+ "imam-muslim-family-center-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "iman-center-palo-alto-palo-alto-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "ink-foundation-ellicott-city-md": [
+  "masjidal: masjidal status error"
+ ],
+ "insight-chicago-hospital-musallah-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "insight-flint-musallah-flint-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "iqra-education-center-st-cloud-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "iqra-masjid-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "iqra-masjid-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "iqra-pv-rolling-hills-estates-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "irshad-islamic-center-eden-prairie-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "isbr-basking-ridge-bernards-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "iscch-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "isgl-west-lafayette-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islaamic-center-of-mastic-shirley-shirley-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islaamic-center-of-medford-coram-medford-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-american-society-of-connecticut-waterbury-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-allen-allen-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-collin-county-plano-mosque-plano-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-lewisville-flower-mound-flower-mound-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-raleigh-iar-raleigh-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-association-of-tarrant-county-fort-worth-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-bowling-green-bowling-green-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-9-mile-masjid-darul-quran-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-aubrey-aubrey-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-aurora-colorado-masjid-arrahmah-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-blaine-blaine-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-boca-raton-boca-raton-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-boone-boone-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-bothell-bothell-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-bullhead-city-masjid-ismail-bullhead-city-az": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-cape-girardeau-cape-girardeau-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-cary-cary-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-charlottesville-barboursville-va": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-claremont-pomona-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-cookeville-icc-cookeville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-culpeper-culpeper-va": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-deer-park-deer-park-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-detroit-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-east-brunswick-east-brunswick-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-east-madison-madison-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-eastlake-chula-vista-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-el-paso-el-paso-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-fairborn-icf-fairborn-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-forney-forney-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-fort-wayne-masjid-al-quds-fort-wayne-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-frankfort-kentucky-frankfort-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-frisco-frisco-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-grand-rapids-grand-rapids-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-greater-toledo-perrysburg-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-harrisburg-ich-harrisburg-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-harrison-harrison-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-hays-county-kyle-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-hewitt-masjid-al-hidaya-hewitt-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-indiana-indiana-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-irvine-irvine-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-irving-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-jersey-city-jersey-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-kansas-olathe-ks": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lafayette-lafayette-la": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lake-norman-mooresville-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lake-worth-fort-worth-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lathrop-lathrop-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lehigh-acres-lehigh-acres-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lincoln-park-lincoln-park-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-longmont-longmont-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-louisville-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-lumberton-lumberton-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-mchenry-icmc-crystal-lake-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-mississippi-starkville-ms": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-monroe-monroe-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-morris-county-rockaway-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-morrisville-morrisville-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-moscow-icm-moscow-id": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-naples-naples-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-new-bern-icnb-new-bern-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-new-orleans-new-orleans-la": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-new-port-richey-new-port-richey-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-new-rochelle-new-rochelle-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-new-york-cheektowaga-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-north-detroit-icnd-masjid-al-falah-detroit-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-north-east-valley-icnev-scottsdale-az": [
+  "masjidal: masjidal status error"
  ],
  "islamic-center-of-north-phoenix-phoenix-az": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "islamic-center-of-northeast-florida-jacksonville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-northridge-granada-hills-masjid-and-community-center-los-angeles-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-ocean-county-toms-river-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-old-bridge-keyport-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-owings-mills-icom-owings-mills-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-peoria-peoria-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-plattsburgh-morrisonville-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-polk-county-winter-haven-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-pooler-pooler-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-prosper-prosper-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-quad-cities-frisco-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-rockland-valley-cottage-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-rolla-missouri-icrm-rolla-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-rowlett-rowlett-tx": [
+  "masjidal: masjidal status error"
  ],
  "islamic-center-of-san-gabriel-valley-rowland-heights-ca": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "islamic-center-of-seattle-seatac-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-shelby-shelby-township-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-siouxland-south-sioux-city-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-south-bay-l-a-lomita-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-south-coast-massachusetts-fall-river-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-south-lake-county-clermont-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-south-river-darual-arqam-south-river-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-southwest-florida-masjid-ibrahim-fort-myers-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-st-cloud-st-cloud-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-temecula-valley-temecula-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-tennessee-antioch-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-terre-haute-terre-haute-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-tewksbury-tewksbury-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-the-inland-empire-rancho-cucamonga-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-union-county-union-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-western-pennsylvania-wexford-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-western-suburbs-west-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-williamson-county-franklin-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-windsor-locks-windsor-locks-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-yorba-linda-yorba-linda-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-circle-of-lufkin-lufkin-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-circle-of-mercer-county-trenton-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-elgin-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-of-lancaster-lancaster-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-center-of-phoenix-phoenix-az-2": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-of-ocean-city-maryland-ocean-city-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-community-of-south-jersey-berlin-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-center-of-medford-medford-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-cultural-center-of-willow-grove-willow-grove-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-foundation-of-new-york-bellerose-manor-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-foundation-of-peoria-ifp-peoria-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-institute-of-orange-county-anaheim-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-institute-of-torrance-torrance-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-movement-of-florida-hollywood-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-oasis-center-and-mosque-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-organization-of-north-america-iona-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-organization-of-the-southern-tier-johnson-city-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-outreach-center-of-colorado-denver-co": [
+  "masjidal: masjidal status error"
  ],
  "islamic-society-of-augusta-martinez-ga": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-cape-cod-barnstable-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-colorado-springs-colorado-springs-co": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-columbus-indiana-columbus-in": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-corona-norco-corona-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-edmond-edmond-ok": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-framingham-framingham-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-gastonia-isgmc-gastonia-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-haverhill-haverhill-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-greater-lowell-chelmsford-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-joplin-joplin-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-lake-charles-lake-charles-la": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-lima-lima-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-monmouth-county-middletown-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-north-east-ohio-north-canton-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-orange-county-garden-grove-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-parsippany-parsippany-troy-hills-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-rancho-cordova-isrc-rancho-cordova-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-southeastern-massachusetts-dartmouth-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-spartanburg-spartanburg-sc": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-the-northshore-lynn-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-the-washington-area-silver-spring-md": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-western-massachusetts-west-springfield-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-society-of-wichita-falls-wichita-falls-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "ism-brookfield-brookfield-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "isnj-flanders-mount-olive-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "isnu-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "iswmd-hagerstown-md": [
+  "masjidal: masjidal status error"
+ ],
+ "ivy-city-masjid-washington-dc": [
+  "masjidal: masjidal status error"
+ ],
+ "jamaat-ibad-ar-rahman-parkwood-durham-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "jamestown-muslim-community-center-jamestown-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "jamia-masjid-babu-zulfiqar-mahopac-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jamia-muhammadia-rizwia-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jamiah-darus-sunnah-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jamiah-islamiah-texas-richmond-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "jamiah-islamic-center-woodhaven-woodhaven-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "jamiah-masjid-of-troy-troy-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "jcic-suwanee-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "jefferson-city-muslim-community-jcmc-jefferson-city-mo": [
+  "masjidal: masjidal status error"
+ ],
+ "joel-valle-hood-river-or": [
+  "masjidal: masjidal status error"
+ ],
+ "joliet-islamic-center-joliet-il": [
+  "masjidal: masjidal status error"
+ ],
+ "karmel-community-prayer-center-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "keller-islamic-center-fort-worth-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "khair-community-center-phoenixville-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "khalid-ibn-al-walid-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "klein-islamic-center-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "knowman-learning-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "laicc-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "lake-nona-masjid-orlando-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "lakeville-masjid-mas-minnesota-lakeville-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "lathrop-musallah-aka-lmca-lathrop-muslim-community-association-lathrop-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "lcic-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "league-city-masjid-league-city-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "light-of-the-age-masjid-nur-az-zamaan-pittsburgh-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "long-island-muslim-society-east-meadow-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "lovejoy-madinah-masjid-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "lua-mussala-lexington-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "mableton-islamic-center-mableton-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "maca-voorhees-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "mace-islamic-center-richmond-heights-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "madani-foundation-westmont-il": [
+  "masjidal: masjidal status error"
+ ],
+ "madani-masjid-chantilly-va": [
+  "masjidal: masjidal status error"
+ ],
+ "madeena-masjid-duvall-duvall-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "madera-islamic-center-madera-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-center-of-stockton-stockton-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-institute-lawrenceville-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-islamic-community-centre-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-masjid-rosenberg-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-masjid-expo-mosque-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "madina-mosque-renton-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "madinatul-uloom-woodbridge-va": [
+  "masjidal: masjidal status error"
+ ],
+ "magr-rockford-il": [
+  "masjidal: masjidal status error"
+ ],
+ "makkah-masjid-of-garland-garland-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "makki-masjid-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "malden-islamic-center-malden-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "manassas-muslim-association-manassas-va": [
+  "masjidal: masjidal status error"
+ ],
+ "maps-seattle-seattle-wa": [
+  "masjidal: masjidal status error"
  ],
  "maps-snohomish-county-marysville-wa": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 403: Forbidden"
+ ],
+ "mariam-center-deer-park-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "markazul-quran-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "marlboro-musalla-morganville-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "marwaas-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "maryam-masjid-and-islamic-community-center-spokane-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-mas-minnesota-bloomington-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-columbus-columbus-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "coon-rapids-masjid-mas-minnesota-coon-rapids-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-dc-community-center-alexandria-va": [
+  "masjidal: masjidal status error"
+ ],
+ "maple-grove-masjid-mas-minnesota-maple-grove-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-salaam-center-msc-braintree-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mas-staten-island-south-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-at-taqwa-mas-minnesota-st-paul-mn": [
+  "masjidal: masjidal status error"
  ],
  "mas-youth-center-of-nj-north-brunswick-township-nj": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
+ ],
+ "masala-magic-masjid-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-siddiq-west-dundee-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-a-dhun-noorayn-markham-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abu-bakr-paterson-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abu-bakr-siddiq-brownstown-charter-twp-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abu-huraira-east-elmhurst-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abubakar-mesa-az": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abubakar-islamic-center-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abubaker-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abuhureira-islamic-center-rochester-rochester-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abul-qasiim-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ahlus-sunnah-wal-jama-ah-revere-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-aisha-elkton-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-abidin-richmond-hill-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-aisha-bergenfield-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ansaar-the-woodlands-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ansar-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-falah-westfield-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-farook-ann-arbor-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-fath-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hikma-wilmington-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-islamic-learning-center-levittown-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ikhlas-florida-atlantis-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-iman-pennsylvania-croydon-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-inam-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-islam-north-smithfield-ri": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-israa-fridley-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-jameel-addison-il": [
+  "masjidal: masjidal status error"
+ ],
+ "northwest-islamic-community-center-masjid-al-kareem-plymouth-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-karim-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-koaba-south-jamaica-islamic-center-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-marzia-hyattsville-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-muhsineen-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-mustafa-westmont-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-noor-fairfield-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-noor-baltimore-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-glendale-az": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-cumming-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-of-canton-canton-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-salam-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-salam-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-mcc-indianapolis-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-tawba-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-nuha-teaneck-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-abraar-aurora-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-akbar-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-aqsa-islamic-society-of-willmar-willmar-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-baqi-bethpage-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-eiman-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-falah-richmond-va": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-fath-lincoln-park-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-fattah-la-marque-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqaan-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqan-seattle-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-furqan-west-cobb-islamic-center-marietta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ghazali-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hidayah-fort-wayne-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hikmah-new-york-astoria-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-amarillo-amarillo-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-islamic-center-south-salt-lake-ut": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-huda-manor-manor-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hudaa-kent-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hudaa-union-city-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-husna-buford-ga-buford-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ihsan-mn-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-ikhlaas-isgm-hopkinton-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-insan-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-khair-rochester-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-madinah-vancouver-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-mumin-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-muslimeen-memphis-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-noor-grand-rapids-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-noor-icbr-baton-rouge-la": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-nur-columbus-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-qassam-tampa-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-quran-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahma-thonotosassa-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahma-phoenix-az": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-fayetteville-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rahman-rhode-island-pawtucket-ri": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rasheed-baldwin-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-rayyan-ichc-flemington-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-saaliheen-flushing-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-safa-isns-rolling-meadows-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-salam-the-colorado-islamic-center-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-saleh-oakland-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-siddiq-sacramento-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-ypsilanti-ypsilanti-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-taqwa-warren-mi": [
+  "masjidal: masjidal status error"
  ],
  "masjid-al-tawheed-kentwood-mi": [
+  "masjidal: masjidal status error",
   "events: HTTP Error 404: Not Found"
  ],
+ "masjid-al-wadood-renton-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-wahyain-islamic-center-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-wajidi-elgin-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-wasatiyah-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-alamin-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-alfurqan-islamic-center-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ali-providence-ri": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ali-ul-murtaza-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-allahu-akbar-wheatley-heights-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-alsajda-tracy-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-an-noor-mandeville-la": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-an-noor-noor-academy-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-an-noor-islamic-center-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-an-nur-white-marsh-md": [
+  "masjidal: masjidal status error"
+ ],
  "masjid-an-nur-roanoke-roanoke-va": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-and-islamic-center-of-ridgewood-queens-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-annoor-wichita-wichita-ks": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ansar-norfolk-va": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-aqsa-katy-islamic-center-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahman-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-raheem-marlboro-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahim-islamic-center-brooklyn-park-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ar-rahman-philly-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-arrayyan-sacramento-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-samad-sugar-land-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-seera-an-nabaweyah-baton-rouge-la": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-as-sunnah-an-nabawiyyahh-miami-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-assalam-waterbury-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-assalam-wal-khair-new-york-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-assiddiq-islamic-centre-of-west-georgia-douglasville-ga": [
+  "masjidal: masjidal status error"
  ],
  "masjid-assunnah-dawah-center-stone-mountain-ga": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-at-tawheed-york-york-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-badrudeen-atlanta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-baitul-aman-bicc-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-baitul-mukarram-astoria-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-baitul-nasr-pleasantville-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-baitun-noor-east-elmhurst-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-baitussalaam-springfield-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-bellerose-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-grand-rapids-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-adel-islamic-center-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-southside-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-ibn-rabah-maricopa-maricopa-az": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-of-richmond-virginia-richmond-va": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-of-syracuse-syracuse-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-boris-shamanov-at-cva-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bukhari-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-dar-al-dawah-astoria-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-dar-al-istiqamah-nyicci-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-dar-as-sunnah-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-ansaar-fort-wayne-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-khair-jersey-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-quran-bay-shore-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-quran-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-darul-taqwa-schenectady-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-dawah-icna-bonifay-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-ayesha-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-quba-brooklyn-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-quraish-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-tahoora-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ebrahim-glendale-heights-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-el-furqan-merritt-island-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-esa-ibn-mariam-stratford-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-fatima-woodside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-fatima-al-zahra-ronkonkoma-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-fatima-tuz-zahra-porter-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-fatimah-stone-mountain-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-freehaven-lawnside-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-furqaan-hayward-hayward-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ghous-e-azam-humble-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hamza-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hamza-stockton-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hamza-san-diego-san-diego-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hamzah-alpharetta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hidayah-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-hidayath-aurora-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibad-ur-rahman-marietta-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibn-baaz-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibn-taymiyyah-glenarden-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibn-taymiyyah-philadelphia-inc-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibn-uthaymeen-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibraaheem-loganville-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ibrahim-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ikhlas-northglenn-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-imaan-columbus-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-inaam-skokie-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-isa-addison-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-isa-ibn-e-maryam-newark-de": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-jafar-johns-creek-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-jamaat-al-mumineen-margate-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-jamiul-muslimeen-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-kewser-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-king-khalid-raleigh-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-lady-khadijah-met-mosque-tigard-or": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-madinah-milwaukee-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-mubarak-newark-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-musa-east-meadow-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-namirah-jackson-heights-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-noor-aim-springfield-va": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-noor-ul-quran-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-nur-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-nur-awwal-highland-park-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-nurul-amir-mumin-woodside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-omar-flint-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-omar-al-farouq-nottingham-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-porterville-porterville-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-qiblatain-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-quba-baltimore-md": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-quba-kent-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-quba-new-jersey-carteret-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-quran-sunnah-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-rahmah-greater-america-islamic-center-lake-villa-il": [
+  "masjidal: masjidal status error"
  ],
  "masjid-rahman-stone-mountain-ga": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-rahman-nashville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-rahmat-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-rahmat-e-alam-iowa-west-des-moines-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-rohingya-greeley-greeley-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-sabeelul-faoz-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-sahabah-clive-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-sahl-lockport-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salaama-rochester-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salahadeen-plano-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salahuddin-as-suffah-islamic-center-circle-pines-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salahudeen-farrockaway-ny": [
+  "masjidal: masjidal status error"
  ],
  "masjid-salman-al-farsi-tucker-ga": [
-  "events: HTTP Error 403: Forbidden"
+  "masjidal: masjidal status error",
+  "events: HTTP Error 502: Bad Gateway"
+ ],
+ "masjid-samir-mahdi-hamilton-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-samiya-ansonia-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-shaafici-cultural-center-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-shuhada-mount-holly-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-suffah-friendswood-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-syed-jamal-uddin-flushing-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-taleem-muhammad-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-tanveer-taylor-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-taqwa-newark-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-tawfeeq-of-rochester-rochester-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-tawheed-san-diego-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-tawheed-kissimmee-kissimmee-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-tawheed-of-greater-allentown-allentown-pa": [
+  "masjidal: masjidal status error"
  ],
  "masjid-tawheed-was-sunnah-durham-nc": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-tayba-plainfield-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-touba-phoenix-az": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-touheed-richmond-hill-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ul-haqq-san-mateo-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-umar-bin-khattab-islamic-asso-of-mi-brownstown-charter-twp-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-ummah-itasca-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-uthman-brcc-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-uthman-bin-affan-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-visalia-visalia-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-wali-hasan-decatur-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-worth-worth-il": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-yaseen-san-jose-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-yaseen-attleboro-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-yaseen-garland-branch-garland-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-yusufain-mastic-beach-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-zaid-dacula-islamic-community-center-dacula-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-zohra-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-hikma-fort-washington-md": [
+  "masjidal: masjidal status error"
  ],
  "masjid-e-hamza-valley-stream-ny": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "masjid-e-huda-petersburg-va": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-khaleel-davie-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-madani-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-quba-bronx-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-salaam-irving-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjidesajideen-frisco-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "masjidu-sunnah-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjidul-waritheen-oakland-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjidun-nur-hamtramck-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "mauritanian-community-in-louisville-and-south-indiana-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "mcc-of-louisville-louisville-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "mcc-staten-island-masjid-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mcs-islamic-center-shreveport-la": [
+  "masjidal: masjidal status error"
+ ],
+ "mcsj-masjid-as-salaam-pine-hill-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "mdq-academy-musalla-commack-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "medina-activity-center-canton-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "mescidul-faruki-amerika-moorestown-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "mesquiteislamiccenter-mesquite-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "mevlana-mosque-port-jefferson-station-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mfc-at-gateway-columbia-md": [
+  "masjidal: masjidal status error"
+ ],
+ "mfc-at-waterloo-columbia-md": [
+  "masjidal: masjidal status error"
+ ],
+ "mfic-moorhead-fargo-islamic-center-moorhead-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mh-musalla-mountain-house-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "miami-beach-mosque-north-bay-village-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "michigan-islamic-institute-warren-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "mid-hudson-islamic-association-wappingers-falls-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "midtown-islamic-center-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "minhaj-ul-quran-educational-and-cultural-center-of-america-hackensack-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "minnesota-islamic-center-burnsville-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "mit-musallah-cambridge-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "monroe-islamic-center-mic-jamesburg-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "morris-islamic-community-center-morris-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mount-prospect-cultural-center-mt-prospect-il": [
+  "masjidal: masjidal status error"
+ ],
+ "mount-sinai-muslim-center-mount-sinai-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "mua-musalla-union-city-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "muna-center-of-amherst-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-american-community-center-of-lexington-lexington-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-american-society-elk-grove-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-american-society-mas-tarbiyah-center-livonia-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-association-of-kirkland-mak-kirkland-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-center-of-somerset-county-hillsborough-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-center-of-staten-island-staten-island-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-of-apopka-apopka-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-center-of-greater-san-diego-san-diego-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-folsom-folsom-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-knoxville-knoxville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-maryville-mcm-masjid-ar-rahmah-maryville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-michigan-sterling-heights-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-community-of-tidewater-norfolk-va": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-education-center-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-education-center-mec-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "muslim-youth-center-of-philadelphia-mycp-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "my-deen-center-fresno-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "my-masjid-jacksonville-fl": [
+  "masjidal: masjidal status error"
+ ],
+ "najam-center-decatur-decatur-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "najam-center-lilburn-ncl-lilburn-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "nasfat-houston-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "new-haven-islamic-center-orange-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "nhic-sacramento-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "nic-mosque-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "nida-ul-islam-teaneck-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "noor-albayan-ilc-bellmawr-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "noor-islamic-and-cultural-community-center-concord-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "noor-unity-center-flint-mi": [
+  "masjidal: masjidal status error"
  ],
  "norristown-islamic-society-norristown-pa": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "masjidal: masjidal status error"
+ ],
+ "northern-durham-islamic-association-durham-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "northshore-masjid-isa-ibn-maryam-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "oak-cliff-islamic-center-dallas-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "obk-islamic-center-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "occoquan-masjid-al-hussain-occoquan-historic-district-va": [
+  "masjidal: masjidal status error"
+ ],
+ "ojala-islamic-center-berwyn-il": [
+  "masjidal: masjidal status error"
+ ],
+ "okaland-islamic-community-center-oicc-orion-twp-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "omar-al-farook-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "ormms-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "oswego-masjid-abu-bakr-oswego-il": [
+  "masjidal: masjidal status error"
+ ],
+ "owoyemi-musollah-raleigh-nc": [
+  "masjidal: masjidal status error"
  ],
  "peace-islamic-center-burke-va": [
-  "masjidbox: HTTP Error 403: Forbidden",
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "masjidal: masjidal status error",
+  "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "pearland-islamic-center-pearland-tx": [
+  "masjidal: masjidal status error"
  ],
  "picc-hampton-va": [
+  "masjidal: masjidal status error",
   "mohid: HTTP Error 404: Not Found"
  ],
+ "pillars-mosque-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "princeton-islamic-center-pic-princeton-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "puyallup-islamic-community-center-puyallup-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "qiam-woodridge-il": [
+  "masjidal: masjidal status error"
+ ],
+ "quba-academy-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "quba-center-sterling-va": [
+  "masjidal: masjidal status error"
+ ],
+ "quba-islamic-center-mas-minnesota-chaska-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "quba-masjid-alameda-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "queens-islamic-community-center-queens-village-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "quran-academy-of-hagerstown-hagerstown-md": [
+  "masjidal: masjidal status error"
+ ],
+ "quran-center-of-knoxville-knoxville-tn": [
+  "masjidal: masjidal status error"
+ ],
+ "quran-kareem-foundation-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "rahma-center-lake-forest-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "rahma-center-of-charlotte-waxhaw-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "raleigh-islamic-institute-rii-nc-raleigh-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "ramadan-center-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "rawdah-islamic-center-of-delaware-newark-de": [
+  "masjidal: masjidal status error"
+ ],
+ "rayyan-center-plymouth-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "reading-mosque-reading-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "redmond-ridge-masjid-chf-redmond-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "respect-masjid-bethlehem-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "richmond-islamic-community-center-richmond-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "ridgecrest-islamic-center-ridgecrest-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "riverstone-musullah-missouri-city-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "riverstone-ranch-islamic-center-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "rocky-mountain-islamic-centers-rmic-lakewood-co": [
+  "masjidal: masjidal status error"
+ ],
+ "rohingya-arakan-community-of-greeley-masjid-darus-salam-greeley-co": [
+  "masjidal: masjidal status error"
+ ],
+ "roswell-community-masjid-roswell-ga": [
+  "masjidal: masjidal status error"
+ ],
+ "sabeelur-rashaad-musalla-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "sachse-muslim-society-sachse-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "sahaba-center-des-moines-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "sahabah-foundation-indianapolis-in": [
+  "masjidal: masjidal status error"
+ ],
+ "salam-center-maco-falls-church-va": [
+  "masjidal: masjidal status error"
+ ],
+ "salam-community-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "salem-islamic-center-salem-or": [
+  "masjidal: masjidal status error"
+ ],
+ "sammamish-muslim-association-sma-sammamish-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "sand-creek-musalla-chesterton-in": [
+  "masjidal: masjidal status error"
+ ],
+ "sbny-musalla-al-shakoor-hackensack-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "selden-masjid-selden-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "selimiye-mosque-methuen-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "shafie-islamic-center-omaha-ne": [
+  "masjidal: masjidal status error"
+ ],
+ "siddique-e-akbar-islamic-center-brooklyn-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "sierra-leone-muslim-jamaat-hyattsville-md": [
+  "masjidal: masjidal status error"
+ ],
+ "silver-creek-muslim-community-center-san-jose-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "siouxlandoromoislamiccenter-sioux-city-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "smile-center-phoenix-az": [
+  "masjidal: masjidal status error"
+ ],
+ "soni-centre-musalla-ar-rahmah-institute-hicksville-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "south-buffalo-masjid-bic-buffalo-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "south-east-aurora-islamic-center-aurora-co": [
+  "masjidal: masjidal status error"
+ ],
+ "south-jersey-community-and-learning-center-clementon-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "south-side-mussalla-lexington-ky": [
+  "masjidal: masjidal status error"
+ ],
+ "islamic-center-of-southlake-southlake-masjid-southlake-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "st-joseph-s-prayer-room-paterson-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "student-mosque-islamic-center-of-south-plain-lubbock-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "sufaraa-mckinney-mckinney-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "suffah-islamic-center-bridgeville-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "sultan-musalla-sultan-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "sunnyside-muslim-center-sunnyside-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "svic-morgan-hill-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "syracuse-islamic-center-syracuse-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "tabaq-downtown-chicago-chicago-il": [
+  "masjidal: masjidal status error"
+ ],
+ "tajweed-institute-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "talha-learning-center-paterson-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "taqwa-mcosj-egg-harbor-twp-egg-harbor-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "tarbiya-elk-grove-elk-grove-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "tarbiya-institute-roseville-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "tawba-islamic-center-des-moines-ia": [
+  "masjidal: masjidal status error"
+ ],
+ "tawheed-dawah-center-edison-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "tawhid-islamic-center-of-minnesota-st-paul-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "tayyaba-masjid-katy-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "thanavi-madani-center-jamaica-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "the-iscp-state-college-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "the-mosque-for-the-praising-of-allah-boston-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "the-muslim-center-of-greater-princeton-mcgp-west-windsor-township-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "the-muslim-dawa-circle-janesville-wi": [
+  "masjidal: masjidal status error"
+ ],
+ "the-muslim-unity-center-bloomfield-hills-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "the-philadelphia-masjid-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "the-quba-school-and-islamic-center-camden-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "theabrar-bronx-ny": [
+  "masjidal: masjidal status error"
+ ],
+ "toledo-masjid-al-islam-toledo-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "touba-charlotte-islamic-center-charlotte-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "towhid-islamic-center-portland-or": [
+  "masjidal: masjidal status error"
+ ],
+ "triad-muslims-center-tmc-high-point-nc": [
+  "masjidal: masjidal status error"
+ ],
+ "troy-islamic-center-troy-mi": [
+  "masjidal: masjidal status error"
+ ],
  "ucc-hamtramck-mi": [
+  "masjidal: masjidal status error",
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "uconn-library-musalla-mansfield-ct": [
+  "masjidal: masjidal status error"
+ ],
+ "umah-masjid-houston-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "umar-academy-spring-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "umar-al-farooq-mountlake-terrace-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "umatul-islam-center-minneapolis-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "umd-musalla-college-park-md": [
+  "masjidal: masjidal status error"
+ ],
+ "umm-ul-qura-institute-alexandria-va": [
+  "masjidal: masjidal status error"
+ ],
+ "umma-southfield-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "united-islamic-association-of-lancaster-county-lancaster-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "unity-center-of-santa-clarita-santa-clarita-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "unity-islamic-center-of-morton-grove-morton-grove-il": [
+  "masjidal: masjidal status error"
+ ],
+ "universal-education-foundation-fort-wayne-in": [
+  "masjidal: masjidal status error"
+ ],
+ "uqbah-mosque-foundation-cleveland-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "wahadah-international-oakland-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "wali-mahmoud-islamic-center-lansing-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "waller-musallah-waller-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "waukegan-islamic-center-waukegan-il": [
+  "masjidal: masjidal status error"
+ ],
+ "wcma-westlake-oh": [
+  "masjidal: masjidal status error"
+ ],
+ "wenatchee-valley-islamic-center-wenatchee-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "west-african-community-center-seattle-wa": [
+  "masjidal: masjidal status error"
+ ],
+ "west-philly-jameh-masjid-islamic-center-philadelphia-pa": [
+  "masjidal: masjidal status error"
+ ],
+ "westside-community-and-cultural-center-santa-moni-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "willingboro-muslim-educational-circle-center-willingboro-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "willmar-islamic-center-willmar-mn": [
+  "masjidal: masjidal status error"
+ ],
+ "wkic-al-rayyan-musalla-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "wkic-masjid-al-firdous-katy-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "woodbridge-faith-center-woodbridge-va": [
+  "masjidal: masjidal status error"
+ ],
+ "wvma-los-gatos-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "yaseen-burlingame-center-burlingame-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "zahiya-center-league-city-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "zakariya-musallah-harvey-harvey-il": [
+  "masjidal: masjidal status error"
+ ],
+ "zawiyah-foundation-michigan-ypsilanti-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "zawiyah-foundation-of-the-dmv-potomac-falls-va": [
+  "masjidal: masjidal status error"
+ ],
+ "zia-ul-quran-arlington-tx": [
+  "masjidal: masjidal status error"
+ ],
+ "zubayr-learning-center-middlesex-nj": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-abubakr-al-saddiq-islamic-center-of-antioch-antioch-ca": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-al-farooq-san-leandro-islamic-center-san-leandro-ca": [
+  "masjidal: masjidal status error"
  ],
  "new-mosque-los-angeles-los-angeles-ca": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "masjid-imam-al-bukhari-islamic-society-of-tracy-tracy-ca": [
+  "masjidal: masjidal status error"
+ ],
  "salaam-islamic-center-lake-forest-ca": [
   "events: HTTP Error 404: Not Found"
  ],
- "yaseen-educational-foundation-anaheim-ca": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "san-francisco-muslim-community-center-san-francisco-ca": [
+  "masjidal: masjidal status error"
  ],
- "masjid-as-sunnah-kissimmee-fl": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "tarbiya-house-natomas-sacramento-ca": [
+  "masjidal: masjidal status error"
  ],
- "islamic-society-of-augusta-icca-augusta-ga": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+ "al-hedaya-masjid-marietta-ga": [
+  "masjidal: masjidal status error"
  ],
  "muslim-american-society-iowa-mas-cedar-rapids-ia": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "bosniaks-society-of-boston-revere-ma": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-e-salaam-boston-ma": [
+  "masjidal: masjidal status error"
  ],
  "azerbaijan-society-of-america-newark-nj": [
   "events: HTTP Error 404: Not Found"
@@ -199,7 +4401,7 @@
   "masjidbox: HTTP Error 403: Forbidden"
  ],
  "imam-ali-masjid-pennsauken-twp-nj": [
-  "events: Expecting value: line 1 column 1 (char 0)"
+  "events: HTTP Error 404: Not Found"
  ],
  "islamic-center-of-america-nj-east-orange-nj": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -228,6 +4430,9 @@
  "icbnc-charlotte-nc": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
+ "tmcc-islamic-center-high-point-nc": [
+  "masjidal: masjidal status error"
+ ],
  "alrahma-mosque-columbus-oh": [
   "masjidbox: HTTP Error 403: Forbidden"
  ],
@@ -248,6 +4453,9 @@
  ],
  "islamic-society-of-arlington-texas-isat-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "ibrahim-islamic-center-houston-tx": [
+  "events: HTTP Error 409: Conflict"
  ],
  "muhammadi-masjid-houston-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
@@ -272,6 +4480,9 @@
  ],
  "sully-mosque-chantilly-va": [
   "masjidbox: HTTP Error 403: Forbidden"
+ ],
+ "madinah-community-center-madison-wi": [
+  "masjidal: masjidal status error"
  ],
  "islamic-center-of-reidsville-reidsville-nc": [
   "masjidbox: HTTP Error 403: Forbidden"

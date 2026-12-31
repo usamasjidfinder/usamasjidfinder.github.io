@@ -34114,43 +34114,6 @@
 }
 },
 {
-"id": "6adJNqdk",
-"uuid": "a57da60f-57cb-431c-afcf-5d42c5bc43a1",
-"name": "Masjid Al_Noor",
-"address": "22011 SE 20th St",
-"city": "Sammamish",
-"state": "Washington",
-"country": "US",
-"longitude": "-122.0458",
-"latitude": "47.5912",
-"zipcode": "98075",
-"phone": "4254409936",
-"meta": "Sammamish Muslim Association",
-"email": "smapc@smamosque.org",
-"website_url": "https://smamosque.org/",
-"event_url": "-",
-"donation_url": "https://smamosque.org/membership/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=6adJNqdk",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "3OA892dp",
 "uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
 "name": "Masjid An-Noor",
@@ -34595,43 +34558,6 @@
 }
 },
 {
-"id": "wLVzPMLJ",
-"uuid": "9e18a258-9822-44a2-b38a-336816a5f8fb",
-"name": "Masjid Ar Rahman",
-"address": "98-10 211th St",
-"city": "Queens Village",
-"state": "NY",
-"country": "US",
-"longitude": "-73.7492",
-"latitude": "40.7140",
-"zipcode": "11429",
-"phone": "718-740-0383",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=wLVzPMLJ",
-"app_premium_features": true,
-"premium_features": {
-"app": true,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "jJdG1DLP",
 "uuid": "a79337f9-a14d-479c-a076-b80e72c77566",
 "name": "Masjid AR Rahman",
@@ -34665,6 +34591,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "5"
+}
+}
+},
+{
+"id": "wLVzPMLJ",
+"uuid": "9e18a258-9822-44a2-b38a-336816a5f8fb",
+"name": "Masjid Ar Rahman",
+"address": "98-10 211th St",
+"city": "Queens Village",
+"state": "NY",
+"country": "US",
+"longitude": "-73.7492",
+"latitude": "40.7140",
+"zipcode": "11429",
+"phone": "718-740-0383",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=wLVzPMLJ",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -36647,7 +36610,7 @@
 "event_url": "-",
 "donation_url": "https://masjidds.org/donate/",
 "audio_url": "-",
-"prayer_timing_url": "https://masjidds.org/wp-content/uploads/2026/11/November-2026.pdf",
+"prayer_timing_url": "https://masjidds.org/wp-content/uploads/2026/12/Masjid_DarusSalam_January_2027_Salah_Timetable.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -48688,6 +48651,43 @@
 "asr_offset": "16",
 "maghrib_offset": "8",
 "isha_offset": "10"
+}
+}
+},
+{
+"id": "6adJNqdk",
+"uuid": "a57da60f-57cb-431c-afcf-5d42c5bc43a1",
+"name": "Sammamish Muslim Association (SMA)",
+"address": "22011 SE 20th St",
+"city": "Sammamish",
+"state": "Washington",
+"country": "US",
+"longitude": "-122.0458",
+"latitude": "47.5912",
+"zipcode": "98075",
+"phone": "4254409936",
+"meta": "Sammamish Muslim Association,Sammamish ",
+"email": "secretary@smamosque.org",
+"website_url": "https://smamosque.org/",
+"event_url": "-",
+"donation_url": "https://smamosque.org/membership/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=6adJNqdk",
+"app_premium_features": true,
+"premium_features": {
+"app": true,
+"slideshow": true,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
