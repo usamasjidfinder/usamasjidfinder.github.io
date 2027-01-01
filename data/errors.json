@@ -70,7 +70,8 @@
   "masjidal: masjidal status error"
  ],
  "west-valley-muslim-association-los-gatos-ca": [
-  "masjidal: masjidal status error"
+  "masjidal: masjidal status error",
+  "events: HTTP Error 404: Not Found"
  ],
  "islamic-center-of-fremont-fremont-ca": [
   "masjidal: masjidal status error"
@@ -833,9 +834,6 @@
  "masjid-uthman-lombard-il": [
   "masjidal: masjidal status error"
  ],
- "sabah-islamic-cultural-center-franklin-park-il": [
-  "events: The read operation timed out"
- ],
  "palos-islamic-center-palos-park-il": [
   "masjidal: masjidal status error"
  ],
@@ -956,7 +954,7 @@
  "masjid-al-taufiq-elmhurst-ny": [
   "masjidal: masjidal status error"
  ],
- "isnf-masjid-an-noor-getzville-ny": [
+ "masjid-an-noor-islamic-society-of-niagara-frontier-getzville-ny": [
   "masjidal: masjidal status error"
  ],
  "sheepshead-bay-muslim-center-brooklyn-ny": [
@@ -2012,10 +2010,10 @@
  "dar-us-salam-burnsville-mn": [
   "masjidal: masjidal status error"
  ],
- "darul-arqam-torrance-ca": [
+ "darul-arqam-kenner-la": [
   "masjidal: masjidal status error"
  ],
- "darul-arqam-kenner-la": [
+ "darul-arqam-torrance-ca": [
   "masjidal: masjidal status error"
  ],
  "darul-hidayah-jackson-heights-ny": [
@@ -3394,13 +3392,13 @@
  "masjid-bilal-bellerose-ny": [
   "masjidal: masjidal status error"
  ],
- "masjid-bilal-louisville-ky": [
-  "masjidal: masjidal status error"
- ],
  "masjid-bilal-buffalo-ny": [
   "masjidal: masjidal status error"
  ],
  "masjid-bilal-grand-rapids-mi": [
+  "masjidal: masjidal status error"
+ ],
+ "masjid-bilal-louisville-ky": [
   "masjidal: masjidal status error"
  ],
  "masjid-bilal-adel-islamic-center-houston-tx": [
@@ -3658,7 +3656,7 @@
  ],
  "masjid-salman-al-farsi-tucker-ga": [
   "masjidal: masjidal status error",
-  "events: HTTP Error 502: Bad Gateway"
+  "events: HTTP Error 404: Not Found"
  ],
  "masjid-samir-mahdi-hamilton-township-nj": [
   "masjidal: masjidal status error"
@@ -4338,7 +4336,8 @@
   "masjidal: masjidal status error"
  ],
  "wvma-los-gatos-ca": [
-  "masjidal: masjidal status error"
+  "masjidal: masjidal status error",
+  "events: HTTP Error 404: Not Found"
  ],
  "yaseen-burlingame-center-burlingame-ca": [
   "masjidal: masjidal status error"
@@ -4378,6 +4377,9 @@
  ],
  "san-francisco-muslim-community-center-san-francisco-ca": [
   "masjidal: masjidal status error"
+ ],
+ "saratoga-prospect-center-saratoga-ca": [
+  "events: HTTP Error 404: Not Found"
  ],
  "tarbiya-house-natomas-sacramento-ca": [
   "masjidal: masjidal status error"
@@ -4453,9 +4455,6 @@
  ],
  "islamic-society-of-arlington-texas-isat-arlington-tx": [
   "masjidbox: HTTP Error 403: Forbidden"
- ],
- "ibrahim-islamic-center-houston-tx": [
-  "events: HTTP Error 409: Conflict"
  ],
  "muhammadi-masjid-houston-tx": [
   "masjidbox: HTTP Error 403: Forbidden"

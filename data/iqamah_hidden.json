@@ -6,14 +6,14 @@
    "fajr": "7:00 AM",
    "dhuhr": "1:10 PM",
    "asr": "4:00 PM",
-   "maghrib": "5:37 PM",
+   "maghrib": "5:38 PM",
    "isha": "8:00 AM"
   },
   "shown": {
    "fajr": "7:00 AM",
    "dhuhr": "1:10 PM",
    "asr": "4:00 PM",
-   "maghrib": "5:37 PM"
+   "maghrib": "5:38 PM"
   }
  },
  "Masjid Al-Kauthar (IN)": {
@@ -21,16 +21,17 @@
   "source": "My-Masjid (set by masjid)",
   "listed": {
    "fajr": "6:37 AM",
-   "dhuhr": "12:54 PM",
-   "asr": "3:52 PM",
-   "maghrib": "5:33 PM",
-   "isha": "7:11 PM"
+   "dhuhr": "12:55 PM",
+   "asr": "3:53 PM",
+   "maghrib": "5:34 PM",
+   "isha": "7:12 PM"
   },
   "shown": {
-   "dhuhr": "12:54 PM",
-   "asr": "3:52 PM",
-   "maghrib": "5:33 PM",
-   "isha": "7:11 PM"
+   "fajr": "6:37 AM",
+   "dhuhr": "12:55 PM",
+   "asr": "3:53 PM",
+   "maghrib": "5:34 PM",
+   "isha": "7:12 PM"
   }
  },
  "Masjid Muhajireen (IN)": {
@@ -40,47 +41,15 @@
    "fajr": "7:00 AM",
    "dhuhr": "1:00 PM",
    "asr": "4:00 PM",
-   "maghrib": "5:25 PM",
+   "maghrib": "5:28 PM",
    "isha": "7:30 PM"
   },
   "shown": {
    "fajr": "7:00 AM",
    "dhuhr": "1:00 PM",
    "asr": "4:00 PM",
-   "maghrib": "5:25 PM",
+   "maghrib": "5:28 PM",
    "isha": "7:30 PM"
-  }
- },
- "Masjid Quba (IN)": {
-  "stale": false,
-  "source": "My-Masjid (set by masjid)",
-  "listed": {
-   "fajr": "6:37 AM",
-   "dhuhr": "12:54 PM",
-   "asr": "3:52 PM",
-   "maghrib": "5:33 PM",
-   "isha": "7:11 PM"
-  },
-  "shown": {
-   "fajr": "6:37 AM",
-   "asr": "3:52 PM",
-   "maghrib": "5:33 PM",
-   "isha": "7:11 PM"
-  }
- },
- "Islamic Society of South Shore (MA)": {
-  "stale": false,
-  "source": "Mohid page",
-  "listed": {
-   "dhuhr": "1:15 PM",
-   "asr": "5:00 PM",
-   "maghrib": "4:27 PM",
-   "isha": "5:51 PM"
-  },
-  "shown": {
-   "dhuhr": "1:15 PM",
-   "maghrib": "4:27 PM",
-   "isha": "5:51 PM"
   }
  },
  "Dar Al Taqwa (MD)": {
@@ -94,65 +63,6 @@
   },
   "shown": null
  },
- "Muslim Community Association of Ann Arbor (MCA) (MI)": {
-  "stale": false,
-  "source": "Mohid page",
-  "listed": {
-   "asr": "3:10 AM",
-   "maghrib": "5:23 PM",
-   "isha": "6:47 PM"
-  },
-  "shown": {
-   "maghrib": "5:23 PM",
-   "isha": "6:47 PM"
-  }
- },
- "Darul Arqam Center of Excellence (MN)": {
-  "stale": false,
-  "source": "Mohid page",
-  "listed": {
-   "fajr": "6:45 AM",
-   "dhuhr": "1:30 PM",
-   "asr": "6:30 PM",
-   "maghrib": "4:45 PM",
-   "isha": "6:14 PM"
-  },
-  "shown": {
-   "fajr": "6:45 AM",
-   "dhuhr": "1:30 PM",
-   "maghrib": "4:45 PM",
-   "isha": "6:14 PM"
-  }
- },
- "Bergen County Islamic Education Center (NJ)": {
-  "stale": false,
-  "source": "Mohid page",
-  "listed": {
-   "fajr": "6:06 AM",
-   "dhuhr": "1:15 PM",
-   "asr": "2:35 PM",
-   "maghrib": "4:43 PM",
-   "isha": "7:30 AM"
-  },
-  "shown": {
-   "fajr": "6:06 AM",
-   "dhuhr": "1:15 PM",
-   "asr": "2:35 PM",
-   "maghrib": "4:43 PM"
-  }
- },
- "East Texas Islamic Society (ETIS) (TX)": {
-  "stale": true,
-  "source": null,
-  "listed": {
-   "fajr": "6:45 AM",
-   "dhuhr": "1:45 PM",
-   "asr": "5:30 PM",
-   "maghrib": "7:30 PM",
-   "isha": "9:00 PM"
-  },
-  "shown": null
- },
  "Masjid-e-Huda (VA)": {
   "stale": true,
   "source": "Mohid page",
@@ -160,24 +70,9 @@
    "fajr": "5:00 AM",
    "dhuhr": "1:30 PM",
    "asr": "5:30 PM",
-   "maghrib": "5:07 PM",
+   "maghrib": "5:08 PM",
    "isha": "10:00 PM"
   },
   "shown": {}
- },
- "Maryam Masjid and Islamic Community Center (WA)": {
-  "stale": false,
-  "source": "Mohid page",
-  "listed": {
-   "dhuhr": "1:00 AM",
-   "asr": "2:00 PM",
-   "maghrib": "4:18 PM",
-   "isha": "5:47 PM"
-  },
-  "shown": {
-   "asr": "2:00 PM",
-   "maghrib": "4:18 PM",
-   "isha": "5:47 PM"
-  }
  }
 }

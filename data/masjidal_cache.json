@@ -1850,43 +1850,6 @@
 }
 },
 {
-"id": "5AvoYndX",
-"uuid": "4a47a63e-b8b2-4e78-af6b-6ab14e4045e3",
-"name": "Al Noor",
-"address": "745 Heim Rd",
-"city": "Getzville",
-"state": "New York",
-"country": "US",
-"longitude": "-78.7440",
-"latitude": "43.0205",
-"zipcode": "14068",
-"phone": "-",
-"meta": "-",
-"email": "treasurerisnf@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": true,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "aAeo7mKj",
 "uuid": "9573627b-ef6c-41af-99e9-0b314248bc95",
 "name": "Al Noorani Islamic Center of Staten Island",
@@ -9398,43 +9361,6 @@
 }
 },
 {
-"id": "8L76DQK5",
-"uuid": "4133d86e-fef8-4582-afd4-61e6fa2456ab",
-"name": "Darul Arqam",
-"address": " ",
-"city": "Torrance",
-"state": "California",
-"country": "US",
-"longitude": "-118.3140",
-"latitude": "33.8280",
-"zipcode": "90501",
-"phone": "-",
-"meta": "-",
-"email": "safaq1500@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "RKx6y8AO",
 "uuid": "08066ef1-e6f2-400d-a523-2c36fa64c6a0",
 "name": "Darul Arqam ",
@@ -9463,6 +9389,43 @@
 "iqamah_settings": {
 "athan": {
 "enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
+"id": "8L76DQK5",
+"uuid": "4133d86e-fef8-4582-afd4-61e6fa2456ab",
+"name": "Darul Arqam",
+"address": " ",
+"city": "Torrance",
+"state": "California",
+"country": "US",
+"longitude": "-118.3140",
+"latitude": "33.8280",
+"zipcode": "90501",
+"phone": "-",
+"meta": "-",
+"email": "safaq1500@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
 "fajr_offset": "0",
 "zuhr_offset": "0",
 "asr_offset": "0",
@@ -31504,7 +31467,7 @@
 "event_url": "https://calendar.google.com/calendar/u/0?cid=Y185OTlmMTZkZWMzYWIyZDc0NTQzYTI2YjgwYWJjMDk0ZDIzNWI0OTgwZjZjNDMzN2QzNDgwODM2NWE2NjAzMTQxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20",
 "donation_url": "https://www.paypal.com/donate/?hosted_button_id=G8DBGV7YB6384",
 "audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/?masjid_id=QL0BZWdZ",
+"prayer_timing_url": "-",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -31635,6 +31598,43 @@
 }
 },
 {
+"id": "wLVp0ydJ",
+"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
+"name": "MASJID AL-HUDA",
+"address": "3043 Voorhies Ave",
+"city": "Brooklyn ",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9349",
+"latitude": "40.5880",
+"zipcode": "11235",
+"phone": "9297206334",
+"meta": "-",
+"email": "-",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
+}
+}
+},
+{
 "id": "1QL0GKZD",
 "uuid": "c6f16290-be3e-4d52-97e1-b4e8f0ce1c7b",
 "name": "Masjid Al-Huda",
@@ -31705,43 +31705,6 @@
 "asr_offset": "10",
 "maghrib_offset": "10",
 "isha_offset": "10"
-}
-}
-},
-{
-"id": "wLVp0ydJ",
-"uuid": "1266c9c8-94bb-4651-927a-42c8bb54b68f",
-"name": "MASJID AL-HUDA",
-"address": "3043 Voorhies Ave",
-"city": "Brooklyn ",
-"state": "New York",
-"country": "US",
-"longitude": "-73.9349",
-"latitude": "40.5880",
-"zipcode": "11235",
-"phone": "9297206334",
-"meta": "-",
-"email": "-",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
 }
 }
 },
@@ -34114,43 +34077,6 @@
 }
 },
 {
-"id": "3OA892dp",
-"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
-"name": "Masjid An-Noor",
-"address": "1300 Fairfield Ave",
-"city": "Bridgeport",
-"state": "CT",
-"country": "US",
-"longitude": "-73.2090",
-"latitude": "41.1742",
-"zipcode": "06605",
-"phone": "(203) 579-2211",
-"meta": "-",
-"email": "info@MasjidAn-Noor.com",
-"website_url": "https://masjidan-noor.com/",
-"event_url": "-",
-"donation_url": "https://masjidan-noor.com/donations/",
-"audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "wdqr9lKb",
 "uuid": "60eead9c-e996-4373-a81e-a99a2d9c2a85",
 "name": "Masjid An-Noor",
@@ -34184,6 +34110,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "3OA892dp",
+"uuid": "6d163408-bc55-4e0f-85f1-7f63429ca8ea",
+"name": "Masjid An-Noor",
+"address": "1300 Fairfield Ave",
+"city": "Bridgeport",
+"state": "CT",
+"country": "US",
+"longitude": "-73.2090",
+"latitude": "41.1742",
+"zipcode": "06605",
+"phone": "(203) 579-2211",
+"meta": "-",
+"email": "info@MasjidAn-Noor.com",
+"website_url": "https://masjidan-noor.com/",
+"event_url": "-",
+"donation_url": "https://masjidan-noor.com/donations/",
+"audio_url": "-",
+"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=3OA892dp",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -35668,43 +35631,6 @@
 }
 },
 {
-"id": "6adJeVAk",
-"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
-"name": "Masjid Bilal",
-"address": "1701 Dumesnil St",
-"city": "Louisville",
-"state": "KY",
-"country": "US",
-"longitude": "-85.7832",
-"latitude": "38.2363",
-"zipcode": "40210",
-"phone": "(502) 235-3420",
-"meta": "-",
-"email": "bilalmasjidlou@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": 0,
-"zuhr_offset": 0,
-"asr_offset": 0,
-"maghrib_offset": 0,
-"isha_offset": 0
-}
-}
-},
-{
 "id": "0AWbOBLj",
 "uuid": "afa5ec71-39b9-47a1-8d9b-ca318ae84268",
 "name": "Masjid Bilal",
@@ -35775,6 +35701,43 @@
 "asr_offset": "0",
 "maghrib_offset": "0",
 "isha_offset": "0"
+}
+}
+},
+{
+"id": "6adJeVAk",
+"uuid": "cd6921b9-133b-442c-bdf9-9e4be2d6b277",
+"name": "Masjid Bilal",
+"address": "1701 Dumesnil St",
+"city": "Louisville",
+"state": "KY",
+"country": "US",
+"longitude": "-85.7832",
+"latitude": "38.2363",
+"zipcode": "40210",
+"phone": "(502) 235-3420",
+"meta": "-",
+"email": "bilalmasjidlou@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": 0,
+"zuhr_offset": 0,
+"asr_offset": 0,
+"maghrib_offset": 0,
+"isha_offset": 0
 }
 }
 },
@@ -36482,43 +36445,6 @@
 }
 },
 {
-"id": "eLQODbdM",
-"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
-"name": "Masjid Darul Quran",
-"address": "4439 E 9 Mile Rd",
-"city": "Warren",
-"state": "Michigan",
-"country": "US",
-"longitude": "-83.0605",
-"latitude": "42.4627",
-"zipcode": "48091",
-"phone": "-",
-"meta": "-",
-"email": "masjiddarulquran2019@yahoo.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": true,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "xwLVzpLJ",
 "uuid": "b053de55-8225-406c-9ffe-687cd857ab03",
 "name": "Masjid Darul Quran ",
@@ -36552,6 +36478,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "eLQODbdM",
+"uuid": "403ffdde-51a6-4594-bd78-c6f62dad1259",
+"name": "Masjid Darul Quran",
+"address": "4439 E 9 Mile Rd",
+"city": "Warren",
+"state": "Michigan",
+"country": "US",
+"longitude": "-83.0605",
+"latitude": "42.4627",
+"zipcode": "48091",
+"phone": "-",
+"meta": "-",
+"email": "masjiddarulquran2019@yahoo.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": true,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -37111,43 +37074,6 @@
 }
 },
 {
-"id": "QL032EKZ",
-"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
-"name": "Masjid Fatima",
-"address": " 57-16 37th Ave",
-"city": "Woodside",
-"state": "New York",
-"country": "US",
-"longitude": "-73.9071",
-"latitude": "40.7533",
-"zipcode": "11377",
-"phone": "-",
-"meta": "-",
-"email": "fatimamasjid37@gmail.com",
-"website_url": "-",
-"event_url": "-",
-"donation_url": "-",
-"audio_url": "-",
-"prayer_timing_url": "-",
-"app_premium_features": false,
-"premium_features": {
-"app": false,
-"slideshow": false,
-"donation_app": false
-},
-"is_shell_account": false,
-"iqamah_settings": {
-"athan": {
-"enabled": false,
-"fajr_offset": "0",
-"zuhr_offset": "0",
-"asr_offset": "0",
-"maghrib_offset": "0",
-"isha_offset": "0"
-}
-}
-},
-{
 "id": "0AWpmbdj",
 "uuid": "a734f2f1-3d24-421f-a699-9154fc64c6af",
 "name": "Masjid Fatima",
@@ -37181,6 +37107,43 @@
 "asr_offset": 0,
 "maghrib_offset": 0,
 "isha_offset": 0
+}
+}
+},
+{
+"id": "QL032EKZ",
+"uuid": "5783db2a-e756-4731-9c1e-86bd066f4716",
+"name": "Masjid Fatima",
+"address": " 57-16 37th Ave",
+"city": "Woodside",
+"state": "New York",
+"country": "US",
+"longitude": "-73.9071",
+"latitude": "40.7533",
+"zipcode": "11377",
+"phone": "-",
+"meta": "-",
+"email": "fatimamasjid37@gmail.com",
+"website_url": "-",
+"event_url": "-",
+"donation_url": "-",
+"audio_url": "-",
+"prayer_timing_url": "-",
+"app_premium_features": false,
+"premium_features": {
+"app": false,
+"slideshow": false,
+"donation_app": false
+},
+"is_shell_account": false,
+"iqamah_settings": {
+"athan": {
+"enabled": false,
+"fajr_offset": "0",
+"zuhr_offset": "0",
+"asr_offset": "0",
+"maghrib_offset": "0",
+"isha_offset": "0"
 }
 }
 },
@@ -40000,7 +39963,7 @@
 "id": "wLVz0qLJ",
 "uuid": "fdb4b1a2-82bc-4ca5-bc39-d774d93e6b85",
 "name": "Masjid Sahabah",
-"address": "1350 NW 138th street",
+"address": "1350 NW 138th street suite 600",
 "city": "Clive",
 "state": "IA",
 "country": "US",
@@ -40010,7 +39973,7 @@
 "phone": "+1 234-567-8910",
 "meta": "#Waukee #Clive #Urbandale #West-DesMoines #DesMoines",
 "email": "sahabahservices@gmail.com",
-"website_url": "https://www.sahabahservices.com/",
+"website_url": "https://www.sahabahservices.org/",
 "event_url": "-",
 "donation_url": "https://www.sahabahservices.com/donate-now/",
 "audio_url": "https://www.paypal.com/donate/?hosted_button_id=AC7JQNZAN6KGS",
@@ -43825,7 +43788,7 @@
 "event_url": "-",
 "donation_url": "https://donorbox.org/embed/mosque-foundation",
 "audio_url": "-",
-"prayer_timing_url": "https://mosquefoundation.org/wp-content/uploads/2026/11/MF-Prayer-time-Dec-2026.pdf",
+"prayer_timing_url": "https://mosquefoundation.org/wp-content/uploads/2027/01/MF-Prayer-time-Jan-2027.pdf",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
@@ -44454,7 +44417,7 @@
 "event_url": "https://calendar.google.com/calendar/embed?src=info%40the-mcc.org&ctz=America%2FChicago",
 "donation_url": "https://www.zeffy.com/en-US/organizations/muslim-center-of-conway",
 "audio_url": "-",
-"prayer_timing_url": "https://masjidal.com/widget/monthly/v2/?masjid_id=b3AOk1Ae",
+"prayer_timing_url": "https://widgets.masjidal.com/timetable/v0/monthly.html",
 "app_premium_features": true,
 "premium_features": {
 "app": true,
